@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-11-28T16:37:17.693723Z",
-  "totalCount": 3259,
+  "lastUpdated": "2026-11-29T16:42:49.156876Z",
+  "totalCount": 3260,
   "properties": [
     {
       "id": "360-W-Washington-Ave,-Unit-901,-Madison,-WI-53703",
@@ -100364,6 +100364,37 @@
         "phone": "6082747500"
       },
       "dateAdded": "2026-11-28T16:37:17.693723Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "15-N-5th-St,-Madison,-WI-53704",
+      "addressLine1": "15 N 5th St",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53704",
+      "price": 419900,
+      "bedrooms": 3,
+      "bathrooms": 1,
+      "squareFootage": 1108,
+      "propertyType": "Single Family",
+      "yearBuilt": 1912,
+      "listedDate": "2026-11-28T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.097853,
+      "longitude": -89.352924,
+      "agent": {
+        "name": "Gail Rutkowski",
+        "phone": "6088257552",
+        "email": "gail@c21affiliated.com"
+      },
+      "office": {
+        "name": "CENTURY 21 Affiliated \u2013 Sun Prairie, WI",
+        "phone": "6088257552"
+      },
+      "dateAdded": "2026-11-29T16:42:49.156876Z",
       "owner": {
         "owner1": null,
         "owner2": null
