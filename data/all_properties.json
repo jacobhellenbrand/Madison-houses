@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-11-29T16:42:49.156876Z",
-  "totalCount": 3260,
+  "lastUpdated": "2026-11-30T20:48:14.466544Z",
+  "totalCount": 3261,
   "properties": [
     {
       "id": "360-W-Washington-Ave,-Unit-901,-Madison,-WI-53703",
@@ -100395,6 +100395,37 @@
         "phone": "6088257552"
       },
       "dateAdded": "2026-11-29T16:42:49.156876Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "7324-South-Ave,-Middleton,-WI-53562",
+      "addressLine1": "7324 South Ave",
+      "city": "Middleton",
+      "state": "WI",
+      "zipCode": "53562",
+      "price": 475000,
+      "bedrooms": 3,
+      "bathrooms": 1.5,
+      "squareFootage": 1470,
+      "propertyType": "Single Family",
+      "yearBuilt": 1935,
+      "listedDate": "2026-11-29T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.093527,
+      "longitude": -89.508098,
+      "agent": {
+        "name": "Natasha Sattin",
+        "phone": "6082166189",
+        "email": "natasha@lizquinnhomes.com"
+      },
+      "office": {
+        "name": "Compass Real Estate Wisconsin",
+        "phone": "6083363311"
+      },
+      "dateAdded": "2026-11-30T20:48:14.466544Z",
       "owner": {
         "owner1": null,
         "owner2": null

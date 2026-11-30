@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-11-29T16:52:26.722928Z",
+  "lastUpdated": "2026-11-30T20:57:19.141496Z",
   "source": "City of Madison Building Inspection",
   "sourceUrl": "https://cityreports.cityofmadison.com/CityReports/ReportViewer/ReportViewer/?ReportPath=/Web%20Access/Building/Permits/Construction%20Summary",
-  "totalCount": 3,
+  "totalCount": 4,
   "proposals": [
     {
       "id": "BLDRPR-2026-26703",
@@ -51,6 +51,22 @@
       "contractor": "VERIDIAN HOMES LLC",
       "contractorAddress": "6801 SOUTH TOWNE DR, MADISON, WI 53713",
       "category": "Commercial"
+    },
+    {
+      "id": "BLDNCC-2026-25582",
+      "permitNumber": "BLDNCC-2026-25582",
+      "use": "FIVE AND MORE FAMILY",
+      "address": "633 N HENRY ST",
+      "buildingSqft": "1,654",
+      "estimatedCost": "$13,000",
+      "feesPaid": "$243",
+      "owner": "WATERFRONT APARTMENTS LLC",
+      "ownerAddress": "725 E JOHNSON ST, MADISON, WI 53703",
+      "description": "THE WATERFRONT APARTMENTS - FIRST FLOOR COMMON AREAS ALTERATION",
+      "issuanceDate": "11/06/2026",
+      "contractor": "TRIUMPH CONSTRUCTION LLC",
+      "contractorAddress": "W8851 NIBLICK RD, BEAVER DAM, WI 53916",
+      "category": "Renovation"
     }
   ]
 }
