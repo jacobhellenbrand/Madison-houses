@@ -1,55 +1,25 @@
 {
-  "lastUpdated": "2026-11-30T20:48:14.466544Z",
+  "lastUpdated": "2026-12-02T05:22:36.533448Z",
   "city": "Madison",
   "state": "WI",
-  "totalCount": 44,
+  "totalCount": 37,
   "properties": [
     {
-      "id": "705-Mozart-St,-Verona,-WI-53593",
-      "addressLine1": "705 Mozart St",
-      "city": "Verona",
+      "id": "500-Oak-Opening-Dr,-Stoughton,-WI-53589",
+      "addressLine1": "500 Oak Opening Dr",
+      "city": "Stoughton",
       "state": "WI",
-      "zipCode": "53593",
-      "price": 550000,
-      "bedrooms": 3,
-      "bathrooms": 3,
-      "squareFootage": 1850,
-      "propertyType": "Single Family",
-      "yearBuilt": 2021,
-      "listedDate": "2026-11-30T00:00:00.000Z",
-      "daysOnMarket": 1,
-      "latitude": 42.97729,
-      "longitude": -89.515574,
-      "agent": {
-        "name": null,
-        "phone": null,
-        "email": null
-      },
-      "office": {
-        "name": "Compass Real Estate Wisconsin LLC",
-        "phone": "4143134359"
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "8136-Capacitor-St,-Madison,-WI-53719",
-      "addressLine1": "8136 Capacitor St",
-      "city": "Madison",
-      "state": "WI",
-      "zipCode": "53719",
-      "price": 479900,
+      "zipCode": "53589",
+      "price": 414990,
       "bedrooms": 3,
       "bathrooms": 2.5,
-      "squareFootage": 1538,
+      "squareFootage": 1658,
       "propertyType": "Single Family",
       "yearBuilt": 2026,
-      "listedDate": "2026-11-24T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 43.0409058,
-      "longitude": -89.5231379,
+      "listedDate": "2026-12-01T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 42.923311,
+      "longitude": -89.256943,
       "agent": {
         "name": null,
         "phone": null,
@@ -65,81 +35,21 @@
       }
     },
     {
-      "id": "15-N-5th-St,-Madison,-WI-53704",
-      "addressLine1": "15 N 5th St",
+      "id": "1926-Firefly-Dr,-Madison,-WI-53718",
+      "addressLine1": "1926 Firefly Dr",
       "city": "Madison",
       "state": "WI",
-      "zipCode": "53704",
-      "price": 419900,
-      "bedrooms": 3,
-      "bathrooms": 1,
-      "squareFootage": 1108,
-      "propertyType": "Single Family",
-      "yearBuilt": 1912,
-      "listedDate": "2026-11-28T00:00:00.000Z",
-      "daysOnMarket": 3,
-      "latitude": 43.097853,
-      "longitude": -89.352924,
-      "agent": {
-        "name": "Gail Rutkowski",
-        "phone": "6088257552",
-        "email": "gail@c21affiliated.com"
-      },
-      "office": {
-        "name": "CENTURY 21 Affiliated \u2013 Sun Prairie, WI",
-        "phone": "6088257552"
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "1453-Waverly-Way,-Sun-Prairie,-WI-53590",
-      "addressLine1": "1453 Waverly Way",
-      "city": "Sun Prairie",
-      "state": "WI",
-      "zipCode": "53590",
-      "price": 699900,
+      "zipCode": "53718",
+      "price": 469900,
       "bedrooms": 3,
       "bathrooms": 2.5,
-      "squareFootage": 2443,
+      "squareFootage": 1568,
       "propertyType": "Single Family",
-      "yearBuilt": 2027,
-      "listedDate": "2026-11-24T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 43.2026169,
-      "longitude": -89.236669,
-      "agent": {
-        "name": null,
-        "phone": null,
-        "email": null
-      },
-      "office": {
-        "name": null,
-        "phone": null
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "1939-Leopold-Way,-Sun-Prairie,-WI-53590",
-      "addressLine1": "1939 Leopold Way",
-      "city": "Sun Prairie",
-      "state": "WI",
-      "zipCode": "53590",
-      "price": 549900,
-      "bedrooms": 3,
-      "bathrooms": 2,
-      "squareFootage": 1572,
-      "propertyType": "Single Family",
-      "yearBuilt": 2027,
-      "listedDate": "2026-11-24T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 43.163297,
-      "longitude": -89.246221,
+      "yearBuilt": 2026,
+      "listedDate": "2026-12-01T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.1252538,
+      "longitude": -89.272308,
       "agent": {
         "name": null,
         "phone": null,
@@ -167,7 +77,7 @@
       "propertyType": "Single Family",
       "yearBuilt": 2026,
       "listedDate": "2026-11-27T00:00:00.000Z",
-      "daysOnMarket": 4,
+      "daysOnMarket": 6,
       "latitude": 43.223689,
       "longitude": -89.243245,
       "agent": {
@@ -185,21 +95,21 @@
       }
     },
     {
-      "id": "7104-Graber-Rd,-Middleton,-WI-53562",
-      "addressLine1": "7104 Graber Rd",
+      "id": "7135-Johann-Farm-Rd,-Middleton,-WI-53562",
+      "addressLine1": "7135 Johann Farm Rd",
       "city": "Middleton",
       "state": "WI",
       "zipCode": "53562",
-      "price": 634900,
+      "price": 589900,
       "bedrooms": 3,
-      "bathrooms": 2,
-      "squareFootage": 1720,
+      "bathrooms": 2.5,
+      "squareFootage": 1647,
       "propertyType": "Single Family",
-      "yearBuilt": 2027,
-      "listedDate": "2026-11-24T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 43.1186495,
-      "longitude": -89.5020213,
+      "yearBuilt": 2026,
+      "listedDate": "2026-11-27T00:00:00.000Z",
+      "daysOnMarket": 6,
+      "latitude": 43.1191664,
+      "longitude": -89.501422,
       "agent": {
         "name": null,
         "phone": null,
@@ -215,231 +125,21 @@
       }
     },
     {
-      "id": "5907-Rosewood-Dr,-Mcfarland,-WI-53558",
-      "addressLine1": "5907 Rosewood Dr",
-      "city": "Mcfarland",
+      "id": "2534-Emerald-Isle-Way,-Fitchburg,-WI-53711",
+      "addressLine1": "2534 Emerald Isle Way",
+      "city": "Fitchburg",
       "state": "WI",
-      "zipCode": "53558",
+      "zipCode": "53711",
       "price": 484900,
       "bedrooms": 3,
       "bathrooms": 2.5,
-      "squareFootage": 1519,
+      "squareFootage": 1613,
       "propertyType": "Single Family",
       "yearBuilt": 2026,
-      "listedDate": "2026-11-24T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 43.011527,
-      "longitude": -89.26978,
-      "agent": {
-        "name": null,
-        "phone": null,
-        "email": null
-      },
-      "office": {
-        "name": null,
-        "phone": null
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "9309-Lawn-Brook-Dr,-Verona,-WI-53593",
-      "addressLine1": "9309 Lawn Brook Dr",
-      "city": "Verona",
-      "state": "WI",
-      "zipCode": "53593",
-      "price": 1630000,
-      "bedrooms": 4,
-      "bathrooms": 3.5,
-      "squareFootage": 4978,
-      "propertyType": "Single Family",
-      "yearBuilt": 2002,
-      "listedDate": "2026-11-25T00:00:00.000Z",
-      "daysOnMarket": 6,
-      "latitude": 43.035415,
-      "longitude": -89.547859,
-      "agent": {
-        "name": "Janie Krohmer",
-        "phone": "6083542610",
-        "email": "janie@bishopsbaycommunity.com"
-      },
-      "office": {
-        "name": "T. Wall Enterprises Mgt, Llc",
-        "phone": "6088364000"
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "324-Wild-Goose-Run,-Waunakee,-WI-53597",
-      "addressLine1": "324 Wild Goose Run",
-      "city": "Waunakee",
-      "state": "WI",
-      "zipCode": "53597",
-      "price": 489900,
-      "bedrooms": 3,
-      "bathrooms": 2.5,
-      "squareFootage": 1680,
-      "propertyType": "Single Family",
-      "yearBuilt": 2027,
-      "listedDate": "2026-11-24T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 43.19519899448,
-      "longitude": -89.437457336371,
-      "agent": {
-        "name": null,
-        "phone": null,
-        "email": null
-      },
-      "office": {
-        "name": null,
-        "phone": null
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "7829-Wild-Bluebell-St,-Madison,-WI-53719",
-      "addressLine1": "7829 Wild Bluebell St",
-      "city": "Madison",
-      "state": "WI",
-      "zipCode": "53719",
-      "price": 402900,
-      "bedrooms": 3,
-      "bathrooms": 2.5,
-      "squareFootage": 1480,
-      "propertyType": "Multi-Family",
-      "yearBuilt": 2026,
-      "listedDate": "2026-11-24T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 43.0303342,
-      "longitude": -89.5215194,
-      "agent": {
-        "name": null,
-        "phone": null,
-        "email": null
-      },
-      "office": {
-        "name": null,
-        "phone": null
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "1223-Out-Of-Time-Ln,-Madison,-WI-53719",
-      "addressLine1": "1223 Out Of Time Ln",
-      "city": "Madison",
-      "state": "WI",
-      "zipCode": "53719",
-      "price": 519900,
-      "bedrooms": 3,
-      "bathrooms": 2.5,
-      "squareFootage": 1568,
-      "propertyType": "Single Family",
-      "yearBuilt": 2026,
-      "listedDate": "2026-11-24T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 43.0398214,
-      "longitude": -89.5222453,
-      "agent": {
-        "name": null,
-        "phone": null,
-        "email": null
-      },
-      "office": {
-        "name": null,
-        "phone": null
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "5623-Divine-St,-Madison,-WI-53718",
-      "addressLine1": "5623 Divine St",
-      "city": "Madison",
-      "state": "WI",
-      "zipCode": "53718",
-      "price": 530000,
-      "bedrooms": 3,
-      "bathrooms": 2.5,
-      "squareFootage": 1666,
-      "propertyType": "Single Family",
-      "yearBuilt": 2026,
-      "listedDate": "2026-11-25T00:00:00.000Z",
-      "daysOnMarket": 6,
-      "latitude": 43.111154,
-      "longitude": -89.280531,
-      "agent": {
-        "name": "Garret Clemment",
-        "phone": "6087098033",
-        "email": "garret@mhbrealestate.com"
-      },
-      "office": {
-        "name": "MHB Real Estate",
-        "phone": "6087099886"
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "9244-Highland-Gate-Way,-Madison,-WI-53593",
-      "addressLine1": "9244 Highland Gate Way",
-      "city": "Madison",
-      "state": "WI",
-      "zipCode": "53593",
-      "price": 599900,
-      "bedrooms": 3,
-      "bathrooms": 2.5,
-      "squareFootage": 1872,
-      "propertyType": "Single Family",
-      "yearBuilt": null,
-      "listedDate": "2026-11-24T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 43.052109,
-      "longitude": -89.545983,
-      "agent": {
-        "name": null,
-        "phone": null,
-        "email": null
-      },
-      "office": {
-        "name": null,
-        "phone": null
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "2083-Winding-Stream-Way,-Sun-Prairie,-WI-53590",
-      "addressLine1": "2083 Winding Stream Way",
-      "city": "Sun Prairie",
-      "state": "WI",
-      "zipCode": "53590",
-      "price": 639900,
-      "bedrooms": 3,
-      "bathrooms": 2,
-      "squareFootage": 1841,
-      "propertyType": "Single Family",
-      "yearBuilt": 2027,
-      "listedDate": "2026-11-24T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 43.160902,
-      "longitude": -89.248145,
+      "listedDate": "2026-12-01T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 42.993152,
+      "longitude": -89.4128209,
       "agent": {
         "name": null,
         "phone": null,
@@ -467,7 +167,7 @@
       "propertyType": "Single Family",
       "yearBuilt": 2026,
       "listedDate": "2026-11-27T00:00:00.000Z",
-      "daysOnMarket": 4,
+      "daysOnMarket": 6,
       "latitude": 43.016332,
       "longitude": -89.571443,
       "agent": {
@@ -485,21 +185,21 @@
       }
     },
     {
-      "id": "1918-Firefly-Dr,-Madison,-WI-53718",
-      "addressLine1": "1918 Firefly Dr",
+      "id": "7642-Red-Granite-Rd,-Madison,-WI-53719",
+      "addressLine1": "7642 Red Granite Rd",
       "city": "Madison",
       "state": "WI",
-      "zipCode": "53718",
-      "price": 549900,
+      "zipCode": "53719",
+      "price": 579900,
       "bedrooms": 3,
-      "bathrooms": 2,
-      "squareFootage": 1720,
+      "bathrooms": 2.5,
+      "squareFootage": 1880,
       "propertyType": "Single Family",
       "yearBuilt": 2026,
-      "listedDate": "2026-11-28T00:00:00.000Z",
-      "daysOnMarket": 3,
-      "latitude": 43.1245276,
-      "longitude": -89.2722415,
+      "listedDate": "2026-12-01T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.0284631,
+      "longitude": -89.5185771,
       "agent": {
         "name": null,
         "phone": null,
@@ -515,25 +215,85 @@
       }
     },
     {
-      "id": "4109-Yuma-Dr,-Madison,-WI-53711",
-      "addressLine1": "4109 Yuma Dr",
-      "city": "Madison",
+      "id": "2503-Cobbler-Rd,-Fitchburg,-WI-53711",
+      "addressLine1": "2503 Cobbler Rd",
+      "city": "Fitchburg",
       "state": "WI",
       "zipCode": "53711",
-      "price": 699000,
+      "price": 514900,
       "bedrooms": 3,
-      "bathrooms": 1.5,
-      "squareFootage": 2004,
+      "bathrooms": 2.5,
+      "squareFootage": 1812,
       "propertyType": "Single Family",
-      "yearBuilt": 1938,
-      "listedDate": "2026-11-25T00:00:00.000Z",
-      "daysOnMarket": 6,
-      "latitude": 43.04551,
-      "longitude": -89.446773,
+      "yearBuilt": null,
+      "listedDate": "2026-11-28T00:00:00.000Z",
+      "daysOnMarket": 5,
+      "latitude": 42.991671,
+      "longitude": -89.411614,
       "agent": {
-        "name": "Rachael See",
-        "phone": "6088285108",
-        "email": "seer@firstweber.com"
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": null,
+        "phone": null
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "1702-Eagle-Eye-St,-Verona,-WI-53593",
+      "addressLine1": "1702 Eagle Eye St",
+      "city": "Verona",
+      "state": "WI",
+      "zipCode": "53593",
+      "price": 799900,
+      "bedrooms": 4,
+      "bathrooms": 2.5,
+      "squareFootage": 2400,
+      "propertyType": "Single Family",
+      "yearBuilt": 2026,
+      "listedDate": "2026-11-30T00:00:00.000Z",
+      "daysOnMarket": 3,
+      "latitude": 43.016594,
+      "longitude": -89.5720698,
+      "agent": {
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": null,
+        "phone": null
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "7777-Elmwood-Ave,-Apt-212,-Middleton,-WI-53562",
+      "addressLine1": "7777 Elmwood Ave",
+      "city": "Middleton",
+      "state": "WI",
+      "zipCode": "53562",
+      "price": 575000,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "squareFootage": 1464,
+      "propertyType": "Condo",
+      "yearBuilt": 2002,
+      "listedDate": "2026-11-30T00:00:00.000Z",
+      "daysOnMarket": 3,
+      "latitude": 43.095467,
+      "longitude": -89.514986,
+      "agent": {
+        "name": "Audra Geldmacher",
+        "phone": "6086623434",
+        "email": "audra@gremadison.com"
       },
       "office": {
         "name": "Compass Real Estate Wisconsin",
@@ -545,111 +305,21 @@
       }
     },
     {
-      "id": "189-Cedar-Dr,-Oregon,-WI-53575",
-      "addressLine1": "189 Cedar Dr",
-      "city": "Oregon",
+      "id": "2524-Emerald-Isle-Way,-Fitchburg,-WI-53711",
+      "addressLine1": "2524 Emerald Isle Way",
+      "city": "Fitchburg",
       "state": "WI",
-      "zipCode": "53575",
-      "price": 435000,
-      "bedrooms": 3,
-      "bathrooms": 1,
-      "squareFootage": 1222,
-      "propertyType": "Single Family",
-      "yearBuilt": 1982,
-      "listedDate": "2026-11-24T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 42.92413,
-      "longitude": -89.39068,
-      "agent": {
-        "name": "Stacy Wilk",
-        "phone": "6086950520",
-        "email": "noplacelikehome@kw.com"
-      },
-      "office": {
-        "name": "Keller Williams Realty",
-        "phone": "6088310800"
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "7811-Wild-Bluebell-St,-Madison,-WI-53719",
-      "addressLine1": "7811 Wild Bluebell St",
-      "city": "Madison",
-      "state": "WI",
-      "zipCode": "53719",
-      "price": 409900,
-      "bedrooms": 3,
-      "bathrooms": 2.5,
-      "squareFootage": 1472,
-      "propertyType": "Multi-Family",
-      "yearBuilt": 2026,
-      "listedDate": "2026-11-24T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 43.0302697,
-      "longitude": -89.5208049,
-      "agent": {
-        "name": null,
-        "phone": null,
-        "email": null
-      },
-      "office": {
-        "name": null,
-        "phone": null
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "1215-Mica-Rd,-Madison,-WI-53719",
-      "addressLine1": "1215 Mica Rd",
-      "city": "Madison",
-      "state": "WI",
-      "zipCode": "53719",
-      "price": 489900,
+      "zipCode": "53711",
+      "price": 459900,
       "bedrooms": 2,
       "bathrooms": 2,
-      "squareFootage": 1548,
-      "propertyType": "Multi-Family",
-      "yearBuilt": 2027,
-      "listedDate": "2026-11-24T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 43.0391334,
-      "longitude": -89.5298973,
-      "agent": {
-        "name": null,
-        "phone": null,
-        "email": null
-      },
-      "office": {
-        "name": null,
-        "phone": null
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "7135-Johann-Farm-Rd,-Middleton,-WI-53562",
-      "addressLine1": "7135 Johann Farm Rd",
-      "city": "Middleton",
-      "state": "WI",
-      "zipCode": "53562",
-      "price": 589900,
-      "bedrooms": 3,
-      "bathrooms": 2.5,
-      "squareFootage": 1647,
+      "squareFootage": 1206,
       "propertyType": "Single Family",
       "yearBuilt": 2026,
-      "listedDate": "2026-11-27T00:00:00.000Z",
-      "daysOnMarket": 4,
-      "latitude": 43.1191664,
-      "longitude": -89.501422,
+      "listedDate": "2026-12-01T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 42.992624,
+      "longitude": -89.41233,
       "agent": {
         "name": null,
         "phone": null,
@@ -665,51 +335,21 @@
       }
     },
     {
-      "id": "250-252-Harbour-Town-Dr,-Madge,-WI-53717",
-      "addressLine1": "250-252 Harbour Town Dr",
-      "city": "Madge",
+      "id": "1608-Eagle-Eye-St,-Verona,-WI-53593",
+      "addressLine1": "1608 Eagle Eye St",
+      "city": "Verona",
       "state": "WI",
-      "zipCode": "53717",
-      "price": 850000,
-      "bedrooms": 6,
-      "bathrooms": 5,
-      "squareFootage": null,
-      "propertyType": "Multi-Family",
-      "yearBuilt": 1995,
-      "listedDate": "2026-11-25T00:00:00.000Z",
-      "daysOnMarket": 6,
-      "latitude": 43.067445,
-      "longitude": -89.526744,
-      "agent": {
-        "name": "Eric Olson",
-        "phone": "6085759272",
-        "email": "contactmanage-bunbury@virtualproperties.com;eolson@bunburyrealtors.com"
-      },
-      "office": {
-        "name": "BUNBURY & ASSOCIATES REALTORS",
-        "phone": "6088733252"
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "1914-August-Moon-Dr,-Madison,-WI-53718",
-      "addressLine1": "1914 August Moon Dr",
-      "city": "Madison",
-      "state": "WI",
-      "zipCode": "53718",
-      "price": 649900,
+      "zipCode": "53593",
+      "price": 659900,
       "bedrooms": 4,
       "bathrooms": 2.5,
       "squareFootage": 2172,
       "propertyType": "Single Family",
-      "yearBuilt": 2027,
-      "listedDate": "2026-11-24T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 43.124511,
-      "longitude": -89.2729596,
+      "yearBuilt": 2026,
+      "listedDate": "2026-11-28T00:00:00.000Z",
+      "daysOnMarket": 5,
+      "latitude": 43.01486,
+      "longitude": -89.572729,
       "agent": {
         "name": null,
         "phone": null,
@@ -725,21 +365,21 @@
       }
     },
     {
-      "id": "1465-Wildflower-Way,-Sun-Prairie,-WI-53590",
-      "addressLine1": "1465 Wildflower Way",
-      "city": "Sun Prairie",
+      "id": "2532-Emerald-Isle-Way,-Fitchburg,-WI-53711",
+      "addressLine1": "2532 Emerald Isle Way",
+      "city": "Fitchburg",
       "state": "WI",
-      "zipCode": "53590",
-      "price": 619900,
-      "bedrooms": 4,
+      "zipCode": "53711",
+      "price": 489900,
+      "bedrooms": 3,
       "bathrooms": 2.5,
-      "squareFootage": 2211,
+      "squareFootage": 1690,
       "propertyType": "Single Family",
-      "yearBuilt": 2027,
-      "listedDate": "2026-11-24T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 43.1618712,
-      "longitude": -89.2481331,
+      "yearBuilt": 2026,
+      "listedDate": "2026-12-01T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 42.993079,
+      "longitude": -89.412716,
       "agent": {
         "name": null,
         "phone": null,
@@ -755,21 +395,81 @@
       }
     },
     {
-      "id": "569-Redan-Dr,-Madison,-WI-53593",
-      "addressLine1": "569 Redan Dr",
+      "id": "8131-Capacitor-St,-Madison,-WI-53719",
+      "addressLine1": "8131 Capacitor St",
       "city": "Madison",
       "state": "WI",
-      "zipCode": "53593",
-      "price": 619900,
-      "bedrooms": 4,
+      "zipCode": "53719",
+      "price": 519900,
+      "bedrooms": 3,
       "bathrooms": 2.5,
-      "squareFootage": 2092,
+      "squareFootage": 1519,
+      "propertyType": "Single Family",
+      "yearBuilt": 2026,
+      "listedDate": "2026-12-01T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.0407386,
+      "longitude": -89.5225357,
+      "agent": {
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": null,
+        "phone": null
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "616-Clear-Pond-Way,-Middleton,-WI-53593",
+      "addressLine1": "616 Clear Pond Way",
+      "city": "Middleton",
+      "state": "WI",
+      "zipCode": "53593",
+      "price": 929900,
+      "bedrooms": 3,
+      "bathrooms": 2.5,
+      "squareFootage": 2571,
       "propertyType": "Single Family",
       "yearBuilt": null,
-      "listedDate": "2026-11-24T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 43.047055,
-      "longitude": -89.546399,
+      "listedDate": "2026-11-29T00:00:00.000Z",
+      "daysOnMarket": 4,
+      "latitude": 43.071153,
+      "longitude": -89.570837,
+      "agent": {
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": null,
+        "phone": null
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "1213-Waldorf-Blvd,-Madison,-WI-53719",
+      "addressLine1": "1213 Waldorf Blvd",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53719",
+      "price": 599900,
+      "bedrooms": 3,
+      "bathrooms": 2.5,
+      "squareFootage": 1880,
+      "propertyType": "Single Family",
+      "yearBuilt": 2026,
+      "listedDate": "2026-12-01T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.0397079,
+      "longitude": -89.5233009,
       "agent": {
         "name": null,
         "phone": null,
@@ -797,7 +497,7 @@
       "propertyType": "Single Family",
       "yearBuilt": 1935,
       "listedDate": "2026-11-29T00:00:00.000Z",
-      "daysOnMarket": 2,
+      "daysOnMarket": 4,
       "latitude": 43.093527,
       "longitude": -89.508098,
       "agent": {
@@ -815,141 +515,21 @@
       }
     },
     {
-      "id": "616-Clear-Pond-Way,-Middleton,-WI-53593",
-      "addressLine1": "616 Clear Pond Way",
-      "city": "Middleton",
-      "state": "WI",
-      "zipCode": "53593",
-      "price": 929900,
-      "bedrooms": 3,
-      "bathrooms": 2.5,
-      "squareFootage": 2571,
-      "propertyType": "Single Family",
-      "yearBuilt": null,
-      "listedDate": "2026-11-29T00:00:00.000Z",
-      "daysOnMarket": 2,
-      "latitude": 43.071153,
-      "longitude": -89.570837,
-      "agent": {
-        "name": null,
-        "phone": null,
-        "email": null
-      },
-      "office": {
-        "name": null,
-        "phone": null
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "519-Summer-Rain-Pass,-Madison,-WI-53593",
-      "addressLine1": "519 Summer Rain Pass",
+      "id": "1910-Firefly-Dr,-Madison,-WI-53718",
+      "addressLine1": "1910 Firefly Dr",
       "city": "Madison",
       "state": "WI",
-      "zipCode": "53593",
-      "price": 524900,
-      "bedrooms": 3,
-      "bathrooms": 2.5,
-      "squareFootage": 1649,
-      "propertyType": "Single Family",
-      "yearBuilt": null,
-      "listedDate": "2026-11-24T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 43.0528766,
-      "longitude": -89.5452784,
-      "agent": {
-        "name": null,
-        "phone": null,
-        "email": null
-      },
-      "office": {
-        "name": null,
-        "phone": null
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "573-Redan-Dr,-Madison,-WI-53593",
-      "addressLine1": "573 Redan Dr",
-      "city": "Madison",
-      "state": "WI",
-      "zipCode": "53593",
-      "price": 589900,
-      "bedrooms": 3,
-      "bathrooms": 2.5,
-      "squareFootage": 1876,
-      "propertyType": "Single Family",
-      "yearBuilt": null,
-      "listedDate": "2026-11-24T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 43.046744,
-      "longitude": -89.546398,
-      "agent": {
-        "name": null,
-        "phone": null,
-        "email": null
-      },
-      "office": {
-        "name": null,
-        "phone": null
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "1786-Waverly-Way,-Sun-Prairie,-WI-53590",
-      "addressLine1": "1786 Waverly Way",
-      "city": "Sun Prairie",
-      "state": "WI",
-      "zipCode": "53590",
-      "price": 694900,
-      "bedrooms": 4,
-      "bathrooms": 2.5,
-      "squareFootage": 2400,
-      "propertyType": "Single Family",
-      "yearBuilt": 2026,
-      "listedDate": "2026-11-24T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 43.2030799,
-      "longitude": -89.2435797,
-      "agent": {
-        "name": null,
-        "phone": null,
-        "email": null
-      },
-      "office": {
-        "name": null,
-        "phone": null
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "9241-Silver-Maple-Dr,-Madison,-WI-53593",
-      "addressLine1": "9241 Silver Maple Dr",
-      "city": "Madison",
-      "state": "WI",
-      "zipCode": "53593",
+      "zipCode": "53718",
       "price": 479900,
       "bedrooms": 3,
       "bathrooms": 2.5,
-      "squareFootage": 1615,
+      "squareFootage": 1603,
       "propertyType": "Single Family",
-      "yearBuilt": null,
-      "listedDate": "2026-11-24T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 43.052055,
-      "longitude": -89.544787,
+      "yearBuilt": 2026,
+      "listedDate": "2026-12-01T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.1242139,
+      "longitude": -89.2722246,
       "agent": {
         "name": null,
         "phone": null,
@@ -965,21 +545,51 @@
       }
     },
     {
-      "id": "344-New-Hampton-Dr,-Oregon,-WI-53575",
-      "addressLine1": "344 New Hampton Dr",
+      "id": "2067-Leopold-Way,-Sun-Prairie,-WI-53590",
+      "addressLine1": "2067 Leopold Way",
+      "city": "Sun Prairie",
+      "state": "WI",
+      "zipCode": "53590",
+      "price": 469900,
+      "bedrooms": 3,
+      "bathrooms": 2.5,
+      "squareFootage": 1502,
+      "propertyType": "Single Family",
+      "yearBuilt": 2026,
+      "listedDate": "2026-12-01T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.162681,
+      "longitude": -89.248987,
+      "agent": {
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": null,
+        "phone": null
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "735-S-Perry-Pkwy,-Oregon,-WI-53575",
+      "addressLine1": "735 S Perry Pkwy",
       "city": "Oregon",
       "state": "WI",
       "zipCode": "53575",
-      "price": 519900,
+      "price": 425000,
       "bedrooms": 3,
-      "bathrooms": 2.5,
-      "squareFootage": 1700,
+      "bathrooms": 2,
+      "squareFootage": 1770,
       "propertyType": "Single Family",
-      "yearBuilt": 2027,
-      "listedDate": "2026-11-24T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 42.942273,
-      "longitude": -89.379277,
+      "yearBuilt": 1977,
+      "listedDate": "2026-11-30T00:00:00.000Z",
+      "daysOnMarket": 3,
+      "latitude": 42.917248,
+      "longitude": -89.379481,
       "agent": {
         "name": null,
         "phone": null,
@@ -995,29 +605,29 @@
       }
     },
     {
-      "id": "4751-Bellflower-Dr,-Deforest,-WI-53532",
-      "addressLine1": "4751 Bellflower Dr",
-      "city": "Deforest",
+      "id": "517-Hilltop-Dr,-Madison,-WI-53711",
+      "addressLine1": "517 Hilltop Dr",
+      "city": "Madison",
       "state": "WI",
-      "zipCode": "53532",
-      "price": 519900,
+      "zipCode": "53711",
+      "price": 450000,
       "bedrooms": 2,
       "bathrooms": 2,
-      "squareFootage": 1691,
-      "propertyType": "Condo",
-      "yearBuilt": 2026,
-      "listedDate": "2026-11-24T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 43.217087,
-      "longitude": -89.356155,
+      "squareFootage": 1361,
+      "propertyType": "Single Family",
+      "yearBuilt": 1954,
+      "listedDate": "2026-12-01T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.055162,
+      "longitude": -89.45824,
       "agent": {
-        "name": "Kelly S Bennett",
-        "phone": "6088259553",
-        "email": "kelly@firstweber.com"
+        "name": "Liz Lauer",
+        "phone": "6084445725",
+        "email": "liz@lauerrealtygroup.com"
       },
       "office": {
-        "name": "First Weber Real Estate Services",
-        "phone": "6088341722"
+        "name": "Lauer Realty Group, Inc.",
+        "phone": "6084673220"
       },
       "owner": {
         "owner1": null,
@@ -1025,21 +635,81 @@
       }
     },
     {
-      "id": "617-E-Verleen-Ave,-Waunakee,-WI-53597",
-      "addressLine1": "617 E Verleen Ave",
+      "id": "1215-Out-Of-Time-Ln,-Madison,-WI-53719",
+      "addressLine1": "1215 Out Of Time Ln",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53719",
+      "price": 709900,
+      "bedrooms": 3,
+      "bathrooms": 2.5,
+      "squareFootage": 2457,
+      "propertyType": "Single Family",
+      "yearBuilt": 2026,
+      "listedDate": "2026-12-01T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.0401294,
+      "longitude": -89.522238,
+      "agent": {
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": null,
+        "phone": null
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "102-Kingston-Way,-Waunakee,-WI-53597",
+      "addressLine1": "102 Kingston Way",
       "city": "Waunakee",
       "state": "WI",
       "zipCode": "53597",
-      "price": 569900,
+      "price": 479000,
+      "bedrooms": 4,
+      "bathrooms": 2.5,
+      "squareFootage": 2184,
+      "propertyType": "Single Family",
+      "yearBuilt": 1973,
+      "listedDate": "2026-12-01T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.181486,
+      "longitude": -89.454763,
+      "agent": {
+        "name": "Acker Maly Home Team",
+        "phone": "6082122000",
+        "email": "judy@ackermaly.com"
+      },
+      "office": {
+        "name": "Remax Preferred",
+        "phone": "6088494663"
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "2506-Emerald-Isle-Way,-Fitchburg,-WI-53711",
+      "addressLine1": "2506 Emerald Isle Way",
+      "city": "Fitchburg",
+      "state": "WI",
+      "zipCode": "53711",
+      "price": 464900,
       "bedrooms": 3,
       "bathrooms": 2.5,
-      "squareFootage": 1880,
+      "squareFootage": 1528,
       "propertyType": "Single Family",
-      "yearBuilt": 2027,
-      "listedDate": "2026-11-24T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 43.198088,
-      "longitude": -89.4431595,
+      "yearBuilt": 2026,
+      "listedDate": "2026-12-01T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 42.991633,
+      "longitude": -89.4122469,
       "agent": {
         "name": null,
         "phone": null,
@@ -1055,29 +725,29 @@
       }
     },
     {
-      "id": "1705-Regent-St,-Madison,-WI-53726",
-      "addressLine1": "1705 Regent St",
+      "id": "571-Redan-Dr,-Madison,-WI-53593",
+      "addressLine1": "571 Redan Dr",
       "city": "Madison",
       "state": "WI",
-      "zipCode": "53726",
-      "price": 699000,
-      "bedrooms": 6,
+      "zipCode": "53593",
+      "price": 699900,
+      "bedrooms": 3,
       "bathrooms": 2.5,
-      "squareFootage": 1965,
+      "squareFootage": 2443,
       "propertyType": "Single Family",
-      "yearBuilt": 1924,
-      "listedDate": "2026-11-25T00:00:00.000Z",
-      "daysOnMarket": 6,
-      "latitude": 43.067583,
-      "longitude": -89.415224,
+      "yearBuilt": 2026,
+      "listedDate": "2026-11-28T00:00:00.000Z",
+      "daysOnMarket": 5,
+      "latitude": 43.046893,
+      "longitude": -89.546399,
       "agent": {
-        "name": "Brandon Housley",
-        "phone": "9207231886",
-        "email": "bhousley@artisangraham.com"
+        "name": null,
+        "phone": null,
+        "email": null
       },
       "office": {
-        "name": "Artisan Graham Real Estate",
-        "phone": "6084165664"
+        "name": null,
+        "phone": null
       },
       "owner": {
         "owner1": null,
@@ -1085,21 +755,171 @@
       }
     },
     {
-      "id": "332-New-Hampton-Dr,-Oregon,-WI-53575",
-      "addressLine1": "332 New Hampton Dr",
+      "id": "512-Clarence-Rd,-Deforest,-WI-53532",
+      "addressLine1": "512 Clarence Rd",
+      "city": "Deforest",
+      "state": "WI",
+      "zipCode": "53532",
+      "price": 439900,
+      "bedrooms": 5,
+      "bathrooms": 3,
+      "squareFootage": 3070,
+      "propertyType": "Single Family",
+      "yearBuilt": 1923,
+      "listedDate": "2026-12-01T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.254028,
+      "longitude": -89.354053,
+      "agent": {
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": "Lannon Stone Realty LLC",
+        "phone": "2623334440"
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "1918-Firefly-Dr,-Madison,-WI-53718",
+      "addressLine1": "1918 Firefly Dr",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53718",
+      "price": 549900,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1720,
+      "propertyType": "Single Family",
+      "yearBuilt": 2026,
+      "listedDate": "2026-11-28T00:00:00.000Z",
+      "daysOnMarket": 5,
+      "latitude": 43.1245276,
+      "longitude": -89.2722415,
+      "agent": {
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": null,
+        "phone": null
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "15-N-5th-St,-Madison,-WI-53704",
+      "addressLine1": "15 N 5th St",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53704",
+      "price": 419900,
+      "bedrooms": 3,
+      "bathrooms": 1,
+      "squareFootage": 1108,
+      "propertyType": "Single Family",
+      "yearBuilt": 1912,
+      "listedDate": "2026-11-28T00:00:00.000Z",
+      "daysOnMarket": 5,
+      "latitude": 43.097853,
+      "longitude": -89.352924,
+      "agent": {
+        "name": "Gail Rutkowski",
+        "phone": "6088257552",
+        "email": "gail@c21affiliated.com"
+      },
+      "office": {
+        "name": "CENTURY 21 Affiliated \u2013 Sun Prairie, WI",
+        "phone": "6088257552"
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "3138-Thorp-St,-Madison,-WI-53714",
+      "addressLine1": "3138 Thorp St",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53714",
+      "price": 1000000,
+      "bedrooms": null,
+      "bathrooms": null,
+      "squareFootage": 1248,
+      "propertyType": "Multi-Family",
+      "yearBuilt": 1970,
+      "listedDate": "2026-12-01T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.099222,
+      "longitude": -89.336849,
+      "agent": {
+        "name": "Ryan Schmitz",
+        "phone": "6083450150",
+        "email": "rschmitz13@gmail.com"
+      },
+      "office": {
+        "name": "The Hub Realty",
+        "phone": null
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "456-Savannah-Dr,-Oregon,-WI-53575",
+      "addressLine1": "456 Savannah Dr",
       "city": "Oregon",
       "state": "WI",
       "zipCode": "53575",
-      "price": 549900,
+      "price": 429900,
+      "bedrooms": 3,
+      "bathrooms": 2.5,
+      "squareFootage": 1525,
+      "propertyType": "Single Family",
+      "yearBuilt": null,
+      "listedDate": "2026-12-01T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 42.9414827,
+      "longitude": -89.3775301,
+      "agent": {
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": null,
+        "phone": null
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "1652-Waverly-Way,-Sun-Prairie,-WI-53590",
+      "addressLine1": "1652 Waverly Way",
+      "city": "Sun Prairie",
+      "state": "WI",
+      "zipCode": "53590",
+      "price": 559900,
       "bedrooms": 3,
       "bathrooms": 2.5,
       "squareFootage": 1876,
       "propertyType": "Single Family",
       "yearBuilt": 2026,
-      "listedDate": "2026-11-24T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 42.942272,
-      "longitude": -89.379497,
+      "listedDate": "2026-12-01T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.2026458,
+      "longitude": -89.2412612,
       "agent": {
         "name": null,
         "phone": null,
@@ -1115,209 +935,179 @@
       }
     },
     {
-      "id": "4757-Bellflower-Dr,-Deforest,-WI-53532",
-      "addressLine1": "4757 Bellflower Dr",
-      "city": "Deforest",
+      "id": "6318-Hartford-Dr,-Madison,-WI-53719",
+      "addressLine1": "6318 Hartford Dr",
+      "city": "Madison",
       "state": "WI",
-      "zipCode": "53532",
-      "price": 616900,
-      "bedrooms": 4,
+      "zipCode": "53719",
+      "price": 450000,
+      "bedrooms": 3,
       "bathrooms": 3,
-      "squareFootage": 2971,
-      "propertyType": "Condo",
-      "yearBuilt": 2026,
-      "listedDate": "2026-11-24T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 43.216763,
-      "longitude": -89.356155,
-      "agent": {
-        "name": "Kelly S Bennett",
-        "phone": "6088259553",
-        "email": "kelly@firstweber.com"
-      },
-      "office": {
-        "name": "First Weber Real Estate Services",
-        "phone": "6088341722"
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "482-Peterson-Trl,-Oregon,-WI-53575",
-      "addressLine1": "482 Peterson Trl",
-      "city": "Oregon",
-      "state": "WI",
-      "zipCode": "53575",
-      "price": 524900,
-      "bedrooms": 4,
-      "bathrooms": 3.5,
-      "squareFootage": 2665,
+      "squareFootage": 1829,
       "propertyType": "Single Family",
-      "yearBuilt": 2021,
-      "listedDate": "2026-11-24T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 42.93559,
-      "longitude": -89.408229,
-      "agent": {
-        "name": "Brenda Murphy",
-        "phone": "6082765221",
-        "email": "murphyb@firstweber.com"
-      },
-      "office": {
-        "name": "First Weber Real Estate Services",
-        "phone": "6082747500"
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "7709-Stones-Throw-Dr,-Madison,-WI-53719",
-      "addressLine1": "7709 Stones Throw Dr",
-      "city": "Madison",
-      "state": "WI",
-      "zipCode": "53719",
-      "price": 549900,
-      "bedrooms": 3,
-      "bathrooms": 2,
-      "squareFootage": 1516,
-      "propertyType": "Single Family",
-      "yearBuilt": 2026,
-      "listedDate": "2026-11-24T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 43.0288033,
-      "longitude": -89.5195972,
-      "agent": {
-        "name": null,
-        "phone": null,
-        "email": null
-      },
-      "office": {
-        "name": null,
-        "phone": null
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "3616-Angelus-Way,-Cross-Plains,-WI-53528",
-      "addressLine1": "3616 Angelus Way",
-      "city": "Cross Plains",
-      "state": "WI",
-      "zipCode": "53528",
-      "price": 579900,
-      "bedrooms": 3,
-      "bathrooms": 2.5,
-      "squareFootage": 1880,
-      "propertyType": "Single Family",
-      "yearBuilt": 2027,
-      "listedDate": "2026-11-24T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 43.126688,
-      "longitude": -89.628717,
-      "agent": {
-        "name": null,
-        "phone": null,
-        "email": null
-      },
-      "office": {
-        "name": null,
-        "phone": null
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "1204-Out-Of-Time-Ln,-Madison,-WI-53719",
-      "addressLine1": "1204 Out Of Time Ln",
-      "city": "Madison",
-      "state": "WI",
-      "zipCode": "53719",
-      "price": 644900,
-      "bedrooms": 3,
-      "bathrooms": 2,
-      "squareFootage": 1764,
-      "propertyType": "Single Family",
-      "yearBuilt": 2027,
-      "listedDate": "2026-11-24T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 43.0404397,
-      "longitude": -89.5229027,
-      "agent": {
-        "name": null,
-        "phone": null,
-        "email": null
-      },
-      "office": {
-        "name": null,
-        "phone": null
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "4744-Vosen-Rd,-Middleton,-WI-53562",
-      "addressLine1": "4744 Vosen Rd",
-      "city": "Middleton",
-      "state": "WI",
-      "zipCode": "53562",
-      "price": 795000,
-      "bedrooms": 3,
-      "bathrooms": 2.5,
-      "squareFootage": 1950,
-      "propertyType": "Single Family",
-      "yearBuilt": 1992,
-      "listedDate": "2026-11-25T00:00:00.000Z",
-      "daysOnMarket": 6,
-      "latitude": 43.114072,
-      "longitude": -89.580479,
-      "agent": {
-        "name": "Crystal Herbrand",
-        "phone": "6082067993",
-        "email": "crystalherbrand15@gmail.com"
-      },
-      "office": {
-        "name": "Home Connection Realty",
-        "phone": "6084458275"
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "242-244-Harbour-Town-Dr,-Madison,-WI-53717",
-      "addressLine1": "242-244 Harbour Town Dr",
-      "city": "Madison",
-      "state": "WI",
-      "zipCode": "53717",
-      "price": 830000,
-      "bedrooms": 6,
-      "bathrooms": 5,
-      "squareFootage": null,
-      "propertyType": "Multi-Family",
       "yearBuilt": 1995,
-      "listedDate": "2026-11-25T00:00:00.000Z",
-      "daysOnMarket": 6,
-      "latitude": 43.067273,
-      "longitude": -89.52698,
+      "listedDate": "2026-12-01T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.015365,
+      "longitude": -89.491995,
       "agent": {
-        "name": "Eric Olson",
-        "phone": "6085759272",
-        "email": "contactmanage-bunbury@virtualproperties.com;eolson@bunburyrealtors.com"
+        "name": "Kaitlin Solomon",
+        "phone": "6087099889",
+        "email": "kaitlin@mhbrealestate.com"
       },
       "office": {
-        "name": "BUNBURY & ASSOCIATES REALTORS",
-        "phone": "6088733252"
+        "name": "MHB Real Estate",
+        "phone": "6087099886"
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "2918-Glacier-Valley-Rd,-Fitchburg,-WI-53711",
+      "addressLine1": "2918 Glacier Valley Rd",
+      "city": "Fitchburg",
+      "state": "WI",
+      "zipCode": "53711",
+      "price": 400000,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1622,
+      "propertyType": "Single Family",
+      "yearBuilt": 1978,
+      "listedDate": "2026-11-30T00:00:00.000Z",
+      "daysOnMarket": 3,
+      "latitude": 43.013385,
+      "longitude": -89.423958,
+      "agent": {
+        "name": "Joe Armentrout",
+        "phone": "6088293900",
+        "email": "armentrout23@hotmail.com"
+      },
+      "office": {
+        "name": "Pinnacle Real Estate Group",
+        "phone": "6088293900"
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "1914-Firefly-Dr,-Madison,-WI-53718",
+      "addressLine1": "1914 Firefly Dr",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53718",
+      "price": 529900,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1572,
+      "propertyType": "Single Family",
+      "yearBuilt": 2026,
+      "listedDate": "2026-12-01T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.1244463,
+      "longitude": -89.2722459,
+      "agent": {
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": null,
+        "phone": null
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "3108-Lymans-Run,-Sun-Prairie,-WI-53590",
+      "addressLine1": "3108 Lymans Run",
+      "city": "Sun Prairie",
+      "state": "WI",
+      "zipCode": "53590",
+      "price": 989000,
+      "bedrooms": 6,
+      "bathrooms": 3.5,
+      "squareFootage": 4511,
+      "propertyType": "Single Family",
+      "yearBuilt": 2010,
+      "listedDate": "2026-12-01T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.211751,
+      "longitude": -89.240951,
+      "agent": {
+        "name": "Sara White",
+        "phone": "6082133103",
+        "email": "sara@thhtrealty.com"
+      },
+      "office": {
+        "name": "Sara White Homes",
+        "phone": "6082133103"
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "Confidential-Dr,-Madison,-WI-53704",
+      "addressLine1": "Confidential Dr",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53704",
+      "price": 9900000,
+      "bedrooms": 6,
+      "bathrooms": 6.5,
+      "squareFootage": 9382,
+      "propertyType": "Single Family",
+      "yearBuilt": 2026,
+      "listedDate": "2026-12-01T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.1226,
+      "longitude": -89.3434,
+      "agent": {
+        "name": "Shelly Sprinkman",
+        "phone": "6082201453",
+        "email": "shelly@sprinkmanrealestate.com"
+      },
+      "office": {
+        "name": "Sprinkman Real Estate",
+        "phone": "6084679596"
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "1947-Firefly-Dr,-Madison,-WI-53718",
+      "addressLine1": "1947 Firefly Dr",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53718",
+      "price": 569900,
+      "bedrooms": 4,
+      "bathrooms": 2.5,
+      "squareFootage": 2097,
+      "propertyType": "Single Family",
+      "yearBuilt": 2026,
+      "listedDate": "2026-12-01T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.1254964,
+      "longitude": -89.2714982,
+      "agent": {
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": null,
+        "phone": null
       },
       "owner": {
         "owner1": null,

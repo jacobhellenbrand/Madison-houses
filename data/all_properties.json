@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-11-30T20:48:14.466544Z",
-  "totalCount": 3261,
+  "lastUpdated": "2026-12-02T05:22:36.533448Z",
+  "totalCount": 3271,
   "properties": [
     {
       "id": "360-W-Washington-Ave,-Unit-901,-Madison,-WI-53703",
@@ -100426,6 +100426,316 @@
         "phone": "6083363311"
       },
       "dateAdded": "2026-11-30T20:48:14.466544Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "7777-Elmwood-Ave,-Apt-212,-Middleton,-WI-53562",
+      "addressLine1": "7777 Elmwood Ave",
+      "city": "Middleton",
+      "state": "WI",
+      "zipCode": "53562",
+      "price": 575000,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "squareFootage": 1464,
+      "propertyType": "Condo",
+      "yearBuilt": 2002,
+      "listedDate": "2026-11-30T00:00:00.000Z",
+      "daysOnMarket": 3,
+      "latitude": 43.095467,
+      "longitude": -89.514986,
+      "agent": {
+        "name": "Audra Geldmacher",
+        "phone": "6086623434",
+        "email": "audra@gremadison.com"
+      },
+      "office": {
+        "name": "Compass Real Estate Wisconsin",
+        "phone": "6083363311"
+      },
+      "dateAdded": "2026-12-02T05:22:36.533448Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "735-S-Perry-Pkwy,-Oregon,-WI-53575",
+      "addressLine1": "735 S Perry Pkwy",
+      "city": "Oregon",
+      "state": "WI",
+      "zipCode": "53575",
+      "price": 425000,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1770,
+      "propertyType": "Single Family",
+      "yearBuilt": 1977,
+      "listedDate": "2026-11-30T00:00:00.000Z",
+      "daysOnMarket": 3,
+      "latitude": 42.917248,
+      "longitude": -89.379481,
+      "agent": {
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": null,
+        "phone": null
+      },
+      "dateAdded": "2026-12-02T05:22:36.533448Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "517-Hilltop-Dr,-Madison,-WI-53711",
+      "addressLine1": "517 Hilltop Dr",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53711",
+      "price": 450000,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "squareFootage": 1361,
+      "propertyType": "Single Family",
+      "yearBuilt": 1954,
+      "listedDate": "2026-12-01T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.055162,
+      "longitude": -89.45824,
+      "agent": {
+        "name": "Liz Lauer",
+        "phone": "6084445725",
+        "email": "liz@lauerrealtygroup.com"
+      },
+      "office": {
+        "name": "Lauer Realty Group, Inc.",
+        "phone": "6084673220"
+      },
+      "dateAdded": "2026-12-02T05:22:36.533448Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "102-Kingston-Way,-Waunakee,-WI-53597",
+      "addressLine1": "102 Kingston Way",
+      "city": "Waunakee",
+      "state": "WI",
+      "zipCode": "53597",
+      "price": 479000,
+      "bedrooms": 4,
+      "bathrooms": 2.5,
+      "squareFootage": 2184,
+      "propertyType": "Single Family",
+      "yearBuilt": 1973,
+      "listedDate": "2026-12-01T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.181486,
+      "longitude": -89.454763,
+      "agent": {
+        "name": "Acker Maly Home Team",
+        "phone": "6082122000",
+        "email": "judy@ackermaly.com"
+      },
+      "office": {
+        "name": "Remax Preferred",
+        "phone": "6088494663"
+      },
+      "dateAdded": "2026-12-02T05:22:36.533448Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "512-Clarence-Rd,-Deforest,-WI-53532",
+      "addressLine1": "512 Clarence Rd",
+      "city": "Deforest",
+      "state": "WI",
+      "zipCode": "53532",
+      "price": 439900,
+      "bedrooms": 5,
+      "bathrooms": 3,
+      "squareFootage": 3070,
+      "propertyType": "Single Family",
+      "yearBuilt": 1923,
+      "listedDate": "2026-12-01T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.254028,
+      "longitude": -89.354053,
+      "agent": {
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": "Lannon Stone Realty LLC",
+        "phone": "2623334440"
+      },
+      "dateAdded": "2026-12-02T05:22:36.533448Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "3138-Thorp-St,-Madison,-WI-53714",
+      "addressLine1": "3138 Thorp St",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53714",
+      "price": 1000000,
+      "bedrooms": null,
+      "bathrooms": null,
+      "squareFootage": 1248,
+      "propertyType": "Multi-Family",
+      "yearBuilt": 1970,
+      "listedDate": "2026-12-01T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.099222,
+      "longitude": -89.336849,
+      "agent": {
+        "name": "Ryan Schmitz",
+        "phone": "6083450150",
+        "email": "rschmitz13@gmail.com"
+      },
+      "office": {
+        "name": "The Hub Realty",
+        "phone": null
+      },
+      "dateAdded": "2026-12-02T05:22:36.533448Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "6318-Hartford-Dr,-Madison,-WI-53719",
+      "addressLine1": "6318 Hartford Dr",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53719",
+      "price": 450000,
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "squareFootage": 1829,
+      "propertyType": "Single Family",
+      "yearBuilt": 1995,
+      "listedDate": "2026-12-01T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.015365,
+      "longitude": -89.491995,
+      "agent": {
+        "name": "Kaitlin Solomon",
+        "phone": "6087099889",
+        "email": "kaitlin@mhbrealestate.com"
+      },
+      "office": {
+        "name": "MHB Real Estate",
+        "phone": "6087099886"
+      },
+      "dateAdded": "2026-12-02T05:22:36.533448Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "2918-Glacier-Valley-Rd,-Fitchburg,-WI-53711",
+      "addressLine1": "2918 Glacier Valley Rd",
+      "city": "Fitchburg",
+      "state": "WI",
+      "zipCode": "53711",
+      "price": 400000,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1622,
+      "propertyType": "Single Family",
+      "yearBuilt": 1978,
+      "listedDate": "2026-11-30T00:00:00.000Z",
+      "daysOnMarket": 3,
+      "latitude": 43.013385,
+      "longitude": -89.423958,
+      "agent": {
+        "name": "Joe Armentrout",
+        "phone": "6088293900",
+        "email": "armentrout23@hotmail.com"
+      },
+      "office": {
+        "name": "Pinnacle Real Estate Group",
+        "phone": "6088293900"
+      },
+      "dateAdded": "2026-12-02T05:22:36.533448Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "3108-Lymans-Run,-Sun-Prairie,-WI-53590",
+      "addressLine1": "3108 Lymans Run",
+      "city": "Sun Prairie",
+      "state": "WI",
+      "zipCode": "53590",
+      "price": 989000,
+      "bedrooms": 6,
+      "bathrooms": 3.5,
+      "squareFootage": 4511,
+      "propertyType": "Single Family",
+      "yearBuilt": 2010,
+      "listedDate": "2026-12-01T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.211751,
+      "longitude": -89.240951,
+      "agent": {
+        "name": "Sara White",
+        "phone": "6082133103",
+        "email": "sara@thhtrealty.com"
+      },
+      "office": {
+        "name": "Sara White Homes",
+        "phone": "6082133103"
+      },
+      "dateAdded": "2026-12-02T05:22:36.533448Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "Confidential-Dr,-Madison,-WI-53704",
+      "addressLine1": "Confidential Dr",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53704",
+      "price": 9900000,
+      "bedrooms": 6,
+      "bathrooms": 6.5,
+      "squareFootage": 9382,
+      "propertyType": "Single Family",
+      "yearBuilt": 2026,
+      "listedDate": "2026-12-01T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.1226,
+      "longitude": -89.3434,
+      "agent": {
+        "name": "Shelly Sprinkman",
+        "phone": "6082201453",
+        "email": "shelly@sprinkmanrealestate.com"
+      },
+      "office": {
+        "name": "Sprinkman Real Estate",
+        "phone": "6084679596"
+      },
+      "dateAdded": "2026-12-02T05:22:36.533448Z",
       "owner": {
         "owner1": null,
         "owner2": null
