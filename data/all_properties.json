@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-02T05:22:36.533448Z",
-  "totalCount": 3271,
+  "lastUpdated": "2026-12-03T09:48:06.808432Z",
+  "totalCount": 3274,
   "properties": [
     {
       "id": "360-W-Washington-Ave,-Unit-901,-Madison,-WI-53703",
@@ -100736,6 +100736,99 @@
         "phone": "6084679596"
       },
       "dateAdded": "2026-12-02T05:22:36.533448Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "1316-Moline-St,-Stoughton,-WI-53589",
+      "addressLine1": "1316 Moline St",
+      "city": "Stoughton",
+      "state": "WI",
+      "zipCode": "53589",
+      "price": 449000,
+      "bedrooms": 4,
+      "bathrooms": 2,
+      "squareFootage": 1754,
+      "propertyType": "Single Family",
+      "yearBuilt": 1995,
+      "listedDate": "2026-12-02T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 42.912644,
+      "longitude": -89.204656,
+      "agent": {
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": null,
+        "phone": null
+      },
+      "dateAdded": "2026-12-03T09:48:06.808432Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "730-Cozy-Farm-Rd,-Waunakee,-WI-53597",
+      "addressLine1": "730 Cozy Farm Rd",
+      "city": "Waunakee",
+      "state": "WI",
+      "zipCode": "53597",
+      "price": 489900,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1516,
+      "propertyType": "Multi-Family",
+      "yearBuilt": null,
+      "listedDate": "2026-12-02T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.1939046,
+      "longitude": -89.4393906,
+      "agent": {
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": null,
+        "phone": null
+      },
+      "dateAdded": "2026-12-03T09:48:06.808432Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "3324-Milwaukee-St,-Madison,-WI-53714",
+      "addressLine1": "3324 Milwaukee St",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53714",
+      "price": 2700000,
+      "bedrooms": null,
+      "bathrooms": null,
+      "squareFootage": null,
+      "propertyType": "Multi-Family",
+      "yearBuilt": 1973,
+      "listedDate": "2026-12-02T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.10004,
+      "longitude": -89.33221,
+      "agent": {
+        "name": "Ryan Schmitz",
+        "phone": "6083450150",
+        "email": "rschmitz13@gmail.com"
+      },
+      "office": {
+        "name": "The Hub Realty",
+        "phone": null
+      },
+      "dateAdded": "2026-12-03T09:48:06.808432Z",
       "owner": {
         "owner1": null,
         "owner2": null

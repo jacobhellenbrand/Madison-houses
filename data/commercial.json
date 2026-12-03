@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-02T05:30:32.841847Z",
+  "lastUpdated": "2026-12-03T09:57:26.398064Z",
   "source": "City of Madison Building Inspection",
   "sourceUrl": "https://cityreports.cityofmadison.com/CityReports/ReportViewer/ReportViewer/?ReportPath=/Web%20Access/Building/Permits/Construction%20Summary",
-  "totalCount": 13,
+  "totalCount": 12,
   "proposals": [
     {
       "id": "BLDNCC-2026-25582",
@@ -19,38 +19,6 @@
       "contractor": "TRIUMPH CONSTRUCTION LLC",
       "contractorAddress": "W8851 NIBLICK RD, BEAVER DAM, WI 53916",
       "category": "Renovation"
-    },
-    {
-      "id": "BLDNCC-2026-23152",
-      "permitNumber": "BLDNCC-2026-23152",
-      "use": "OFFICE, BANK, PROFESSIONAL",
-      "address": "1 E MAIN ST 302",
-      "buildingSqft": "4,469",
-      "estimatedCost": "$50,807",
-      "feesPaid": "$740",
-      "owner": "ONE EAST MAIN ASSOCIATES",
-      "ownerAddress": "LTD PRT, 10 E DOTY ST # 300, MADISON, WI 53703-5120",
-      "description": "ALTERATION TO EXISTING SUITE TO CREATE VACANT SUITE",
-      "issuanceDate": "11/02/2026",
-      "contractor": "VOGEL BROTHERS",
-      "contractorAddress": "PO BOX 7696, MADISON, WI 53707",
-      "category": "Renovation"
-    },
-    {
-      "id": "BLDNCC-2026-24213",
-      "permitNumber": "BLDNCC-2026-24213",
-      "use": "OFFICE, BANK, PROFESSIONAL",
-      "address": "10 E DOTY ST 519",
-      "buildingSqft": "1,386",
-      "estimatedCost": "$99,893",
-      "feesPaid": "$1,252",
-      "owner": "INSURANCE BUILDING",
-      "ownerAddress": "ASSOCIATES LTD PRTSHP, 10 E DOTY ST # 300, MADISON, WI 53703-5120",
-      "description": "KFORCE - ALTERATION FOR NEW TENANT",
-      "issuanceDate": "11/02/2026",
-      "contractor": "VOGEL BROTHERS",
-      "contractorAddress": "PO BOX 7696, MADISON, WI 53707",
-      "category": "Tenant Buildout"
     },
     {
       "id": "BLDNCC-2026-22099",
@@ -210,6 +178,22 @@
       "issuanceDate": "11/09/2026",
       "contractor": "OAKBROOK CORPORATION",
       "contractorAddress": "2 SCIENCE CT #200, MADISON, 53711",
+      "category": "Tenant Buildout"
+    },
+    {
+      "id": "BLDNCC-2026-20066",
+      "permitNumber": "BLDNCC-2026-20066",
+      "use": "OFFICE, BANK, PROFESSIONAL",
+      "address": "603 SCIENCE DR",
+      "buildingSqft": "10,165",
+      "estimatedCost": "$216,352",
+      "feesPaid": "$3,189",
+      "owner": "UNIVERSITY RESEARCH PARK",
+      "ownerAddress": "INC, 505 S ROSA RD # 201, MADISON, WI 53719",
+      "description": "ABBVIE - NEW TENANT ALTERATION",
+      "issuanceDate": "11/12/2026",
+      "contractor": "VOGEL BROTHERS",
+      "contractorAddress": "PO BOX 7696, MADISON, WI 53707",
       "category": "Tenant Buildout"
     }
   ]

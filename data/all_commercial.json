@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-02T05:30:32.841847Z",
-  "totalCount": 264,
+  "lastUpdated": "2026-12-03T09:57:26.398064Z",
+  "totalCount": 265,
   "proposals": [
     {
       "id": "2066-Helena-St",
@@ -4329,6 +4329,23 @@
       "contractorAddress": "2 SCIENCE CT #200, MADISON, 53711",
       "category": "Tenant Buildout",
       "dateAdded": "2026-12-02T05:30:32.841847Z"
+    },
+    {
+      "id": "BLDNCC-2026-20066",
+      "permitNumber": "BLDNCC-2026-20066",
+      "use": "OFFICE, BANK, PROFESSIONAL",
+      "address": "603 SCIENCE DR",
+      "buildingSqft": "10,165",
+      "estimatedCost": "$216,352",
+      "feesPaid": "$3,189",
+      "owner": "UNIVERSITY RESEARCH PARK",
+      "ownerAddress": "INC, 505 S ROSA RD # 201, MADISON, WI 53719",
+      "description": "ABBVIE - NEW TENANT ALTERATION",
+      "issuanceDate": "11/12/2026",
+      "contractor": "VOGEL BROTHERS",
+      "contractorAddress": "PO BOX 7696, MADISON, WI 53707",
+      "category": "Tenant Buildout",
+      "dateAdded": "2026-12-03T09:57:26.398064Z"
     }
   ]
 }
