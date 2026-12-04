@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-03T09:57:26.398064Z",
+  "lastUpdated": "2026-12-04T16:46:36.839836Z",
   "source": "City of Madison Building Inspection",
   "sourceUrl": "https://cityreports.cityofmadison.com/CityReports/ReportViewer/ReportViewer/?ReportPath=/Web%20Access/Building/Permits/Construction%20Summary",
-  "totalCount": 12,
+  "totalCount": 14,
   "proposals": [
     {
       "id": "BLDNCC-2026-25582",
@@ -19,22 +19,6 @@
       "contractor": "TRIUMPH CONSTRUCTION LLC",
       "contractorAddress": "W8851 NIBLICK RD, BEAVER DAM, WI 53916",
       "category": "Renovation"
-    },
-    {
-      "id": "BLDNCC-2026-22099",
-      "permitNumber": "BLDNCC-2026-22099",
-      "use": "OFFICE, BANK, PROFESSIONAL",
-      "address": "122 E OLIN AVE 110",
-      "buildingSqft": "1,394",
-      "estimatedCost": "$10,000",
-      "feesPaid": "$262",
-      "owner": "OLIN AVENUE LLC",
-      "ownerAddress": "222 NORTH ST, 222 NORTH ST, MADISON, WI 53704",
-      "description": "NIGHT OWL SUPPORT SYSTEMS - EXISTING TENANT ALTERATION",
-      "issuanceDate": "11/03/2026",
-      "contractor": "KSW CONSTRUCTION INC",
-      "contractorAddress": "1100 JOHN P LIVESEY BLVD, VERONA, WI 53593",
-      "category": "Tenant Buildout"
     },
     {
       "id": "BLDNCC-2026-23507",
@@ -194,6 +178,54 @@
       "issuanceDate": "11/12/2026",
       "contractor": "VOGEL BROTHERS",
       "contractorAddress": "PO BOX 7696, MADISON, WI 53707",
+      "category": "Tenant Buildout"
+    },
+    {
+      "id": "BLDNCC-2026-25346",
+      "permitNumber": "BLDNCC-2026-25346",
+      "use": "OFFICE, BANK, PROFESSIONAL",
+      "address": "605 JUNCTION RD",
+      "buildingSqft": "2,578",
+      "estimatedCost": "$92,000",
+      "feesPaid": "$1,204",
+      "owner": "MADISON PORTOFINO PL LLC",
+      "ownerAddress": "ATTN FLAD DEVELOPMENT, 3330 UNIVERSITY AVE # 206, MADISON, WI 53705",
+      "description": "FORWARD VET - ALTERATION FOR NEW TENANT",
+      "issuanceDate": "11/23/2026",
+      "contractor": "TECHNICS CONSTRUCTION",
+      "contractorAddress": "2609 PORTAGE RD, MADISON, WI 53704",
+      "category": "Tenant Buildout"
+    },
+    {
+      "id": "BLDNCC-2026-26483",
+      "permitNumber": "BLDNCC-2026-26483",
+      "use": "OFFICE, BANK, PROFESSIONAL",
+      "address": "6102 AMERICAN PKWY",
+      "buildingSqft": "1,920",
+      "estimatedCost": "$5,000",
+      "feesPaid": "$155",
+      "owner": "AMERICAN FAMILY INSURANCE",
+      "ownerAddress": "6000 AMERICAN PKY, 6000 AMERICAN PKY, MADISON, WI 53783",
+      "description": "AMERICAN FAMILY- FLOOR B2: INTERIOR ALTERATION TO CREATE WHITE BOX SPACE",
+      "issuanceDate": "11/23/2026",
+      "contractor": "BORCHARDT, S&R BUILDERS",
+      "contractorAddress": "1606 MONTICELLO LN, WAUNAKEE, WI 53597",
+      "category": "Tenant Buildout"
+    },
+    {
+      "id": "BLDNCC-2026-23366",
+      "permitNumber": "BLDNCC-2026-23366",
+      "use": "OFFICE, BANK, PROFESSIONAL",
+      "address": "645 JUNCTION RD",
+      "buildingSqft": "993",
+      "estimatedCost": "$12,326",
+      "feesPaid": "$243",
+      "owner": "SUMMIT CREDIT UNION",
+      "ownerAddress": "PO BOX 8046, PO BOX 8046, MADISON, WI 53708",
+      "description": "SUMMIT CREDIT UNION - EXISTING TENANT ALTERATION TO RECEPTION",
+      "issuanceDate": "11/24/2026",
+      "contractor": "PREMIER BUILDING SOLUTIONS LLC",
+      "contractorAddress": "2581 STATE RD 92, MOUNT HOREB, WI 53572",
       "category": "Tenant Buildout"
     }
   ]
