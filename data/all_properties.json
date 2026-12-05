@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-04T16:38:17.879644Z",
-  "totalCount": 3279,
+  "lastUpdated": "2026-12-05T16:48:19.993415Z",
+  "totalCount": 3287,
   "properties": [
     {
       "id": "360-W-Washington-Ave,-Unit-901,-Madison,-WI-53703",
@@ -100984,6 +100984,254 @@
         "phone": "2627283418"
       },
       "dateAdded": "2026-12-04T16:38:17.879644Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "6284-Stone-Gate-Dr,-Fitchburg,-WI-53719",
+      "addressLine1": "6284 Stone Gate Dr",
+      "city": "Fitchburg",
+      "state": "WI",
+      "zipCode": "53719",
+      "price": 499900,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1830,
+      "propertyType": "Single Family",
+      "yearBuilt": 2019,
+      "listedDate": "2026-12-04T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.000925,
+      "longitude": -89.481161,
+      "agent": {
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": null,
+        "phone": null
+      },
+      "dateAdded": "2026-12-05T16:48:19.993415Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "2160-Zor-Ct,-Stoughton,-WI-53589",
+      "addressLine1": "2160 Zor Ct",
+      "city": "Stoughton",
+      "state": "WI",
+      "zipCode": "53589",
+      "price": 450000,
+      "bedrooms": 3,
+      "bathrooms": 1.5,
+      "squareFootage": 2600,
+      "propertyType": "Single Family",
+      "yearBuilt": 1960,
+      "listedDate": "2026-12-03T00:00:00.000Z",
+      "daysOnMarket": 3,
+      "latitude": 42.964126,
+      "longitude": -89.278746,
+      "agent": {
+        "name": "Anne Baranski",
+        "phone": "6084452370",
+        "email": "anne@foreverhomerealestate.com"
+      },
+      "office": {
+        "name": "Badger Realty Team",
+        "phone": "6088399777"
+      },
+      "dateAdded": "2026-12-05T16:48:19.993415Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "241-249-Talon-Pl,-Sun-Prairie,-WI-53590",
+      "addressLine1": "241-249 Talon Pl",
+      "city": "Sun Prairie",
+      "state": "WI",
+      "zipCode": "53590",
+      "price": 800000,
+      "bedrooms": 8,
+      "bathrooms": 6,
+      "squareFootage": null,
+      "propertyType": "Multi-Family",
+      "yearBuilt": 2001,
+      "listedDate": "2026-12-01T00:00:00.000Z",
+      "daysOnMarket": 5,
+      "latitude": 43.17863,
+      "longitude": -89.224311,
+      "agent": {
+        "name": "Alan Mikkelson",
+        "phone": "6087645400",
+        "email": "badgerrealty@gmail.com"
+      },
+      "office": {
+        "name": "eXp Realty - Ferraro Real Estate Team",
+        "phone": "6088381377"
+      },
+      "dateAdded": "2026-12-05T16:48:19.993415Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "2841-Century-Harbor-Rd,-Apt-3,-Middleton,-WI-53562",
+      "addressLine1": "2841 Century Harbor Rd",
+      "city": "Middleton",
+      "state": "WI",
+      "zipCode": "53562",
+      "price": 469900,
+      "bedrooms": 2,
+      "bathrooms": 1.5,
+      "squareFootage": 1250,
+      "propertyType": "Condo",
+      "yearBuilt": 1973,
+      "listedDate": "2026-12-04T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.104826,
+      "longitude": -89.484616,
+      "agent": {
+        "name": "Seth Pfaehler",
+        "phone": "6083384812",
+        "email": "seth@themcgradygroup.com"
+      },
+      "office": {
+        "name": "The Mcgrady Group, Llc",
+        "phone": "6087723640"
+      },
+      "dateAdded": "2026-12-05T16:48:19.993415Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "4475-County-Hwy,-J,-Mount-Horeb,-WI-53572",
+      "addressLine1": "4475 County Hwy",
+      "city": "Mount Horeb",
+      "state": "WI",
+      "zipCode": "53572",
+      "price": 583200,
+      "bedrooms": 3,
+      "bathrooms": 2.5,
+      "squareFootage": 2078,
+      "propertyType": "Single Family",
+      "yearBuilt": 1900,
+      "listedDate": "2026-12-04T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.045718,
+      "longitude": -89.676312,
+      "agent": {
+        "name": "Brandon Buell",
+        "phone": "6082154143",
+        "email": "brandon@buellhomes.com"
+      },
+      "office": {
+        "name": "Realty Executives Cooper Spransy, Inc",
+        "phone": "6086617900"
+      },
+      "dateAdded": "2026-12-05T16:48:19.993415Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "703-Cozy-Farm-Rd,-Waunakee,-WI-53597",
+      "addressLine1": "703 Cozy Farm Rd",
+      "city": "Waunakee",
+      "state": "WI",
+      "zipCode": "53597",
+      "price": 449900,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "squareFootage": 1372,
+      "propertyType": "Multi-Family",
+      "yearBuilt": null,
+      "listedDate": "2026-12-02T00:00:00.000Z",
+      "daysOnMarket": 4,
+      "latitude": 43.1943924,
+      "longitude": -89.4410282,
+      "agent": {
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": null,
+        "phone": null
+      },
+      "dateAdded": "2026-12-05T16:48:19.993415Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "360-W-Washington-Ave,-Unit-304,-Madison,-WI-53703",
+      "addressLine1": "360 W Washington Ave",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53703",
+      "price": 429900,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "squareFootage": 1238,
+      "propertyType": "Condo",
+      "yearBuilt": 2003,
+      "listedDate": "2026-12-03T00:00:00.000Z",
+      "daysOnMarket": 3,
+      "latitude": 43.072274,
+      "longitude": -89.389457,
+      "agent": {
+        "name": "Heidi Kopras",
+        "phone": "6083479828",
+        "email": "heidi@homelobster.com"
+      },
+      "office": {
+        "name": "Restaino & Associates Realtors - Fitchburg",
+        "phone": "6088337777"
+      },
+      "dateAdded": "2026-12-05T16:48:19.993415Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "1010-Farwell-Ct,-Madison,-WI-53704",
+      "addressLine1": "1010 Farwell Ct",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53704",
+      "price": 9900000,
+      "bedrooms": 6,
+      "bathrooms": 6.5,
+      "squareFootage": 9382,
+      "propertyType": "Single Family",
+      "yearBuilt": 2026,
+      "listedDate": "2026-12-01T00:00:00.000Z",
+      "daysOnMarket": 5,
+      "latitude": 43.119772,
+      "longitude": -89.379051,
+      "agent": {
+        "name": "Shelly Sprinkman",
+        "phone": "6082201453",
+        "email": "shelly@sprinkmanrealestate.com"
+      },
+      "office": {
+        "name": "Sprinkman Real Estate",
+        "phone": "6084679596"
+      },
+      "dateAdded": "2026-12-05T16:48:19.993415Z",
       "owner": {
         "owner1": null,
         "owner2": null

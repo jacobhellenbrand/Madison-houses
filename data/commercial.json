@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-04T16:46:36.839836Z",
+  "lastUpdated": "2026-12-05T16:56:52.955315Z",
   "source": "City of Madison Building Inspection",
   "sourceUrl": "https://cityreports.cityofmadison.com/CityReports/ReportViewer/ReportViewer/?ReportPath=/Web%20Access/Building/Permits/Construction%20Summary",
-  "totalCount": 14,
+  "totalCount": 16,
   "proposals": [
     {
       "id": "BLDNCC-2026-25582",
@@ -19,22 +19,6 @@
       "contractor": "TRIUMPH CONSTRUCTION LLC",
       "contractorAddress": "W8851 NIBLICK RD, BEAVER DAM, WI 53916",
       "category": "Renovation"
-    },
-    {
-      "id": "BLDNCC-2026-23507",
-      "permitNumber": "BLDNCC-2026-23507",
-      "use": "OFFICE, BANK, PROFESSIONAL",
-      "address": "2017 WINNEBAGO ST 103",
-      "buildingSqft": "1,500",
-      "estimatedCost": "$1,500",
-      "feesPaid": "$180",
-      "owner": "JET VENTURE LLC",
-      "ownerAddress": "2002 ATWOOD AVE # 212, 2002 ATWOOD AVE # 212, MADISON, WI 53704",
-      "description": "BLUE CAT STATIONARY - NEW TENANT ALTERATION",
-      "issuanceDate": "11/04/2026",
-      "contractor": "OWNER",
-      "contractorAddress": "",
-      "category": "Tenant Buildout"
     },
     {
       "id": "BLDNCC-2026-12082",
@@ -226,6 +210,54 @@
       "issuanceDate": "11/24/2026",
       "contractor": "PREMIER BUILDING SOLUTIONS LLC",
       "contractorAddress": "2581 STATE RD 92, MOUNT HOREB, WI 53572",
+      "category": "Tenant Buildout"
+    },
+    {
+      "id": "BLDNCC-2026-21576",
+      "permitNumber": "BLDNCC-2026-21576",
+      "use": "OFFICE, BANK, PROFESSIONAL",
+      "address": "915 NORTH STAR DR",
+      "buildingSqft": "3,410",
+      "estimatedCost": "$160,000",
+      "feesPaid": "$2,010",
+      "owner": "GREYROCK AT GRANDVIEW B3",
+      "ownerAddress": "LLC, 708 RIVER PL, MADISON, WI 53716",
+      "description": "THE LOFT HAIR SALON - NEW TENANT ALTERATION",
+      "issuanceDate": "11/13/2026",
+      "contractor": "TJK DESIGN BUILD INC",
+      "contractorAddress": "612 W MAIN ST #201, MADISON, WI 53703",
+      "category": "Tenant Buildout"
+    },
+    {
+      "id": "BLDNCC-2026-24638",
+      "permitNumber": "BLDNCC-2026-24638",
+      "use": "STORES/MERCANTILE",
+      "address": "202 N FIRST ST",
+      "buildingSqft": "300",
+      "estimatedCost": "$10,432",
+      "feesPaid": "$256",
+      "owner": "MADISON METRO SEWERAGE",
+      "ownerAddress": "DISTRICT STATION 2, 1610 MOORLAND RD, MADISON, WI 53713-3324",
+      "description": "CAN-D SHOP - UNIT 420 - NEW TENANT ALTERATION",
+      "issuanceDate": "11/30/2026",
+      "contractor": "FORBAIR GROUP INC",
+      "contractorAddress": "6290 MARY IDA DR, DEFOREST, WI 53532",
+      "category": "Tenant Buildout"
+    },
+    {
+      "id": "BLDNCC-2026-21998",
+      "permitNumber": "BLDNCC-2026-21998",
+      "use": "STORES/MERCANTILE",
+      "address": "2025 ATWOOD AVE",
+      "buildingSqft": "698",
+      "estimatedCost": "$17,000",
+      "feesPaid": "$322",
+      "owner": "ATWOODAMOTH LLC",
+      "ownerAddress": "2009 ATWOOD AVE # 2R, MADISON, WI 53704",
+      "description": "POCKET CHEESE - NEW TENANT ALTERATION",
+      "issuanceDate": "12/04/2026",
+      "contractor": "OWNER",
+      "contractorAddress": "",
       "category": "Tenant Buildout"
     }
   ]
