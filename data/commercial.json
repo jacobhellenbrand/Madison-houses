@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-05T16:56:52.955315Z",
+  "lastUpdated": "2026-12-06T16:57:50.959690Z",
   "source": "City of Madison Building Inspection",
   "sourceUrl": "https://cityreports.cityofmadison.com/CityReports/ReportViewer/ReportViewer/?ReportPath=/Web%20Access/Building/Permits/Construction%20Summary",
-  "totalCount": 16,
+  "totalCount": 18,
   "proposals": [
     {
       "id": "BLDNCC-2026-25582",
@@ -258,6 +258,38 @@
       "issuanceDate": "12/04/2026",
       "contractor": "OWNER",
       "contractorAddress": "",
+      "category": "Tenant Buildout"
+    },
+    {
+      "id": "BLDNCC-2026-24702",
+      "permitNumber": "BLDNCC-2026-24702",
+      "use": "TAVERN & RESTAURANT",
+      "address": "1511 MONROE ST",
+      "buildingSqft": "1,420",
+      "estimatedCost": "$80,000",
+      "feesPaid": "$1,033",
+      "owner": "1511 MONROE ST, LLC",
+      "ownerAddress": "3801 REGENT ST LOWER LEVEL, 1511 MONROE ST, MADISON, WI 53705",
+      "description": "NO BRAND LLC - NEW TENANT ALTERATION",
+      "issuanceDate": "11/20/2026",
+      "contractor": "NO LOGO LLC",
+      "contractorAddress": "112 E MIFFLIN ST, MADISON, WI 53703",
+      "category": "Tenant Buildout"
+    },
+    {
+      "id": "BLDNCC-2026-23303",
+      "permitNumber": "BLDNCC-2026-23303",
+      "use": "TAVERN & RESTAURANT",
+      "address": "317 N BASSETT ST",
+      "buildingSqft": "1,500",
+      "estimatedCost": "$174,000",
+      "feesPaid": "$2,069",
+      "owner": "437 GORHAM ACQUISITION, LLC",
+      "ownerAddress": "437 W GORHAM STREET, 437 W GORHAM STREET, MADISON, WI 53703",
+      "description": "PLAYABOWLS - NEW TENANT ALTERATION",
+      "issuanceDate": "12/02/2026",
+      "contractor": "CAPITOL CONSTRUCTION SOLUTIONS  INC",
+      "contractorAddress": "1050 W ROUTE 126, PLAINFIELD, IL 60544",
       "category": "Tenant Buildout"
     }
   ]

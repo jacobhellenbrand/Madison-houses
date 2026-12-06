@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-05T16:48:19.993415Z",
-  "totalCount": 3287,
+  "lastUpdated": "2026-12-06T16:47:54.010669Z",
+  "totalCount": 3291,
   "properties": [
     {
       "id": "360-W-Washington-Ave,-Unit-901,-Madison,-WI-53703",
@@ -101232,6 +101232,130 @@
         "phone": "6084679596"
       },
       "dateAdded": "2026-12-05T16:48:19.993415Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "6606-Longhorn-Ln,-Sun-Prairie,-WI-53590",
+      "addressLine1": "6606 Longhorn Ln",
+      "city": "Sun Prairie",
+      "state": "WI",
+      "zipCode": "53590",
+      "price": 710000,
+      "bedrooms": 4,
+      "bathrooms": 3.5,
+      "squareFootage": 3340,
+      "propertyType": "Single Family",
+      "yearBuilt": 2006,
+      "listedDate": "2026-12-03T00:00:00.000Z",
+      "daysOnMarket": 4,
+      "latitude": 43.210084,
+      "longitude": -89.222454,
+      "agent": {
+        "name": "Judy Reed",
+        "phone": "6088480111",
+        "email": "judy@trmckenzie.com"
+      },
+      "office": {
+        "name": "EXIT REALTY HGM",
+        "phone": "6088384457"
+      },
+      "dateAdded": "2026-12-06T16:47:54.010669Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "2901-Interlaken-Pass,-Madison,-WI-53719",
+      "addressLine1": "2901 Interlaken Pass",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53719",
+      "price": 579900,
+      "bedrooms": 5,
+      "bathrooms": 3.5,
+      "squareFootage": 2927,
+      "propertyType": "Single Family",
+      "yearBuilt": 2004,
+      "listedDate": "2026-12-03T00:00:00.000Z",
+      "daysOnMarket": 4,
+      "latitude": 43.020847,
+      "longitude": -89.513847,
+      "agent": {
+        "name": "Ryan Oliversen",
+        "phone": "6084458856",
+        "email": "roliversen@bunburyrealtors.com"
+      },
+      "office": {
+        "name": "Collective Real Estate Group",
+        "phone": "6086627777"
+      },
+      "dateAdded": "2026-12-06T16:47:54.010669Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "2709-Telemark-Trl,-Stoughton,-WI-53589",
+      "addressLine1": "2709 Telemark Trl",
+      "city": "Stoughton",
+      "state": "WI",
+      "zipCode": "53589",
+      "price": 424900,
+      "bedrooms": 3,
+      "bathrooms": 2.5,
+      "squareFootage": 1517,
+      "propertyType": "Single Family",
+      "yearBuilt": 2023,
+      "listedDate": "2026-12-04T00:00:00.000Z",
+      "daysOnMarket": 3,
+      "latitude": 42.924727,
+      "longitude": -89.256343,
+      "agent": {
+        "name": "Joanne Delpizzo & Associates",
+        "phone": "6084699109",
+        "email": "joannedelpizzo@kw.com"
+      },
+      "office": {
+        "name": "STARK COMPANY",
+        "phone": "6088738181"
+      },
+      "dateAdded": "2026-12-06T16:47:54.010669Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "1408-Schoepp-Ln,-Cross-Plains,-WI-53528",
+      "addressLine1": "1408 Schoepp Ln",
+      "city": "Cross Plains",
+      "state": "WI",
+      "zipCode": "53528",
+      "price": 590000,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1810,
+      "propertyType": "Single Family",
+      "yearBuilt": 2022,
+      "listedDate": "2026-12-03T00:00:00.000Z",
+      "daysOnMarket": 4,
+      "latitude": 43.110729,
+      "longitude": -89.670068,
+      "agent": {
+        "name": "Living In Madison Real Estate Group",
+        "phone": null,
+        "email": "mari@livinginmadison.com"
+      },
+      "office": {
+        "name": "Keller Williams Realty",
+        "phone": "6088310800"
+      },
+      "dateAdded": "2026-12-06T16:47:54.010669Z",
       "owner": {
         "owner1": null,
         "owner2": null
