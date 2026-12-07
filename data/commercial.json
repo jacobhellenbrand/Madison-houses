@@ -1,25 +1,9 @@
 {
-  "lastUpdated": "2026-12-06T16:57:50.959690Z",
+  "lastUpdated": "2026-12-07T21:31:40.697856Z",
   "source": "City of Madison Building Inspection",
   "sourceUrl": "https://cityreports.cityofmadison.com/CityReports/ReportViewer/ReportViewer/?ReportPath=/Web%20Access/Building/Permits/Construction%20Summary",
-  "totalCount": 18,
+  "totalCount": 20,
   "proposals": [
-    {
-      "id": "BLDNCC-2026-25582",
-      "permitNumber": "BLDNCC-2026-25582",
-      "use": "FIVE AND MORE FAMILY",
-      "address": "633 N HENRY ST",
-      "buildingSqft": "1,654",
-      "estimatedCost": "$13,000",
-      "feesPaid": "$243",
-      "owner": "WATERFRONT APARTMENTS LLC",
-      "ownerAddress": "725 E JOHNSON ST, MADISON, WI 53703",
-      "description": "THE WATERFRONT APARTMENTS - FIRST FLOOR COMMON AREAS ALTERATION",
-      "issuanceDate": "11/06/2026",
-      "contractor": "TRIUMPH CONSTRUCTION LLC",
-      "contractorAddress": "W8851 NIBLICK RD, BEAVER DAM, WI 53916",
-      "category": "Renovation"
-    },
     {
       "id": "BLDNCC-2026-12082",
       "permitNumber": "BLDNCC-2026-12082",
@@ -291,6 +275,54 @@
       "contractor": "CAPITOL CONSTRUCTION SOLUTIONS  INC",
       "contractorAddress": "1050 W ROUTE 126, PLAINFIELD, IL 60544",
       "category": "Tenant Buildout"
+    },
+    {
+      "id": "BLDNCC-2026-11641",
+      "permitNumber": "BLDNCC-2026-11641",
+      "use": "TAVERN & RESTAURANT",
+      "address": "729 GLENWAY ST",
+      "buildingSqft": "630",
+      "estimatedCost": "$100,000",
+      "feesPaid": "$1,225",
+      "owner": "723 GLENWAY LLC",
+      "ownerAddress": "2417 UNIVERSITY AVE, MADISON, WI 53726",
+      "description": "MADISON CHOCOLATE COMPANY - EXISTING TENANT ALTERATION",
+      "issuanceDate": "12/01/2026",
+      "contractor": "OWNER",
+      "contractorAddress": "",
+      "category": "Tenant Buildout"
+    },
+    {
+      "id": "BLDRPR-2026-27961",
+      "permitNumber": "BLDRPR-2026-27961",
+      "use": "TAVERN & RESTAURANT",
+      "address": "7345 MINERAL POINT RD",
+      "buildingSqft": "0",
+      "estimatedCost": "$41,000",
+      "feesPaid": "$451",
+      "owner": "",
+      "ownerAddress": "",
+      "description": "INTERIOR NONSTRUCTURAL DEMOLITION NOT TO AFFECT TOILET ROOMS, EXITS, OR FIRE RATINGS",
+      "issuanceDate": "12/03/2026",
+      "contractor": "HAMANN CONSTRUCTION COMPANY",
+      "contractorAddress": "4613 CUSTER ST, MANITOWOC, WI 54220",
+      "category": "Tenant Buildout"
+    },
+    {
+      "id": "BLDNCC-2026-24774",
+      "permitNumber": "BLDNCC-2026-24774",
+      "use": "CHURCHES & RELIGIOUS",
+      "address": "401 S OWEN DR",
+      "buildingSqft": "2,936",
+      "estimatedCost": "$700,000",
+      "feesPaid": "$7,907",
+      "owner": "OUR LADY QUEEN OF PEACE",
+      "ownerAddress": "401 S OWEN DR, 401 S OWEN DR, MADISON, WI 53711",
+      "description": "QUEEN OF PEACE - BASEMENT KITCHEN REMODEL",
+      "issuanceDate": "11/10/2026",
+      "contractor": "DANIELS CONSTRUCTION",
+      "contractorAddress": "919 APPLEGATE RD, MADISON, WI 53713",
+      "category": "Renovation"
     }
   ]
 }

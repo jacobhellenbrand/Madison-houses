@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-06T16:57:50.959690Z",
-  "totalCount": 273,
+  "lastUpdated": "2026-12-07T21:31:40.697856Z",
+  "totalCount": 276,
   "proposals": [
     {
       "id": "2066-Helena-St",
@@ -4482,6 +4482,57 @@
       "contractorAddress": "1050 W ROUTE 126, PLAINFIELD, IL 60544",
       "category": "Tenant Buildout",
       "dateAdded": "2026-12-06T16:57:50.959690Z"
+    },
+    {
+      "id": "BLDNCC-2026-11641",
+      "permitNumber": "BLDNCC-2026-11641",
+      "use": "TAVERN & RESTAURANT",
+      "address": "729 GLENWAY ST",
+      "buildingSqft": "630",
+      "estimatedCost": "$100,000",
+      "feesPaid": "$1,225",
+      "owner": "723 GLENWAY LLC",
+      "ownerAddress": "2417 UNIVERSITY AVE, MADISON, WI 53726",
+      "description": "MADISON CHOCOLATE COMPANY - EXISTING TENANT ALTERATION",
+      "issuanceDate": "12/01/2026",
+      "contractor": "OWNER",
+      "contractorAddress": "",
+      "category": "Tenant Buildout",
+      "dateAdded": "2026-12-07T21:31:40.697856Z"
+    },
+    {
+      "id": "BLDRPR-2026-27961",
+      "permitNumber": "BLDRPR-2026-27961",
+      "use": "TAVERN & RESTAURANT",
+      "address": "7345 MINERAL POINT RD",
+      "buildingSqft": "0",
+      "estimatedCost": "$41,000",
+      "feesPaid": "$451",
+      "owner": "",
+      "ownerAddress": "",
+      "description": "INTERIOR NONSTRUCTURAL DEMOLITION NOT TO AFFECT TOILET ROOMS, EXITS, OR FIRE RATINGS",
+      "issuanceDate": "12/03/2026",
+      "contractor": "HAMANN CONSTRUCTION COMPANY",
+      "contractorAddress": "4613 CUSTER ST, MANITOWOC, WI 54220",
+      "category": "Tenant Buildout",
+      "dateAdded": "2026-12-07T21:31:40.697856Z"
+    },
+    {
+      "id": "BLDNCC-2026-24774",
+      "permitNumber": "BLDNCC-2026-24774",
+      "use": "CHURCHES & RELIGIOUS",
+      "address": "401 S OWEN DR",
+      "buildingSqft": "2,936",
+      "estimatedCost": "$700,000",
+      "feesPaid": "$7,907",
+      "owner": "OUR LADY QUEEN OF PEACE",
+      "ownerAddress": "401 S OWEN DR, 401 S OWEN DR, MADISON, WI 53711",
+      "description": "QUEEN OF PEACE - BASEMENT KITCHEN REMODEL",
+      "issuanceDate": "11/10/2026",
+      "contractor": "DANIELS CONSTRUCTION",
+      "contractorAddress": "919 APPLEGATE RD, MADISON, WI 53713",
+      "category": "Renovation",
+      "dateAdded": "2026-12-07T21:31:40.697856Z"
     }
   ]
 }
