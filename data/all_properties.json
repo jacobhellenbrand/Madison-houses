@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-07T21:23:52.525234Z",
-  "totalCount": 3291,
+  "lastUpdated": "2026-12-08T20:00:04.009544Z",
+  "totalCount": 3295,
   "properties": [
     {
       "id": "360-W-Washington-Ave,-Unit-901,-Madison,-WI-53703",
@@ -101356,6 +101356,130 @@
         "phone": "6088310800"
       },
       "dateAdded": "2026-12-06T16:47:54.010669Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "4121-Nakoma-Rd,-Madison,-WI-53711",
+      "addressLine1": "4121 Nakoma Rd",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53711",
+      "price": 1599000,
+      "bedrooms": 4,
+      "bathrooms": 3,
+      "squareFootage": 3535,
+      "propertyType": "Single Family",
+      "yearBuilt": 1922,
+      "listedDate": "2026-12-07T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.042477,
+      "longitude": -89.445072,
+      "agent": {
+        "name": "Shelly Sprinkman",
+        "phone": "6082201453",
+        "email": "shelly@sprinkmanrealestate.com"
+      },
+      "office": {
+        "name": "Sprinkman Real Estate",
+        "phone": "6084679596"
+      },
+      "dateAdded": "2026-12-08T20:00:04.009544Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "1212-Spaight-St,-Madison,-WI-53703",
+      "addressLine1": "1212 Spaight St",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53703",
+      "price": 635000,
+      "bedrooms": 3,
+      "bathrooms": 1,
+      "squareFootage": 1519,
+      "propertyType": "Single Family",
+      "yearBuilt": 1894,
+      "listedDate": "2026-12-04T00:00:00.000Z",
+      "daysOnMarket": 5,
+      "latitude": 43.082442,
+      "longitude": -89.362472,
+      "agent": {
+        "name": "Cuta, Brenda",
+        "phone": "6082784199",
+        "email": "cutab@firstweber.com"
+      },
+      "office": {
+        "name": "First Weber Real Estate Services",
+        "phone": "6082747500"
+      },
+      "dateAdded": "2026-12-08T20:00:04.009544Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "4354-Eagle-Ridge-Ln,-Windsor,-WI-53598",
+      "addressLine1": "4354 Eagle Ridge Ln",
+      "city": "Windsor",
+      "state": "WI",
+      "zipCode": "53598",
+      "price": 465000,
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "squareFootage": 1925,
+      "propertyType": "Single Family",
+      "yearBuilt": 2018,
+      "listedDate": "2026-12-07T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.206248,
+      "longitude": -89.332977,
+      "agent": {
+        "name": "Marine Yoo",
+        "phone": "6084690058",
+        "email": "marine@yoorealtygroup.com"
+      },
+      "office": {
+        "name": "Real Broker LLC",
+        "phone": "8554500442"
+      },
+      "dateAdded": "2026-12-08T20:00:04.009544Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "4062-Hanover-Dr,-Deforest,-WI-53532",
+      "addressLine1": "4062 Hanover Dr",
+      "city": "Deforest",
+      "state": "WI",
+      "zipCode": "53532",
+      "price": 769900,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1978,
+      "propertyType": "Single Family",
+      "yearBuilt": 2026,
+      "listedDate": "2026-12-04T00:00:00.000Z",
+      "daysOnMarket": 5,
+      "latitude": 43.193111,
+      "longitude": -89.313347,
+      "agent": {
+        "name": "Heidi Waldner",
+        "phone": "6082351562",
+        "email": "heidi@waldnerrealty.com"
+      },
+      "office": {
+        "name": "Waldner Realty LLC",
+        "phone": "6082351562"
+      },
+      "dateAdded": "2026-12-08T20:00:04.009544Z",
       "owner": {
         "owner1": null,
         "owner2": null

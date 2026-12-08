@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-07T21:31:40.697856Z",
-  "totalCount": 276,
+  "lastUpdated": "2026-12-08T20:08:41.332911Z",
+  "totalCount": 278,
   "proposals": [
     {
       "id": "2066-Helena-St",
@@ -4533,6 +4533,40 @@
       "contractorAddress": "919 APPLEGATE RD, MADISON, WI 53713",
       "category": "Renovation",
       "dateAdded": "2026-12-07T21:31:40.697856Z"
+    },
+    {
+      "id": "BLDNCC-2026-26289",
+      "permitNumber": "BLDNCC-2026-26289",
+      "use": "OFFICE, BANK, PROFESSIONAL",
+      "address": "504 UNIVERSITY AVE",
+      "buildingSqft": "3,256",
+      "estimatedCost": "$1,100,000",
+      "feesPaid": "$12,339",
+      "owner": "CORE CAMPUS MADISON II",
+      "ownerAddress": "PO BOX 530292, PO BOX 530292, BIRMINGHAM, AL 35253",
+      "description": "BANK OF AMERICA - NEW TENANT ALTERATION",
+      "issuanceDate": "12/07/2026",
+      "contractor": "BANCARE INC",
+      "contractorAddress": "6 E COLLEGE DR #1, ARLINGTON HEIGHTS, IL 60004",
+      "category": "Tenant Buildout",
+      "dateAdded": "2026-12-08T20:08:41.332911Z"
+    },
+    {
+      "id": "BLDCRZ-2026-28144",
+      "permitNumber": "BLDCRZ-2026-28144",
+      "use": "TAVERN & RESTAURANT",
+      "address": "279 JUNCTION RD",
+      "buildingSqft": "",
+      "estimatedCost": "",
+      "feesPaid": "$321",
+      "owner": "UNIVERSITY OF WISCONSIN CREDIT UNION, A WISCONSIN CREDIT UNION",
+      "ownerAddress": "8033 EXCELSIOR DR, MADISON, WI 53717",
+      "description": "DEMOLISH RESTAURANT",
+      "issuanceDate": "12/07/2026",
+      "contractor": "FINDORFF, J.H.",
+      "contractorAddress": "300 S BEDFORD ST, MADISON, WI 53703",
+      "category": "Retail",
+      "dateAdded": "2026-12-08T20:08:41.332911Z"
     }
   ]
 }

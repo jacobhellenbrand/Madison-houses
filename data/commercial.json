@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-07T21:31:40.697856Z",
+  "lastUpdated": "2026-12-08T20:08:41.332911Z",
   "source": "City of Madison Building Inspection",
   "sourceUrl": "https://cityreports.cityofmadison.com/CityReports/ReportViewer/ReportViewer/?ReportPath=/Web%20Access/Building/Permits/Construction%20Summary",
-  "totalCount": 20,
+  "totalCount": 19,
   "proposals": [
     {
       "id": "BLDNCC-2026-12082",
@@ -114,6 +114,22 @@
       "issuanceDate": "11/11/2026",
       "contractor": "NEWCOMB CONSTRUCTION INC",
       "contractorAddress": "999 FOURIER DR STE 102, MADISON, WI 53717",
+      "category": "Tenant Buildout"
+    },
+    {
+      "id": "BLDNCC-2026-26289",
+      "permitNumber": "BLDNCC-2026-26289",
+      "use": "OFFICE, BANK, PROFESSIONAL",
+      "address": "504 UNIVERSITY AVE",
+      "buildingSqft": "3,256",
+      "estimatedCost": "$1,100,000",
+      "feesPaid": "$12,339",
+      "owner": "CORE CAMPUS MADISON II",
+      "ownerAddress": "PO BOX 530292, PO BOX 530292, BIRMINGHAM, AL 35253",
+      "description": "BANK OF AMERICA - NEW TENANT ALTERATION",
+      "issuanceDate": "12/07/2026",
+      "contractor": "BANCARE INC",
+      "contractorAddress": "6 E COLLEGE DR #1, ARLINGTON HEIGHTS, IL 60004",
       "category": "Tenant Buildout"
     },
     {
@@ -261,6 +277,22 @@
       "category": "Tenant Buildout"
     },
     {
+      "id": "BLDCRZ-2026-28144",
+      "permitNumber": "BLDCRZ-2026-28144",
+      "use": "TAVERN & RESTAURANT",
+      "address": "279 JUNCTION RD",
+      "buildingSqft": "",
+      "estimatedCost": "",
+      "feesPaid": "$321",
+      "owner": "UNIVERSITY OF WISCONSIN CREDIT UNION, A WISCONSIN CREDIT UNION",
+      "ownerAddress": "8033 EXCELSIOR DR, MADISON, WI 53717",
+      "description": "DEMOLISH RESTAURANT",
+      "issuanceDate": "12/07/2026",
+      "contractor": "FINDORFF, J.H.",
+      "contractorAddress": "300 S BEDFORD ST, MADISON, WI 53703",
+      "category": "Retail"
+    },
+    {
       "id": "BLDNCC-2026-23303",
       "permitNumber": "BLDNCC-2026-23303",
       "use": "TAVERN & RESTAURANT",
@@ -275,54 +307,6 @@
       "contractor": "CAPITOL CONSTRUCTION SOLUTIONS  INC",
       "contractorAddress": "1050 W ROUTE 126, PLAINFIELD, IL 60544",
       "category": "Tenant Buildout"
-    },
-    {
-      "id": "BLDNCC-2026-11641",
-      "permitNumber": "BLDNCC-2026-11641",
-      "use": "TAVERN & RESTAURANT",
-      "address": "729 GLENWAY ST",
-      "buildingSqft": "630",
-      "estimatedCost": "$100,000",
-      "feesPaid": "$1,225",
-      "owner": "723 GLENWAY LLC",
-      "ownerAddress": "2417 UNIVERSITY AVE, MADISON, WI 53726",
-      "description": "MADISON CHOCOLATE COMPANY - EXISTING TENANT ALTERATION",
-      "issuanceDate": "12/01/2026",
-      "contractor": "OWNER",
-      "contractorAddress": "",
-      "category": "Tenant Buildout"
-    },
-    {
-      "id": "BLDRPR-2026-27961",
-      "permitNumber": "BLDRPR-2026-27961",
-      "use": "TAVERN & RESTAURANT",
-      "address": "7345 MINERAL POINT RD",
-      "buildingSqft": "0",
-      "estimatedCost": "$41,000",
-      "feesPaid": "$451",
-      "owner": "",
-      "ownerAddress": "",
-      "description": "INTERIOR NONSTRUCTURAL DEMOLITION NOT TO AFFECT TOILET ROOMS, EXITS, OR FIRE RATINGS",
-      "issuanceDate": "12/03/2026",
-      "contractor": "HAMANN CONSTRUCTION COMPANY",
-      "contractorAddress": "4613 CUSTER ST, MANITOWOC, WI 54220",
-      "category": "Tenant Buildout"
-    },
-    {
-      "id": "BLDNCC-2026-24774",
-      "permitNumber": "BLDNCC-2026-24774",
-      "use": "CHURCHES & RELIGIOUS",
-      "address": "401 S OWEN DR",
-      "buildingSqft": "2,936",
-      "estimatedCost": "$700,000",
-      "feesPaid": "$7,907",
-      "owner": "OUR LADY QUEEN OF PEACE",
-      "ownerAddress": "401 S OWEN DR, 401 S OWEN DR, MADISON, WI 53711",
-      "description": "QUEEN OF PEACE - BASEMENT KITCHEN REMODEL",
-      "issuanceDate": "11/10/2026",
-      "contractor": "DANIELS CONSTRUCTION",
-      "contractorAddress": "919 APPLEGATE RD, MADISON, WI 53713",
-      "category": "Renovation"
     }
   ]
 }
