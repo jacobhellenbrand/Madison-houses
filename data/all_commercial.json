@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-08T20:08:41.332911Z",
-  "totalCount": 278,
+  "lastUpdated": "2026-12-09T23:11:22.400557Z",
+  "totalCount": 279,
   "proposals": [
     {
       "id": "2066-Helena-St",
@@ -4567,6 +4567,23 @@
       "contractorAddress": "300 S BEDFORD ST, MADISON, WI 53703",
       "category": "Retail",
       "dateAdded": "2026-12-08T20:08:41.332911Z"
+    },
+    {
+      "id": "BLDRPR-2026-28146",
+      "permitNumber": "BLDRPR-2026-28146",
+      "use": "OFFICE, BANK, PROFESSIONAL",
+      "address": "34 SCHROEDER CT 310",
+      "buildingSqft": "0",
+      "estimatedCost": "$20,280",
+      "feesPaid": "$231",
+      "owner": "34 & 42 SCHROEDER CT LLC",
+      "ownerAddress": "C/O COLLIERS, 833 E MICHIGAN ST, , 500, MILWAUKEE, WI 53202",
+      "description": "INTERIOR NONSTRUCTURAL DEMOLITION PERMIT NOT TO AFFECT TOILET ROOMS, EXITS, OR FIRE RATINGS",
+      "issuanceDate": "12/08/2026",
+      "contractor": "SUPREME STRUCTURES INC.",
+      "contractorAddress": "455 S JUNCTION RD, MADISON, WI 53719",
+      "category": "Tenant Buildout",
+      "dateAdded": "2026-12-09T23:11:22.400557Z"
     }
   ]
 }
