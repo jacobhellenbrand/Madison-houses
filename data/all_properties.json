@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-09T23:03:50.705863Z",
-  "totalCount": 3298,
+  "lastUpdated": "2026-12-11T01:04:26.824816Z",
+  "totalCount": 3301,
   "properties": [
     {
       "id": "360-W-Washington-Ave,-Unit-901,-Madison,-WI-53703",
@@ -101573,6 +101573,99 @@
         "phone": "6083363311"
       },
       "dateAdded": "2026-12-09T23:03:50.705863Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "2-Prairie-Hill-Ct,-Madison,-WI-53719",
+      "addressLine1": "2 Prairie Hill Ct",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53719",
+      "price": 1098000,
+      "bedrooms": 4,
+      "bathrooms": 4.5,
+      "squareFootage": 4073,
+      "propertyType": "Single Family",
+      "yearBuilt": 2004,
+      "listedDate": "2026-12-09T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.044998,
+      "longitude": -89.530079,
+      "agent": {
+        "name": "Jason Iverson",
+        "phone": "6082763161",
+        "email": "jasoniverson@coldwellhomes.com"
+      },
+      "office": {
+        "name": "Mode Realty Network",
+        "phone": "6086653537"
+      },
+      "dateAdded": "2026-12-11T01:04:26.824816Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "307-W-3rd-St,-Waunakee,-WI-53597",
+      "addressLine1": "307 W 3rd St",
+      "city": "Waunakee",
+      "state": "WI",
+      "zipCode": "53597",
+      "price": 424900,
+      "bedrooms": 4,
+      "bathrooms": 2,
+      "squareFootage": 1614,
+      "propertyType": "Single Family",
+      "yearBuilt": 1920,
+      "listedDate": "2026-12-09T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.190061,
+      "longitude": -89.459598,
+      "agent": {
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": null,
+        "phone": null
+      },
+      "dateAdded": "2026-12-11T01:04:26.824816Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "304-Michelle-Ln,-Cottage-Grove,-WI-53527",
+      "addressLine1": "304 Michelle Ln",
+      "city": "Cottage Grove",
+      "state": "WI",
+      "zipCode": "53527",
+      "price": 499900,
+      "bedrooms": 3,
+      "bathrooms": 3.5,
+      "squareFootage": 1386,
+      "propertyType": "Single Family",
+      "yearBuilt": 2027,
+      "listedDate": "2026-12-09T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.1013,
+      "longitude": -89.193769,
+      "agent": {
+        "name": "Kyle Schluter",
+        "phone": "6082251126",
+        "email": "kyle.schluter@exprealty.com"
+      },
+      "office": {
+        "name": "eXp Realty - Metro Milwaukee",
+        "phone": "8668486990"
+      },
+      "dateAdded": "2026-12-11T01:04:26.824816Z",
       "owner": {
         "owner1": null,
         "owner2": null
