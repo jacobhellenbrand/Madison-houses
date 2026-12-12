@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-11T01:04:26.824816Z",
-  "totalCount": 3301,
+  "lastUpdated": "2026-12-12T01:08:37.289692Z",
+  "totalCount": 3305,
   "properties": [
     {
       "id": "360-W-Washington-Ave,-Unit-901,-Madison,-WI-53703",
@@ -101666,6 +101666,130 @@
         "phone": "8668486990"
       },
       "dateAdded": "2026-12-11T01:04:26.824816Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "201-Galileo-Dr,-Madison,-WI-53718",
+      "addressLine1": "201 Galileo Dr",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53718",
+      "price": 700000,
+      "bedrooms": 5,
+      "bathrooms": 3.5,
+      "squareFootage": 3258,
+      "propertyType": "Single Family",
+      "yearBuilt": 2020,
+      "listedDate": "2026-12-09T00:00:00.000Z",
+      "daysOnMarket": 3,
+      "latitude": 43.096682,
+      "longitude": -89.273,
+      "agent": {
+        "name": "Rachel Kvasnica",
+        "phone": "6085713583",
+        "email": "rachel@pinnaclemadison.com"
+      },
+      "office": {
+        "name": "Pinnacle Real Estate Group",
+        "phone": "6088293900"
+      },
+      "dateAdded": "2026-12-12T01:08:37.289692Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "4101-Monona-Dr,-Unit-101A,-Monona,-WI-53716",
+      "addressLine1": "4101 Monona Dr",
+      "city": "Monona",
+      "state": "WI",
+      "zipCode": "53716",
+      "price": 1125000,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 2169,
+      "propertyType": "Condo",
+      "yearBuilt": 1996,
+      "listedDate": "2026-12-08T00:00:00.000Z",
+      "daysOnMarket": 4,
+      "latitude": 43.079718,
+      "longitude": -89.324629,
+      "agent": {
+        "name": "Liz Lauer",
+        "phone": "6084445725",
+        "email": "liz@lauerrealtygroup.com"
+      },
+      "office": {
+        "name": "Lauer Realty Group, Inc.",
+        "phone": "6084673220"
+      },
+      "dateAdded": "2026-12-12T01:08:37.289692Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "2845-Century-Harbor-Rd,-Apt-1,-Middleton,-WI-53562",
+      "addressLine1": "2845 Century Harbor Rd",
+      "city": "Middleton",
+      "state": "WI",
+      "zipCode": "53562",
+      "price": 489900,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1700,
+      "propertyType": "Condo",
+      "yearBuilt": 1972,
+      "listedDate": "2026-12-09T00:00:00.000Z",
+      "daysOnMarket": 3,
+      "latitude": 43.104756,
+      "longitude": -89.484302,
+      "agent": {
+        "name": "Ronda Lawry",
+        "phone": "6082356575",
+        "email": "rl@rondalawry.com"
+      },
+      "office": {
+        "name": "RL Realty Group",
+        "phone": "6082356575"
+      },
+      "dateAdded": "2026-12-12T01:08:37.289692Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "1924-Leopold-Way,-Sun-Prairie,-WI-53590",
+      "addressLine1": "1924 Leopold Way",
+      "city": "Sun Prairie",
+      "state": "WI",
+      "zipCode": "53590",
+      "price": 529900,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1720,
+      "propertyType": "Single Family",
+      "yearBuilt": 2027,
+      "listedDate": "2026-12-10T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.163849,
+      "longitude": -89.245781,
+      "agent": {
+        "name": "Norman Bondoc",
+        "phone": "6085771028",
+        "email": "nbondoc@veridianhomes.com"
+      },
+      "office": {
+        "name": "Stark Company, Realtors",
+        "phone": "6082263000"
+      },
+      "dateAdded": "2026-12-12T01:08:37.289692Z",
       "owner": {
         "owner1": null,
         "owner2": null
