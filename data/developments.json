@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-12T01:17:03.348379Z",
+  "lastUpdated": "2026-12-12T23:48:37.311394Z",
   "source": "City of Madison Planning Division",
   "sourceUrl": "https://www.cityofmadison.com/dpced/planning/current-development-proposals-/1599/",
-  "totalCount": 14,
+  "totalCount": 15,
   "proposals": [
     {
       "id": "5130-High-Crossing-Blvd",
       "address": "5130 High Crossing Blvd",
       "submittedDate": "2026-12-03T00:00:00Z",
       "submittedText": "12/03/2026",
-      "details": "Construct four-story, 95-room hotel in a planned multi-use siteRequest/Application Type:Conditional UseLegislative Files:TBDStatus:Application Under Review",
+      "details": "Construct four-story, 95-room hotel in a planned multi-use siteRequest/Application Type:Conditional UseLegislative Files:9596595936Status:Application Under Review",
       "meetings": "Urban Design Commission:01/20/2027Plan Commission:02/01/2027",
       "legistarLinks": [],
       "detailUrl": "https://www.cityofmadison.com/dpced/planning/development/development.cfm?record=LNDUSE-2026-00068",
@@ -25,6 +25,17 @@
       "legistarLinks": [],
       "detailUrl": "https://www.cityofmadison.com/dpced/planning/development/development.cfm?record=LNDUSE-2026-00064",
       "category": "Commercial"
+    },
+    {
+      "id": "60-N-Bryan-St",
+      "address": "60 N Bryan St",
+      "submittedDate": "2026-12-02T00:00:00Z",
+      "submittedText": "12/02/2026",
+      "details": "Allow coffee shop and general retail in multi-tenant industrial buildingRequest/Application Type:Conditional UseStatus:Application Under Review",
+      "meetings": "Plan Commission:01/11/2027",
+      "legistarLinks": [],
+      "detailUrl": "https://www.cityofmadison.com/dpced/planning/development/development.cfm?record=LNDUSE-2026-00065",
+      "category": "Retail"
     },
     {
       "id": "614-N-Fair-Oaks-Ave",
@@ -97,10 +108,10 @@
       "address": "222 E Olin Ave",
       "submittedDate": "2026-10-09T00:00:00Z",
       "submittedText": "10/09/2026",
-      "details": "Construct seven-story mixed-use building with approximately 1,660 square feet of commercial space and 191 multi-family dwelling unitsRequest/Application Type:Conditional UseLegislative Files:951469424493871Status:Application Under Review",
-      "meetings": "Urban Design Commission:11/18/2026Plan Commission:11/30/2026",
+      "details": "Create one lot for seven-story mixed-use building with approximately 1,660 square feet of commercial space and 191 multi-family dwelling unitsRequest/Application Type:Certified Survey MapLegislative Files:95154Status:Application Under Review",
+      "meetings": "Common Council:12/08/2026",
       "legistarLinks": [],
-      "detailUrl": "https://www.cityofmadison.com/dpced/planning/development/development.cfm?record=LNDUSE-2026-00051",
+      "detailUrl": "https://www.cityofmadison.com/dpced/planning/development/development.cfm?record=LNDCSM-2026-00031",
       "category": "Mixed-Use"
     },
     {
@@ -108,10 +119,10 @@
       "address": "222 E Olin Ave",
       "submittedDate": "2026-10-09T00:00:00Z",
       "submittedText": "10/09/2026",
-      "details": "Create one lot for seven-story mixed-use building with approximately 1,660 square feet of commercial space and 191 multi-family dwelling unitsRequest/Application Type:Certified Survey MapLegislative Files:95154Status:Application Under Review",
-      "meetings": "Common Council:12/08/2026",
+      "details": "Construct seven-story mixed-use building with approximately 1,660 square feet of commercial space and 191 multi-family dwelling unitsRequest/Application Type:Conditional UseLegislative Files:951469424493871Status:Application Under Review",
+      "meetings": "Urban Design Commission:11/18/2026Plan Commission:11/30/2026",
       "legistarLinks": [],
-      "detailUrl": "https://www.cityofmadison.com/dpced/planning/development/development.cfm?record=LNDCSM-2026-00031",
+      "detailUrl": "https://www.cityofmadison.com/dpced/planning/development/development.cfm?record=LNDUSE-2026-00051",
       "category": "Mixed-Use"
     },
     {

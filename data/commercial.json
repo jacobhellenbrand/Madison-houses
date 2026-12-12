@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-12T01:17:02.921818Z",
+  "lastUpdated": "2026-12-12T23:48:36.815356Z",
   "source": "City of Madison Building Inspection",
   "sourceUrl": "https://cityreports.cityofmadison.com/CityReports/ReportViewer/ReportViewer/?ReportPath=/Web%20Access/Building/Permits/Construction%20Summary",
-  "totalCount": 7,
+  "totalCount": 4,
   "proposals": [
     {
       "id": "BLDNCC-2026-26657",
@@ -19,6 +19,22 @@
       "contractor": "THE ANNEX GROUP",
       "contractorAddress": "8680 Edison Plaza Drive, Fishers, IN 46038",
       "category": "Commercial"
+    },
+    {
+      "id": "BLDRPR-2026-27824",
+      "permitNumber": "BLDRPR-2026-27824",
+      "use": "SINGLE FAMILY RESIDENCES",
+      "address": "1022 SEMINOLE HWY",
+      "buildingSqft": "0",
+      "estimatedCost": "$219,000",
+      "feesPaid": "$2,434",
+      "owner": "ROGERS, BRAD",
+      "ownerAddress": "ROGERS, GINA, 1022 SEMINOLE HWY, MADISON, WI 53711",
+      "description": "KITCHEN REMODEL -",
+      "issuanceDate": "12/11/2026",
+      "contractor": "ALDO PARTNERS LLC",
+      "contractorAddress": "P.O. BOX 45601, MADISON, WI 53744",
+      "category": "Renovation"
     },
     {
       "id": "BLDRPR-2026-28029",
@@ -51,70 +67,6 @@
       "contractor": "BAUER BUILDERS, INC",
       "contractorAddress": "712 LOIS DR, SUN PRAIRIE, WI 53510",
       "category": "Commercial"
-    },
-    {
-      "id": "BLDRPR-2026-27799",
-      "permitNumber": "BLDRPR-2026-27799",
-      "use": "SINGLE FAMILY RESIDENCES",
-      "address": "1106 LORRAINE DR",
-      "buildingSqft": "0",
-      "estimatedCost": "$9,830",
-      "feesPaid": "$110",
-      "owner": "SEVERIN, KANDIS K",
-      "ownerAddress": "1106 LORRAINE DR, MADISON, WI 53705-1347",
-      "description": "BATHROOM REMODEL (NO LAYOUT ALT, NO STRUCTURAL ALT): REPLACE HOMEOWNER'S SHOWER WALLS, ADDING SAFETY MEASURES (GRAB BARS AND A SHOWER BENCH). ADDING LVP FLOORING.",
-      "issuanceDate": "12/04/2026",
-      "contractor": "TRU HOME INC",
-      "contractorAddress": "1807 12TH AVE, MONROE, WI 53566",
-      "category": "Renovation"
-    },
-    {
-      "id": "BLDRPR-2026-27819",
-      "permitNumber": "BLDRPR-2026-27819",
-      "use": "SINGLE FAMILY RESIDENCES",
-      "address": "117 OZARK TRL",
-      "buildingSqft": "0",
-      "estimatedCost": "$15,000",
-      "feesPaid": "$165",
-      "owner": "WAMBACH & SIMON REV TRUST",
-      "ownerAddress": "117 OZARK TRL, MADISON, WI 53705",
-      "description": "KITCHEN REMODEL - REPLACE CABINETRY IN SAME FOOTPRINT, TILE AND DRYWALL REPAIR",
-      "issuanceDate": "12/01/2026",
-      "contractor": "BECKER HOME IMPROVEMENT",
-      "contractorAddress": "208 MARIA LN, COTTAGE GROVE, WI 53527",
-      "category": "Renovation"
-    },
-    {
-      "id": "BLDRPR-2026-27125",
-      "permitNumber": "BLDRPR-2026-27125",
-      "use": "SINGLE FAMILY RESIDENCES",
-      "address": "1207 JUNIPER AVE",
-      "buildingSqft": "0",
-      "estimatedCost": "$3,120",
-      "feesPaid": "$44",
-      "owner": "MACDOWELL, JACOB",
-      "ownerAddress": "1207 JUNIPER AVE, MADISON, WI 53714",
-      "description": "INSTALL INTERIOR DRAINAGE SYSTEM W/ SUMP PUMP",
-      "issuanceDate": "11/19/2026",
-      "contractor": "BADGER BASEMENT SYSTEMS INC",
-      "contractorAddress": "PO BOX 158, FORT ATKINSON, WI 53538",
-      "category": "Tenant Buildout"
-    },
-    {
-      "id": "BLDRPR-2026-26727",
-      "permitNumber": "BLDRPR-2026-26727",
-      "use": "SINGLE FAMILY RESIDENCES",
-      "address": "1210 MONICA LN",
-      "buildingSqft": "0",
-      "estimatedCost": "$7,000",
-      "feesPaid": "$77",
-      "owner": "JOHNSON, ERIK I",
-      "ownerAddress": "MICHAEL D SCOTT, 1210 MONICA LN, MADISON, WI 53704-1436",
-      "description": "BATHROOM REMODEL-PULL AND REPLACE REMODEL. WE ARE NOT CHANGING THE FOOTPRINT OF THE SPACE OR REMOVING ANY WALLS.",
-      "issuanceDate": "11/16/2026",
-      "contractor": "ROCKY POINT REMODELING",
-      "contractorAddress": "2236 W BROADWAY, MADISON, WI 53713",
-      "category": "Renovation"
     }
   ]
 }

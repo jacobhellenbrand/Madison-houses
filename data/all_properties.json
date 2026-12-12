@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-12T01:08:37.289692Z",
-  "totalCount": 3305,
+  "lastUpdated": "2026-12-12T23:41:09.699764Z",
+  "totalCount": 3306,
   "properties": [
     {
       "id": "360-W-Washington-Ave,-Unit-901,-Madison,-WI-53703",
@@ -101790,6 +101790,37 @@
         "phone": "6082263000"
       },
       "dateAdded": "2026-12-12T01:08:37.289692Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "6100-White-Pine-Way,-Fitchburg,-WI-53719",
+      "addressLine1": "6100 White Pine Way",
+      "city": "Fitchburg",
+      "state": "WI",
+      "zipCode": "53719",
+      "price": 429900,
+      "bedrooms": 3,
+      "bathrooms": 1.5,
+      "squareFootage": 1612,
+      "propertyType": "Single Family",
+      "yearBuilt": 2001,
+      "listedDate": "2026-12-10T00:00:00.000Z",
+      "daysOnMarket": 3,
+      "latitude": 43.016079,
+      "longitude": -89.459047,
+      "agent": {
+        "name": "Hanson, Tamie",
+        "phone": "6085779444",
+        "email": "thanson@starkhomes.com"
+      },
+      "office": {
+        "name": "STARK COMPANY REALTORS",
+        "phone": "6088369300"
+      },
+      "dateAdded": "2026-12-12T23:41:09.699764Z",
       "owner": {
         "owner1": null,
         "owner2": null
