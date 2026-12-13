@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-12T23:48:36.815356Z",
+  "lastUpdated": "2026-12-13T23:37:37.629041Z",
   "source": "City of Madison Building Inspection",
   "sourceUrl": "https://cityreports.cityofmadison.com/CityReports/ReportViewer/ReportViewer/?ReportPath=/Web%20Access/Building/Permits/Construction%20Summary",
-  "totalCount": 4,
+  "totalCount": 5,
   "proposals": [
     {
       "id": "BLDNCC-2026-26657",
@@ -67,6 +67,22 @@
       "contractor": "BAUER BUILDERS, INC",
       "contractorAddress": "712 LOIS DR, SUN PRAIRIE, WI 53510",
       "category": "Commercial"
+    },
+    {
+      "id": "BLDRPR-2026-27799",
+      "permitNumber": "BLDRPR-2026-27799",
+      "use": "SINGLE FAMILY RESIDENCES",
+      "address": "1106 LORRAINE DR",
+      "buildingSqft": "0",
+      "estimatedCost": "$9,830",
+      "feesPaid": "$110",
+      "owner": "SEVERIN, KANDIS K",
+      "ownerAddress": "1106 LORRAINE DR, MADISON, WI 53705-1347",
+      "description": "BATHROOM REMODEL (NO LAYOUT ALT, NO STRUCTURAL ALT): REPLACE HOMEOWNER'S SHOWER WALLS, ADDING SAFETY MEASURES (GRAB BARS AND A SHOWER BENCH). ADDING LVP FLOORING.",
+      "issuanceDate": "12/04/2026",
+      "contractor": "TRU HOME INC",
+      "contractorAddress": "1807 12TH AVE, MONROE, WI 53566",
+      "category": "Renovation"
     }
   ]
 }
