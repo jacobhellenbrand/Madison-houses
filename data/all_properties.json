@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-13T23:28:39.277226Z",
-  "totalCount": 3306,
+  "lastUpdated": "2026-12-15T04:28:13.442971Z",
+  "totalCount": 3324,
   "properties": [
     {
       "id": "360-W-Washington-Ave,-Unit-901,-Madison,-WI-53703",
@@ -101821,6 +101821,564 @@
         "phone": "6088369300"
       },
       "dateAdded": "2026-12-12T23:41:09.699764Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "7789-Clinton-Rd,-Deforest,-WI-53532",
+      "addressLine1": "7789 Clinton Rd",
+      "city": "Deforest",
+      "state": "WI",
+      "zipCode": "53532",
+      "price": 474900,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 2274,
+      "propertyType": "Single Family",
+      "yearBuilt": 2000,
+      "listedDate": "2026-12-09T00:00:00.000Z",
+      "daysOnMarket": 6,
+      "latitude": 43.274643,
+      "longitude": -89.357804,
+      "agent": {
+        "name": "Randy Alsmo",
+        "phone": "6083479135",
+        "email": "randyalsmo@netscape.net"
+      },
+      "office": {
+        "name": "Badgerland Real Estate & Associates, LLC",
+        "phone": "6085767409"
+      },
+      "dateAdded": "2026-12-15T04:28:13.442971Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "400-6th-St,-Waunakee,-WI-53597",
+      "addressLine1": "400 6th St",
+      "city": "Waunakee",
+      "state": "WI",
+      "zipCode": "53597",
+      "price": 525000,
+      "bedrooms": 3,
+      "bathrooms": 2.5,
+      "squareFootage": 2912,
+      "propertyType": "Single Family",
+      "yearBuilt": 1990,
+      "listedDate": "2026-12-09T00:00:00.000Z",
+      "daysOnMarket": 6,
+      "latitude": 43.186391,
+      "longitude": -89.460734,
+      "agent": {
+        "name": "Acker Maly Home Team",
+        "phone": "6082122000",
+        "email": "judy@ackermaly.com"
+      },
+      "office": {
+        "name": "Remax Preferred",
+        "phone": "6088494663"
+      },
+      "dateAdded": "2026-12-15T04:28:13.442971Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "9287-Hidden-Fawn-Trl,-Madison,-WI-53593",
+      "addressLine1": "9287 Hidden Fawn Trl",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53593",
+      "price": 444900,
+      "bedrooms": 3,
+      "bathrooms": 2.5,
+      "squareFootage": 1765,
+      "propertyType": "Multi-Family",
+      "yearBuilt": null,
+      "listedDate": "2026-12-11T00:00:00.000Z",
+      "daysOnMarket": 4,
+      "latitude": 43.051325,
+      "longitude": -89.545402,
+      "agent": {
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": null,
+        "phone": null
+      },
+      "dateAdded": "2026-12-15T04:28:13.442971Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "240-Wild-Rose-Way,-Stoughton,-WI-53589",
+      "addressLine1": "240 Wild Rose Way",
+      "city": "Stoughton",
+      "state": "WI",
+      "zipCode": "53589",
+      "price": 464900,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1516,
+      "propertyType": "Single Family",
+      "yearBuilt": 2027,
+      "listedDate": "2026-12-10T00:00:00.000Z",
+      "daysOnMarket": 5,
+      "latitude": 42.905422,
+      "longitude": -89.221832,
+      "agent": {
+        "name": "Kyle Schluter",
+        "phone": "6082251126",
+        "email": "kyle.schluter@exprealty.com"
+      },
+      "office": {
+        "name": "eXp Realty - Metro Milwaukee",
+        "phone": "8668486990"
+      },
+      "dateAdded": "2026-12-15T04:28:13.442971Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "662-N-Woods-Edge-Dr,-Oregon,-WI-53575",
+      "addressLine1": "662 N Woods Edge Dr",
+      "city": "Oregon",
+      "state": "WI",
+      "zipCode": "53575",
+      "price": 439000,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1730,
+      "propertyType": "Single Family",
+      "yearBuilt": 1996,
+      "listedDate": "2026-12-11T00:00:00.000Z",
+      "daysOnMarket": 4,
+      "latitude": 42.924494,
+      "longitude": -89.396565,
+      "agent": {
+        "name": "Jason Mcgill",
+        "phone": "6084387587",
+        "email": "jmcgill@c21affiliated.com"
+      },
+      "office": {
+        "name": "KJK & Associates, LLC",
+        "phone": "6082240778"
+      },
+      "dateAdded": "2026-12-15T04:28:13.442971Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "9243-Highland-Gate-Way,-Madison,-WI-53593",
+      "addressLine1": "9243 Highland Gate Way",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53593",
+      "price": 584900,
+      "bedrooms": 3,
+      "bathrooms": 2.5,
+      "squareFootage": 1876,
+      "propertyType": "Single Family",
+      "yearBuilt": null,
+      "listedDate": "2026-12-11T00:00:00.000Z",
+      "daysOnMarket": 4,
+      "latitude": 43.051671,
+      "longitude": -89.545971,
+      "agent": {
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": null,
+        "phone": null
+      },
+      "dateAdded": "2026-12-15T04:28:13.442971Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "2530-Emerald-Isle-Way,-Fitchburg,-WI-53711",
+      "addressLine1": "2530 Emerald Isle Way",
+      "city": "Fitchburg",
+      "state": "WI",
+      "zipCode": "53711",
+      "price": 509900,
+      "bedrooms": 3,
+      "bathrooms": 2.5,
+      "squareFootage": 1844,
+      "propertyType": "Single Family",
+      "yearBuilt": null,
+      "listedDate": "2026-12-11T00:00:00.000Z",
+      "daysOnMarket": 4,
+      "latitude": 42.992959,
+      "longitude": -89.4125789,
+      "agent": {
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": null,
+        "phone": null
+      },
+      "dateAdded": "2026-12-15T04:28:13.442971Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "5802-Russett-Rd,-Madison,-WI-53711",
+      "addressLine1": "5802 Russett Rd",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53711",
+      "price": 495000,
+      "bedrooms": 8,
+      "bathrooms": 4,
+      "squareFootage": null,
+      "propertyType": "Multi-Family",
+      "yearBuilt": 1958,
+      "listedDate": "2026-12-10T00:00:00.000Z",
+      "daysOnMarket": 5,
+      "latitude": 43.033078,
+      "longitude": -89.480157,
+      "agent": {
+        "name": "David Baehr",
+        "phone": "6082136686",
+        "email": "david@baehrinc.com"
+      },
+      "office": {
+        "name": "American, REALTORS",
+        "phone": "6088342600"
+      },
+      "dateAdded": "2026-12-15T04:28:13.442971Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "403-Scott-Dr,-Deforest,-WI-53532",
+      "addressLine1": "403 Scott Dr",
+      "city": "Deforest",
+      "state": "WI",
+      "zipCode": "53532",
+      "price": 425000,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1782,
+      "propertyType": "Single Family",
+      "yearBuilt": 1992,
+      "listedDate": "2026-12-09T00:00:00.000Z",
+      "daysOnMarket": 6,
+      "latitude": 43.251477,
+      "longitude": -89.327511,
+      "agent": {
+        "name": "Erin Swenson",
+        "phone": "6086924684",
+        "email": "erin@erinswensonhomes.com"
+      },
+      "office": {
+        "name": "Realty Executives Cooper Spransy, Inc",
+        "phone": "6086617900"
+      },
+      "dateAdded": "2026-12-15T04:28:13.442971Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "9283-Hidden-Fawn-Trl,-Madison,-WI-53593",
+      "addressLine1": "9283 Hidden Fawn Trl",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53593",
+      "price": 459900,
+      "bedrooms": 3,
+      "bathrooms": 2.5,
+      "squareFootage": 1765,
+      "propertyType": "Multi-Family",
+      "yearBuilt": null,
+      "listedDate": "2026-12-11T00:00:00.000Z",
+      "daysOnMarket": 4,
+      "latitude": 43.051359,
+      "longitude": -89.545281,
+      "agent": {
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": null,
+        "phone": null
+      },
+      "dateAdded": "2026-12-15T04:28:13.442971Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "7125-Leonard-Ln,-Middleton,-WI-53562",
+      "addressLine1": "7125 Leonard Ln",
+      "city": "Middleton",
+      "state": "WI",
+      "zipCode": "53562",
+      "price": 559900,
+      "bedrooms": 3,
+      "bathrooms": 2.5,
+      "squareFootage": 1568,
+      "propertyType": "Single Family",
+      "yearBuilt": null,
+      "listedDate": "2026-12-11T00:00:00.000Z",
+      "daysOnMarket": 4,
+      "latitude": 43.1196662,
+      "longitude": -89.5030515,
+      "agent": {
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": null,
+        "phone": null
+      },
+      "dateAdded": "2026-12-15T04:28:13.442971Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "520-Long-Timber-Way,-Madison,-WI-53593",
+      "addressLine1": "520 Long Timber Way",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53593",
+      "price": 544900,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1516,
+      "propertyType": "Single Family",
+      "yearBuilt": null,
+      "listedDate": "2026-12-11T00:00:00.000Z",
+      "daysOnMarket": 4,
+      "latitude": 43.052719,
+      "longitude": -89.544908,
+      "agent": {
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": null,
+        "phone": null
+      },
+      "dateAdded": "2026-12-15T04:28:13.442971Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "1102-Tundra-Ave,-Oregon,-WI-53575",
+      "addressLine1": "1102 Tundra Ave",
+      "city": "Oregon",
+      "state": "WI",
+      "zipCode": "53575",
+      "price": 454900,
+      "bedrooms": 3,
+      "bathrooms": 2.5,
+      "squareFootage": 1670,
+      "propertyType": "Single Family",
+      "yearBuilt": null,
+      "listedDate": "2026-12-11T00:00:00.000Z",
+      "daysOnMarket": 4,
+      "latitude": 42.941767,
+      "longitude": -89.375799,
+      "agent": {
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": null,
+        "phone": null
+      },
+      "dateAdded": "2026-12-15T04:28:13.442971Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "4218-Bainbridge-St,-Monona,-WI-53716",
+      "addressLine1": "4218 Bainbridge St",
+      "city": "Monona",
+      "state": "WI",
+      "zipCode": "53716",
+      "price": 474900,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1946,
+      "propertyType": "Single Family",
+      "yearBuilt": 1953,
+      "listedDate": "2026-12-11T00:00:00.000Z",
+      "daysOnMarket": 4,
+      "latitude": 43.073309,
+      "longitude": -89.320722,
+      "agent": {
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": null,
+        "phone": null
+      },
+      "dateAdded": "2026-12-15T04:28:13.442971Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "5048-Hardy-Trl,-Waunakee,-WI-53597",
+      "addressLine1": "5048 Hardy Trl",
+      "city": "Waunakee",
+      "state": "WI",
+      "zipCode": "53597",
+      "price": 449900,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1584,
+      "propertyType": "Single Family",
+      "yearBuilt": 1980,
+      "listedDate": "2026-12-11T00:00:00.000Z",
+      "daysOnMarket": 4,
+      "latitude": 43.132441,
+      "longitude": -89.47442,
+      "agent": {
+        "name": "Bart Baker",
+        "phone": "6082196668",
+        "email": "bakerb@firstweber.com"
+      },
+      "office": {
+        "name": "First Weber Real Estate Services",
+        "phone": "6088333711"
+      },
+      "dateAdded": "2026-12-15T04:28:13.442971Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "155-E-Wilson-St,-Apt-402,-Madison,-WI-53703",
+      "addressLine1": "155 E Wilson St",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53703",
+      "price": 1600000,
+      "bedrooms": 2,
+      "bathrooms": 2.5,
+      "squareFootage": 3375,
+      "propertyType": "Condo",
+      "yearBuilt": 1999,
+      "listedDate": "2026-12-10T00:00:00.000Z",
+      "daysOnMarket": 5,
+      "latitude": 43.07444,
+      "longitude": -89.378084,
+      "agent": {
+        "name": "Maria Antoinette",
+        "phone": "6086925177",
+        "email": "mariaantoinette1@gmail.com"
+      },
+      "office": {
+        "name": "Restaino & Associates Realtors - Downtown Madison",
+        "phone": "6082947777"
+      },
+      "dateAdded": "2026-12-15T04:28:13.442971Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "309-Harvest-Knoll-Way,-Waunakee,-WI-53597",
+      "addressLine1": "309 Harvest Knoll Way",
+      "city": "Waunakee",
+      "state": "WI",
+      "zipCode": "53597",
+      "price": 469900,
+      "bedrooms": 3,
+      "bathrooms": 2.5,
+      "squareFootage": 1547,
+      "propertyType": "Single Family",
+      "yearBuilt": null,
+      "listedDate": "2026-12-11T00:00:00.000Z",
+      "daysOnMarket": 4,
+      "latitude": 43.1949327,
+      "longitude": -89.4387604,
+      "agent": {
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": null,
+        "phone": null
+      },
+      "dateAdded": "2026-12-15T04:28:13.442971Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "543-Buss-Rd,-Cottage-Grove,-WI-53527",
+      "addressLine1": "543 Buss Rd",
+      "city": "Cottage Grove",
+      "state": "WI",
+      "zipCode": "53527",
+      "price": 599900,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1734,
+      "propertyType": "Single Family",
+      "yearBuilt": 2026,
+      "listedDate": "2026-12-11T00:00:00.000Z",
+      "daysOnMarket": 4,
+      "latitude": 43.087744,
+      "longitude": -89.228165,
+      "agent": {
+        "name": "Aeryn Barry",
+        "phone": "6089993972",
+        "email": "aerynbarry@yahoo.com"
+      },
+      "office": {
+        "name": "Tim O'brien Homes Inc-Hcb",
+        "phone": "6086611100"
+      },
+      "dateAdded": "2026-12-15T04:28:13.442971Z",
       "owner": {
         "owner1": null,
         "owner2": null
