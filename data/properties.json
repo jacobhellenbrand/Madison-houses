@@ -1,33 +1,33 @@
 {
-  "lastUpdated": "2026-12-16T18:38:34.489440Z",
+  "lastUpdated": "2026-12-17T14:51:22.831821Z",
   "city": "Madison",
   "state": "WI",
-  "totalCount": 33,
+  "totalCount": 36,
   "properties": [
     {
-      "id": "3459-Mound-View-Rd,-Verona,-WI-53593",
-      "addressLine1": "3459 Mound View Rd",
-      "city": "Verona",
+      "id": "1764-Waverly-Way,-Sun-Prairie,-WI-53590",
+      "addressLine1": "1764 Waverly Way",
+      "city": "Sun Prairie",
       "state": "WI",
-      "zipCode": "53593",
-      "price": 724900,
-      "bedrooms": 3,
-      "bathrooms": 3,
-      "squareFootage": 2719,
+      "zipCode": "53590",
+      "price": 644900,
+      "bedrooms": 4,
+      "bathrooms": 2.5,
+      "squareFootage": 2202,
       "propertyType": "Single Family",
-      "yearBuilt": 1991,
-      "listedDate": "2026-12-11T00:00:00.000Z",
-      "daysOnMarket": 6,
-      "latitude": 43.042743,
-      "longitude": -89.582363,
+      "yearBuilt": 2026,
+      "listedDate": "2026-12-14T00:00:00.000Z",
+      "daysOnMarket": 4,
+      "latitude": 43.2031441,
+      "longitude": -89.2430717,
       "agent": {
-        "name": "Peggy Acker-farber",
-        "phone": "6085754600",
-        "email": "peggy@ackerfarberteam.com"
+        "name": null,
+        "phone": null,
+        "email": null
       },
       "office": {
-        "name": "Remax Preferred",
-        "phone": "6088494663"
+        "name": null,
+        "phone": null
       },
       "owner": {
         "owner1": null,
@@ -35,59 +35,29 @@
       }
     },
     {
-      "id": "4218-Bainbridge-St,-Monona,-WI-53716",
-      "addressLine1": "4218 Bainbridge St",
-      "city": "Monona",
+      "id": "7626-Widgeon-Way,-Madison,-WI-53717",
+      "addressLine1": "7626 Widgeon Way",
+      "city": "Madison",
       "state": "WI",
-      "zipCode": "53716",
-      "price": 474900,
+      "zipCode": "53717",
+      "price": 439900,
       "bedrooms": 3,
       "bathrooms": 2,
-      "squareFootage": 1946,
-      "propertyType": "Single Family",
-      "yearBuilt": 1953,
-      "listedDate": "2026-12-11T00:00:00.000Z",
-      "daysOnMarket": 6,
-      "latitude": 43.073309,
-      "longitude": -89.320722,
-      "agent": {
-        "name": null,
-        "phone": null,
-        "email": null
-      },
-      "office": {
-        "name": null,
-        "phone": null
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "555-S-Midvale-Blvd,-Unit-321,-Madison,-WI-53711",
-      "addressLine1": "555 S Midvale Blvd",
-      "city": "Madison",
-      "state": "WI",
-      "zipCode": "53711",
-      "price": 497500,
-      "bedrooms": 2,
-      "bathrooms": 1.5,
-      "squareFootage": 1104,
+      "squareFootage": 1643,
       "propertyType": "Condo",
-      "yearBuilt": 2008,
-      "listedDate": "2026-12-10T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 43.054073,
-      "longitude": -89.450408,
+      "yearBuilt": 1991,
+      "listedDate": "2026-12-15T00:00:00.000Z",
+      "daysOnMarket": 3,
+      "latitude": 43.074425,
+      "longitude": -89.514304,
       "agent": {
-        "name": "Dan Chin Homes Team",
-        "phone": "6086204177",
-        "email": "clientcare@danchinhomes.com"
+        "name": "Steve Schwartz",
+        "phone": "6082883311",
+        "email": "sschwartz@restainohomes.com"
       },
       "office": {
-        "name": "Real Broker LLC",
-        "phone": "8554500442"
+        "name": "Restaino & Associates Realtors - Monroe St.",
+        "phone": "6082327777"
       },
       "owner": {
         "owner1": null,
@@ -95,141 +65,51 @@
       }
     },
     {
-      "id": "533-Boulder-Ln,-Stoughton,-WI-53589",
-      "addressLine1": "533 Boulder Ln",
-      "city": "Stoughton",
-      "state": "WI",
-      "zipCode": "53589",
-      "price": 422990,
-      "bedrooms": 3,
-      "bathrooms": 2.5,
-      "squareFootage": 1658,
-      "propertyType": "Single Family",
-      "yearBuilt": 2026,
-      "listedDate": "2026-12-10T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 42.923405,
-      "longitude": -89.257653,
-      "agent": {
-        "name": null,
-        "phone": null,
-        "email": null
-      },
-      "office": {
-        "name": null,
-        "phone": null
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "7825-Starnova-Dr,-Madison,-WI-53719",
-      "addressLine1": "7825 Starnova Dr",
+      "id": "1121-Ruskin-St,-Madison,-WI-53704",
+      "addressLine1": "1121 Ruskin St",
       "city": "Madison",
       "state": "WI",
-      "zipCode": "53719",
-      "price": 452900,
-      "bedrooms": 3,
-      "bathrooms": 2.5,
-      "squareFootage": 1528,
-      "propertyType": "Single Family",
-      "yearBuilt": 2026,
-      "listedDate": "2026-12-10T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 43.0295593,
-      "longitude": -89.5210474,
-      "agent": {
-        "name": null,
-        "phone": null,
-        "email": null
-      },
-      "office": {
-        "name": null,
-        "phone": null
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "7814-Starnova-Dr,-Madison,-WI-53719",
-      "addressLine1": "7814 Starnova Dr",
-      "city": "Madison",
-      "state": "WI",
-      "zipCode": "53719",
-      "price": 459900,
-      "bedrooms": 3,
-      "bathrooms": 2.5,
-      "squareFootage": 1547,
-      "propertyType": "Single Family",
-      "yearBuilt": 2026,
-      "listedDate": "2026-12-10T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 43.0299449,
-      "longitude": -89.5207131,
-      "agent": {
-        "name": null,
-        "phone": null,
-        "email": null
-      },
-      "office": {
-        "name": null,
-        "phone": null
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "6100-White-Pine-Way,-Fitchburg,-WI-53719",
-      "addressLine1": "6100 White Pine Way",
-      "city": "Fitchburg",
-      "state": "WI",
-      "zipCode": "53719",
-      "price": 429900,
-      "bedrooms": 3,
-      "bathrooms": 1.5,
-      "squareFootage": 1612,
-      "propertyType": "Single Family",
-      "yearBuilt": 2001,
-      "listedDate": "2026-12-10T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 43.016079,
-      "longitude": -89.459047,
-      "agent": {
-        "name": "Hanson, Tamie",
-        "phone": "6085779444",
-        "email": "thanson@starkhomes.com"
-      },
-      "office": {
-        "name": "STARK COMPANY REALTORS",
-        "phone": "6088369300"
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "7805-Wild-Bluebell-St,-Madison,-WI-53719",
-      "addressLine1": "7805 Wild Bluebell St",
-      "city": "Madison",
-      "state": "WI",
-      "zipCode": "53719",
-      "price": 424900,
-      "bedrooms": 3,
-      "bathrooms": 2.5,
-      "squareFootage": 1523,
+      "zipCode": "53704",
+      "price": 825000,
+      "bedrooms": 2,
+      "bathrooms": 4,
+      "squareFootage": null,
       "propertyType": "Multi-Family",
-      "yearBuilt": 2026,
-      "listedDate": "2026-12-10T00:00:00.000Z",
+      "yearBuilt": 1952,
+      "listedDate": "2026-12-11T00:00:00.000Z",
       "daysOnMarket": 7,
-      "latitude": 43.030279,
-      "longitude": -89.5205616,
+      "latitude": 43.112099,
+      "longitude": -89.361099,
+      "agent": {
+        "name": "Ryan Schmitz",
+        "phone": "6083450150",
+        "email": "rschmitz13@gmail.com"
+      },
+      "office": {
+        "name": "The Hub Realty",
+        "phone": null
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "1529-Waverly-Way,-Sun-Prairie,-WI-53590",
+      "addressLine1": "1529 Waverly Way",
+      "city": "Sun Prairie",
+      "state": "WI",
+      "zipCode": "53590",
+      "price": 749900,
+      "bedrooms": 4,
+      "bathrooms": 2.5,
+      "squareFootage": 2755,
+      "propertyType": "Single Family",
+      "yearBuilt": null,
+      "listedDate": "2026-12-12T00:00:00.000Z",
+      "daysOnMarket": 6,
+      "latitude": 43.202616,
+      "longitude": -89.238065,
       "agent": {
         "name": null,
         "phone": null,
@@ -257,9 +137,69 @@
       "propertyType": "Multi-Family",
       "yearBuilt": null,
       "listedDate": "2026-12-11T00:00:00.000Z",
-      "daysOnMarket": 6,
+      "daysOnMarket": 7,
       "latitude": 43.051325,
       "longitude": -89.545402,
+      "agent": {
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": null,
+        "phone": null
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "309-Harvest-Knoll-Way,-Waunakee,-WI-53597",
+      "addressLine1": "309 Harvest Knoll Way",
+      "city": "Waunakee",
+      "state": "WI",
+      "zipCode": "53597",
+      "price": 469900,
+      "bedrooms": 3,
+      "bathrooms": 2.5,
+      "squareFootage": 1547,
+      "propertyType": "Single Family",
+      "yearBuilt": null,
+      "listedDate": "2026-12-11T00:00:00.000Z",
+      "daysOnMarket": 7,
+      "latitude": 43.1949327,
+      "longitude": -89.4387604,
+      "agent": {
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": null,
+        "phone": null
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "2530-Emerald-Isle-Way,-Fitchburg,-WI-53711",
+      "addressLine1": "2530 Emerald Isle Way",
+      "city": "Fitchburg",
+      "state": "WI",
+      "zipCode": "53711",
+      "price": 509900,
+      "bedrooms": 3,
+      "bathrooms": 2.5,
+      "squareFootage": 1844,
+      "propertyType": "Single Family",
+      "yearBuilt": null,
+      "listedDate": "2026-12-11T00:00:00.000Z",
+      "daysOnMarket": 7,
+      "latitude": 42.992959,
+      "longitude": -89.4125789,
       "agent": {
         "name": null,
         "phone": null,
@@ -287,7 +227,7 @@
       "propertyType": "Single Family",
       "yearBuilt": null,
       "listedDate": "2026-12-11T00:00:00.000Z",
-      "daysOnMarket": 6,
+      "daysOnMarket": 7,
       "latitude": 43.1196662,
       "longitude": -89.5030515,
       "agent": {
@@ -305,25 +245,55 @@
       }
     },
     {
-      "id": "7651-Stones-Throw-Dr,-Madison,-WI-53719",
-      "addressLine1": "7651 Stones Throw Dr",
+      "id": "520-Long-Timber-Way,-Madison,-WI-53593",
+      "addressLine1": "520 Long Timber Way",
       "city": "Madison",
       "state": "WI",
-      "zipCode": "53719",
-      "price": 499900,
+      "zipCode": "53593",
+      "price": 544900,
       "bedrooms": 3,
       "bathrooms": 2,
-      "squareFootage": 1584,
+      "squareFootage": 1516,
       "propertyType": "Single Family",
-      "yearBuilt": 2026,
-      "listedDate": "2026-12-14T00:00:00.000Z",
-      "daysOnMarket": 3,
-      "latitude": 43.028865,
-      "longitude": -89.518332,
+      "yearBuilt": null,
+      "listedDate": "2026-12-11T00:00:00.000Z",
+      "daysOnMarket": 7,
+      "latitude": 43.052719,
+      "longitude": -89.544908,
       "agent": {
-        "name": "Acker Maly Home Team",
-        "phone": "6082122000",
-        "email": "judy@ackermaly.com"
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": null,
+        "phone": null
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "3459-Mound-View-Rd,-Verona,-WI-53593",
+      "addressLine1": "3459 Mound View Rd",
+      "city": "Verona",
+      "state": "WI",
+      "zipCode": "53593",
+      "price": 724900,
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "squareFootage": 2719,
+      "propertyType": "Single Family",
+      "yearBuilt": 1991,
+      "listedDate": "2026-12-11T00:00:00.000Z",
+      "daysOnMarket": 7,
+      "latitude": 43.042743,
+      "longitude": -89.582363,
+      "agent": {
+        "name": "Peggy Acker-farber",
+        "phone": "6085754600",
+        "email": "peggy@ackerfarberteam.com"
       },
       "office": {
         "name": "Remax Preferred",
@@ -335,29 +305,29 @@
       }
     },
     {
-      "id": "921-Quaking-Aspen-Rd,-Verona,-WI-53593",
-      "addressLine1": "921 Quaking Aspen Rd",
-      "city": "Verona",
+      "id": "7115-Johann-Farm-Rd,-Middleton,-WI-53562",
+      "addressLine1": "7115 Johann Farm Rd",
+      "city": "Middleton",
       "state": "WI",
-      "zipCode": "53593",
-      "price": 649900,
-      "bedrooms": 4,
-      "bathrooms": 3.5,
-      "squareFootage": 2234,
+      "zipCode": "53562",
+      "price": 624900,
+      "bedrooms": 3,
+      "bathrooms": 2.5,
+      "squareFootage": 1880,
       "propertyType": "Single Family",
-      "yearBuilt": 2023,
-      "listedDate": "2026-12-10T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 43.046642,
-      "longitude": -89.552755,
+      "yearBuilt": 2026,
+      "listedDate": "2026-12-14T00:00:00.000Z",
+      "daysOnMarket": 4,
+      "latitude": 43.1189415,
+      "longitude": -89.5024411,
       "agent": {
-        "name": "Joe Shipley",
-        "phone": "6085013322",
-        "email": "joe@mhbrealestate.com"
+        "name": null,
+        "phone": null,
+        "email": null
       },
       "office": {
-        "name": "MHB Real Estate",
-        "phone": "6087099886"
+        "name": null,
+        "phone": null
       },
       "owner": {
         "owner1": null,
@@ -365,21 +335,231 @@
       }
     },
     {
-      "id": "7111-Johann-Farm-Rd,-Middleton,-WI-53562",
-      "addressLine1": "7111 Johann Farm Rd",
-      "city": "Middleton",
+      "id": "1102-Tundra-Ave,-Oregon,-WI-53575",
+      "addressLine1": "1102 Tundra Ave",
+      "city": "Oregon",
       "state": "WI",
-      "zipCode": "53562",
-      "price": 574900,
+      "zipCode": "53575",
+      "price": 454900,
       "bedrooms": 3,
       "bathrooms": 2.5,
-      "squareFootage": 1511,
+      "squareFootage": 1670,
+      "propertyType": "Single Family",
+      "yearBuilt": null,
+      "listedDate": "2026-12-11T00:00:00.000Z",
+      "daysOnMarket": 7,
+      "latitude": 42.941767,
+      "longitude": -89.375799,
+      "agent": {
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": null,
+        "phone": null
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "9243-Highland-Gate-Way,-Madison,-WI-53593",
+      "addressLine1": "9243 Highland Gate Way",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53593",
+      "price": 584900,
+      "bedrooms": 3,
+      "bathrooms": 2.5,
+      "squareFootage": 1876,
+      "propertyType": "Single Family",
+      "yearBuilt": null,
+      "listedDate": "2026-12-11T00:00:00.000Z",
+      "daysOnMarket": 7,
+      "latitude": 43.051671,
+      "longitude": -89.545971,
+      "agent": {
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": null,
+        "phone": null
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "9283-Hidden-Fawn-Trl,-Madison,-WI-53593",
+      "addressLine1": "9283 Hidden Fawn Trl",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53593",
+      "price": 459900,
+      "bedrooms": 3,
+      "bathrooms": 2.5,
+      "squareFootage": 1765,
+      "propertyType": "Multi-Family",
+      "yearBuilt": null,
+      "listedDate": "2026-12-11T00:00:00.000Z",
+      "daysOnMarket": 7,
+      "latitude": 43.051359,
+      "longitude": -89.545281,
+      "agent": {
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": null,
+        "phone": null
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "543-Buss-Rd,-Cottage-Grove,-WI-53527",
+      "addressLine1": "543 Buss Rd",
+      "city": "Cottage Grove",
+      "state": "WI",
+      "zipCode": "53527",
+      "price": 599900,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1734,
       "propertyType": "Single Family",
       "yearBuilt": 2026,
-      "listedDate": "2026-12-10T00:00:00.000Z",
+      "listedDate": "2026-12-11T00:00:00.000Z",
       "daysOnMarket": 7,
-      "latitude": 43.1189415,
-      "longitude": -89.5022171,
+      "latitude": 43.087744,
+      "longitude": -89.228165,
+      "agent": {
+        "name": "Aeryn Barry",
+        "phone": "6089993972",
+        "email": "aerynbarry@yahoo.com"
+      },
+      "office": {
+        "name": "Tim O'brien Homes Inc-Hcb",
+        "phone": "6086611100"
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "662-N-Woods-Edge-Dr,-Oregon,-WI-53575",
+      "addressLine1": "662 N Woods Edge Dr",
+      "city": "Oregon",
+      "state": "WI",
+      "zipCode": "53575",
+      "price": 439000,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1730,
+      "propertyType": "Single Family",
+      "yearBuilt": 1996,
+      "listedDate": "2026-12-11T00:00:00.000Z",
+      "daysOnMarket": 7,
+      "latitude": 42.924494,
+      "longitude": -89.396565,
+      "agent": {
+        "name": "Jason Mcgill",
+        "phone": "6084387587",
+        "email": "jmcgill@c21affiliated.com"
+      },
+      "office": {
+        "name": "KJK & Associates, LLC",
+        "phone": "6082240778"
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "4218-Bainbridge-St,-Monona,-WI-53716",
+      "addressLine1": "4218 Bainbridge St",
+      "city": "Monona",
+      "state": "WI",
+      "zipCode": "53716",
+      "price": 474900,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1946,
+      "propertyType": "Single Family",
+      "yearBuilt": 1953,
+      "listedDate": "2026-12-11T00:00:00.000Z",
+      "daysOnMarket": 7,
+      "latitude": 43.073309,
+      "longitude": -89.320722,
+      "agent": {
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": null,
+        "phone": null
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "5048-Hardy-Trl,-Waunakee,-WI-53597",
+      "addressLine1": "5048 Hardy Trl",
+      "city": "Waunakee",
+      "state": "WI",
+      "zipCode": "53597",
+      "price": 449900,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1584,
+      "propertyType": "Single Family",
+      "yearBuilt": 1980,
+      "listedDate": "2026-12-11T00:00:00.000Z",
+      "daysOnMarket": 7,
+      "latitude": 43.132441,
+      "longitude": -89.47442,
+      "agent": {
+        "name": "Bart Baker",
+        "phone": "6082196668",
+        "email": "bakerb@firstweber.com"
+      },
+      "office": {
+        "name": "First Weber Real Estate Services",
+        "phone": "6088333711"
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "9125-Gentle-Feather-Rd,-Madison,-WI-53593",
+      "addressLine1": "9125 Gentle Feather Rd",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53593",
+      "price": 484900,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1516,
+      "propertyType": "Multi-Family",
+      "yearBuilt": null,
+      "listedDate": "2026-12-12T00:00:00.000Z",
+      "daysOnMarket": 6,
+      "latitude": 43.05058,
+      "longitude": -89.542681,
       "agent": {
         "name": null,
         "phone": null,
@@ -407,7 +587,7 @@
       "propertyType": "Single Family",
       "yearBuilt": 2026,
       "listedDate": "2026-12-14T00:00:00.000Z",
-      "daysOnMarket": 3,
+      "daysOnMarket": 4,
       "latitude": 43.159707,
       "longitude": -89.250963,
       "agent": {
@@ -437,189 +617,9 @@
       "propertyType": "Single Family",
       "yearBuilt": 2026,
       "listedDate": "2026-12-12T00:00:00.000Z",
-      "daysOnMarket": 5,
+      "daysOnMarket": 6,
       "latitude": 43.0169094,
       "longitude": -89.5699624,
-      "agent": {
-        "name": null,
-        "phone": null,
-        "email": null
-      },
-      "office": {
-        "name": null,
-        "phone": null
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "155-E-Wilson-St,-Apt-402,-Madison,-WI-53703",
-      "addressLine1": "155 E Wilson St",
-      "city": "Madison",
-      "state": "WI",
-      "zipCode": "53703",
-      "price": 1600000,
-      "bedrooms": 2,
-      "bathrooms": 2.5,
-      "squareFootage": 3375,
-      "propertyType": "Condo",
-      "yearBuilt": 1999,
-      "listedDate": "2026-12-10T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 43.07444,
-      "longitude": -89.378084,
-      "agent": {
-        "name": "Maria Antoinette",
-        "phone": "6086925177",
-        "email": "mariaantoinette1@gmail.com"
-      },
-      "office": {
-        "name": "Restaino & Associates Realtors - Downtown Madison",
-        "phone": "6082947777"
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "6624-Covered-Bridge-Trl,-Sun-Prairie,-WI-53590",
-      "addressLine1": "6624 Covered Bridge Trl",
-      "city": "Sun Prairie",
-      "state": "WI",
-      "zipCode": "53590",
-      "price": 939999,
-      "bedrooms": 4,
-      "bathrooms": 3,
-      "squareFootage": 3336,
-      "propertyType": "Single Family",
-      "yearBuilt": 2022,
-      "listedDate": "2026-12-10T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 43.210896,
-      "longitude": -89.251043,
-      "agent": {
-        "name": null,
-        "phone": null,
-        "email": null
-      },
-      "office": {
-        "name": "Winterberry Realty, LLC.",
-        "phone": "6082120435"
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "1102-Tundra-Ave,-Oregon,-WI-53575",
-      "addressLine1": "1102 Tundra Ave",
-      "city": "Oregon",
-      "state": "WI",
-      "zipCode": "53575",
-      "price": 454900,
-      "bedrooms": 3,
-      "bathrooms": 2.5,
-      "squareFootage": 1670,
-      "propertyType": "Single Family",
-      "yearBuilt": null,
-      "listedDate": "2026-12-11T00:00:00.000Z",
-      "daysOnMarket": 6,
-      "latitude": 42.941767,
-      "longitude": -89.375799,
-      "agent": {
-        "name": null,
-        "phone": null,
-        "email": null
-      },
-      "office": {
-        "name": null,
-        "phone": null
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "1176-Acker-Ln,-Verona,-WI-53593",
-      "addressLine1": "1176 Acker Ln",
-      "city": "Verona",
-      "state": "WI",
-      "zipCode": "53593",
-      "price": 589000,
-      "bedrooms": 4,
-      "bathrooms": 3.5,
-      "squareFootage": 2694,
-      "propertyType": "Single Family",
-      "yearBuilt": 2008,
-      "listedDate": "2026-12-14T00:00:00.000Z",
-      "daysOnMarket": 3,
-      "latitude": 42.969476,
-      "longitude": -89.535899,
-      "agent": {
-        "name": "Lisa Mohar",
-        "phone": "6086951968",
-        "email": "lisamohar@firstweber.com"
-      },
-      "office": {
-        "name": "First Weber Real Estate Services",
-        "phone": "6082747500"
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "9283-Hidden-Fawn-Trl,-Madison,-WI-53593",
-      "addressLine1": "9283 Hidden Fawn Trl",
-      "city": "Madison",
-      "state": "WI",
-      "zipCode": "53593",
-      "price": 459900,
-      "bedrooms": 3,
-      "bathrooms": 2.5,
-      "squareFootage": 1765,
-      "propertyType": "Multi-Family",
-      "yearBuilt": null,
-      "listedDate": "2026-12-11T00:00:00.000Z",
-      "daysOnMarket": 6,
-      "latitude": 43.051359,
-      "longitude": -89.545281,
-      "agent": {
-        "name": null,
-        "phone": null,
-        "email": null
-      },
-      "office": {
-        "name": null,
-        "phone": null
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "9243-Highland-Gate-Way,-Madison,-WI-53593",
-      "addressLine1": "9243 Highland Gate Way",
-      "city": "Madison",
-      "state": "WI",
-      "zipCode": "53593",
-      "price": 584900,
-      "bedrooms": 3,
-      "bathrooms": 2.5,
-      "squareFootage": 1876,
-      "propertyType": "Single Family",
-      "yearBuilt": null,
-      "listedDate": "2026-12-11T00:00:00.000Z",
-      "daysOnMarket": 6,
-      "latitude": 43.051671,
-      "longitude": -89.545971,
       "agent": {
         "name": null,
         "phone": null,
@@ -647,219 +647,9 @@
       "propertyType": "Single Family",
       "yearBuilt": null,
       "listedDate": "2026-12-12T00:00:00.000Z",
-      "daysOnMarket": 5,
+      "daysOnMarket": 6,
       "latitude": 43.0510204,
       "longitude": -89.5441441,
-      "agent": {
-        "name": null,
-        "phone": null,
-        "email": null
-      },
-      "office": {
-        "name": null,
-        "phone": null
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "7115-Johann-Farm-Rd,-Middleton,-WI-53562",
-      "addressLine1": "7115 Johann Farm Rd",
-      "city": "Middleton",
-      "state": "WI",
-      "zipCode": "53562",
-      "price": 624900,
-      "bedrooms": 3,
-      "bathrooms": 2.5,
-      "squareFootage": 1880,
-      "propertyType": "Single Family",
-      "yearBuilt": 2026,
-      "listedDate": "2026-12-14T00:00:00.000Z",
-      "daysOnMarket": 3,
-      "latitude": 43.1189415,
-      "longitude": -89.5024411,
-      "agent": {
-        "name": null,
-        "phone": null,
-        "email": null
-      },
-      "office": {
-        "name": null,
-        "phone": null
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "1764-Waverly-Way,-Sun-Prairie,-WI-53590",
-      "addressLine1": "1764 Waverly Way",
-      "city": "Sun Prairie",
-      "state": "WI",
-      "zipCode": "53590",
-      "price": 644900,
-      "bedrooms": 4,
-      "bathrooms": 2.5,
-      "squareFootage": 2202,
-      "propertyType": "Single Family",
-      "yearBuilt": 2026,
-      "listedDate": "2026-12-14T00:00:00.000Z",
-      "daysOnMarket": 3,
-      "latitude": 43.2031441,
-      "longitude": -89.2430717,
-      "agent": {
-        "name": null,
-        "phone": null,
-        "email": null
-      },
-      "office": {
-        "name": null,
-        "phone": null
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "3058-Edmonton-Dr,-Sun-Prairie,-WI-53590",
-      "addressLine1": "3058 Edmonton Dr",
-      "city": "Sun Prairie",
-      "state": "WI",
-      "zipCode": "53590",
-      "price": 409900,
-      "bedrooms": 3,
-      "bathrooms": 3,
-      "squareFootage": 2341,
-      "propertyType": "Condo",
-      "yearBuilt": 1999,
-      "listedDate": "2026-12-14T00:00:00.000Z",
-      "daysOnMarket": 3,
-      "latitude": 43.187343,
-      "longitude": -89.275681,
-      "agent": {
-        "name": "Doug Nelson",
-        "phone": "8554564945",
-        "email": "dnelson@listwithfreedom.com"
-      },
-      "office": {
-        "name": "ListWithFreedom.com Inc",
-        "phone": "8554564945"
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "5048-Hardy-Trl,-Waunakee,-WI-53597",
-      "addressLine1": "5048 Hardy Trl",
-      "city": "Waunakee",
-      "state": "WI",
-      "zipCode": "53597",
-      "price": 449900,
-      "bedrooms": 3,
-      "bathrooms": 2,
-      "squareFootage": 1584,
-      "propertyType": "Single Family",
-      "yearBuilt": 1980,
-      "listedDate": "2026-12-11T00:00:00.000Z",
-      "daysOnMarket": 6,
-      "latitude": 43.132441,
-      "longitude": -89.47442,
-      "agent": {
-        "name": "Bart Baker",
-        "phone": "6082196668",
-        "email": "bakerb@firstweber.com"
-      },
-      "office": {
-        "name": "First Weber Real Estate Services",
-        "phone": "6088333711"
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "309-Harvest-Knoll-Way,-Waunakee,-WI-53597",
-      "addressLine1": "309 Harvest Knoll Way",
-      "city": "Waunakee",
-      "state": "WI",
-      "zipCode": "53597",
-      "price": 469900,
-      "bedrooms": 3,
-      "bathrooms": 2.5,
-      "squareFootage": 1547,
-      "propertyType": "Single Family",
-      "yearBuilt": null,
-      "listedDate": "2026-12-11T00:00:00.000Z",
-      "daysOnMarket": 6,
-      "latitude": 43.1949327,
-      "longitude": -89.4387604,
-      "agent": {
-        "name": null,
-        "phone": null,
-        "email": null
-      },
-      "office": {
-        "name": null,
-        "phone": null
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "9125-Gentle-Feather-Rd,-Madison,-WI-53593",
-      "addressLine1": "9125 Gentle Feather Rd",
-      "city": "Madison",
-      "state": "WI",
-      "zipCode": "53593",
-      "price": 484900,
-      "bedrooms": 3,
-      "bathrooms": 2,
-      "squareFootage": 1516,
-      "propertyType": "Multi-Family",
-      "yearBuilt": null,
-      "listedDate": "2026-12-12T00:00:00.000Z",
-      "daysOnMarket": 5,
-      "latitude": 43.05058,
-      "longitude": -89.542681,
-      "agent": {
-        "name": null,
-        "phone": null,
-        "email": null
-      },
-      "office": {
-        "name": null,
-        "phone": null
-      },
-      "owner": {
-        "owner1": null,
-        "owner2": null
-      }
-    },
-    {
-      "id": "5299-Athlone-Rd,-Fitchburg,-WI-53711",
-      "addressLine1": "5299 Athlone Rd",
-      "city": "Fitchburg",
-      "state": "WI",
-      "zipCode": "53711",
-      "price": 534900,
-      "bedrooms": 3,
-      "bathrooms": 2.5,
-      "squareFootage": 1647,
-      "propertyType": "Single Family",
-      "yearBuilt": 2026,
-      "listedDate": "2026-12-12T00:00:00.000Z",
-      "daysOnMarket": 5,
-      "latitude": 42.991391,
-      "longitude": -89.408132,
       "agent": {
         "name": null,
         "phone": null,
@@ -887,7 +677,7 @@
       "propertyType": "Condo",
       "yearBuilt": 2005,
       "listedDate": "2026-12-11T00:00:00.000Z",
-      "daysOnMarket": 6,
+      "daysOnMarket": 7,
       "latitude": 43.00282,
       "longitude": -89.398869,
       "agent": {
@@ -905,29 +695,89 @@
       }
     },
     {
-      "id": "240-Wild-Rose-Way,-Stoughton,-WI-53589",
-      "addressLine1": "240 Wild Rose Way",
-      "city": "Stoughton",
+      "id": "5299-Athlone-Rd,-Fitchburg,-WI-53711",
+      "addressLine1": "5299 Athlone Rd",
+      "city": "Fitchburg",
       "state": "WI",
-      "zipCode": "53589",
-      "price": 464900,
+      "zipCode": "53711",
+      "price": 534900,
       "bedrooms": 3,
-      "bathrooms": 2,
-      "squareFootage": 1516,
+      "bathrooms": 2.5,
+      "squareFootage": 1647,
       "propertyType": "Single Family",
-      "yearBuilt": 2027,
-      "listedDate": "2026-12-10T00:00:00.000Z",
-      "daysOnMarket": 7,
-      "latitude": 42.905422,
-      "longitude": -89.221832,
+      "yearBuilt": 2026,
+      "listedDate": "2026-12-12T00:00:00.000Z",
+      "daysOnMarket": 6,
+      "latitude": 42.991391,
+      "longitude": -89.408132,
       "agent": {
-        "name": "Kyle Schluter",
-        "phone": "6082251126",
-        "email": "kyle.schluter@exprealty.com"
+        "name": null,
+        "phone": null,
+        "email": null
       },
       "office": {
-        "name": "eXp Realty - Metro Milwaukee",
-        "phone": "8668486990"
+        "name": null,
+        "phone": null
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "1939-Firefly-Dr,-Madison,-WI-53718",
+      "addressLine1": "1939 Firefly Dr",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53718",
+      "price": 509900,
+      "bedrooms": 3,
+      "bathrooms": 2.5,
+      "squareFootage": 1700,
+      "propertyType": "Single Family",
+      "yearBuilt": null,
+      "listedDate": "2026-12-12T00:00:00.000Z",
+      "daysOnMarket": 6,
+      "latitude": 43.124849,
+      "longitude": -89.2716801,
+      "agent": {
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": null,
+        "phone": null
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "1924-Leopold-Way,-Sun-Prairie,-WI-53590",
+      "addressLine1": "1924 Leopold Way",
+      "city": "Sun Prairie",
+      "state": "WI",
+      "zipCode": "53590",
+      "price": 529900,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1720,
+      "propertyType": "Multi-Family",
+      "yearBuilt": 2027,
+      "listedDate": "2026-12-12T00:00:00.000Z",
+      "daysOnMarket": 6,
+      "latitude": 43.163854,
+      "longitude": -89.2457605,
+      "agent": {
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": null,
+        "phone": null
       },
       "owner": {
         "owner1": null,
@@ -947,7 +797,7 @@
       "propertyType": "Single Family",
       "yearBuilt": 2026,
       "listedDate": "2026-12-14T00:00:00.000Z",
-      "daysOnMarket": 3,
+      "daysOnMarket": 4,
       "latitude": 43.2030414,
       "longitude": -89.2441329,
       "agent": {
@@ -965,29 +815,269 @@
       }
     },
     {
-      "id": "662-N-Woods-Edge-Dr,-Oregon,-WI-53575",
-      "addressLine1": "662 N Woods Edge Dr",
-      "city": "Oregon",
+      "id": "7651-Stones-Throw-Dr,-Madison,-WI-53719",
+      "addressLine1": "7651 Stones Throw Dr",
+      "city": "Madison",
       "state": "WI",
-      "zipCode": "53575",
-      "price": 439000,
+      "zipCode": "53719",
+      "price": 499900,
       "bedrooms": 3,
       "bathrooms": 2,
-      "squareFootage": 1730,
+      "squareFootage": 1584,
       "propertyType": "Single Family",
-      "yearBuilt": 1996,
-      "listedDate": "2026-12-11T00:00:00.000Z",
-      "daysOnMarket": 6,
-      "latitude": 42.924494,
-      "longitude": -89.396565,
+      "yearBuilt": 2026,
+      "listedDate": "2026-12-14T00:00:00.000Z",
+      "daysOnMarket": 4,
+      "latitude": 43.028865,
+      "longitude": -89.518332,
       "agent": {
-        "name": "Jason Mcgill",
-        "phone": "6084387587",
-        "email": "jmcgill@c21affiliated.com"
+        "name": "Acker Maly Home Team",
+        "phone": "6082122000",
+        "email": "judy@ackermaly.com"
       },
       "office": {
-        "name": "KJK & Associates, LLC",
-        "phone": "6082240778"
+        "name": "Remax Preferred",
+        "phone": "6088494663"
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "1176-Acker-Ln,-Verona,-WI-53593",
+      "addressLine1": "1176 Acker Ln",
+      "city": "Verona",
+      "state": "WI",
+      "zipCode": "53593",
+      "price": 589000,
+      "bedrooms": 4,
+      "bathrooms": 3.5,
+      "squareFootage": 2694,
+      "propertyType": "Single Family",
+      "yearBuilt": 2008,
+      "listedDate": "2026-12-14T00:00:00.000Z",
+      "daysOnMarket": 4,
+      "latitude": 42.969476,
+      "longitude": -89.535899,
+      "agent": {
+        "name": "Lisa Mohar",
+        "phone": "6086951968",
+        "email": "lisamohar@firstweber.com"
+      },
+      "office": {
+        "name": "First Weber Real Estate Services",
+        "phone": "6082747500"
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "6918-Mill-Bluff-Dr,-Madison,-WI-53718",
+      "addressLine1": "6918 Mill Bluff Dr",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53718",
+      "price": 429900,
+      "bedrooms": 3,
+      "bathrooms": 2.5,
+      "squareFootage": 1683,
+      "propertyType": "Single Family",
+      "yearBuilt": 2001,
+      "listedDate": "2026-12-15T00:00:00.000Z",
+      "daysOnMarket": 3,
+      "latitude": 43.090179,
+      "longitude": -89.259912,
+      "agent": {
+        "name": "Erin Bunbury Novak",
+        "phone": "6084384344",
+        "email": "contactmanage-bunbury@virtualproperties.com;ebunbury@bunburyrealtors.com"
+      },
+      "office": {
+        "name": "BUNBURY & ASSOCIATES REALTORS",
+        "phone": "6084417777"
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "5730-Dogwood-Pl,-Madison,-WI-53705",
+      "addressLine1": "5730 Dogwood Pl",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53705",
+      "price": 420000,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1751,
+      "propertyType": "Single Family",
+      "yearBuilt": 1949,
+      "listedDate": "2026-12-15T00:00:00.000Z",
+      "daysOnMarket": 3,
+      "latitude": 43.072135,
+      "longitude": -89.481657,
+      "agent": {
+        "name": "Stephanie Kohl",
+        "phone": "6083451461",
+        "email": "hello@kohlrealtyteam.com"
+      },
+      "office": {
+        "name": "Real Broker LLC",
+        "phone": "8554500442"
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "3058-Edmonton-Dr,-Sun-Prairie,-WI-53590",
+      "addressLine1": "3058 Edmonton Dr",
+      "city": "Sun Prairie",
+      "state": "WI",
+      "zipCode": "53590",
+      "price": 409900,
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "squareFootage": 2341,
+      "propertyType": "Condo",
+      "yearBuilt": 1999,
+      "listedDate": "2026-12-14T00:00:00.000Z",
+      "daysOnMarket": 4,
+      "latitude": 43.187343,
+      "longitude": -89.275681,
+      "agent": {
+        "name": "Doug Nelson",
+        "phone": "8554564945",
+        "email": "dnelson@listwithfreedom.com"
+      },
+      "office": {
+        "name": "ListWithFreedom.com Inc",
+        "phone": "8554564945"
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "713-Bewick-Dr,-Madison,-WI-53714",
+      "addressLine1": "713 Bewick Dr",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53714",
+      "price": 499000,
+      "bedrooms": 3,
+      "bathrooms": 1.5,
+      "squareFootage": 2755,
+      "propertyType": "Single Family",
+      "yearBuilt": 1965,
+      "listedDate": "2026-12-14T00:00:00.000Z",
+      "daysOnMarket": 4,
+      "latitude": 43.107559,
+      "longitude": -89.303203,
+      "agent": {
+        "name": "Jaclyn Smith",
+        "phone": "7047714010",
+        "email": "smithjd@firstweber.com"
+      },
+      "office": {
+        "name": "First Weber Real Estate Services",
+        "phone": "6088367433"
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "7022-Hubbard-Ave,-Middleton,-WI-53562",
+      "addressLine1": "7022 Hubbard Ave",
+      "city": "Middleton",
+      "state": "WI",
+      "zipCode": "53562",
+      "price": 600000,
+      "bedrooms": 6,
+      "bathrooms": 3,
+      "squareFootage": null,
+      "propertyType": "Multi-Family",
+      "yearBuilt": 1910,
+      "listedDate": "2026-12-15T00:00:00.000Z",
+      "daysOnMarket": 3,
+      "latitude": 43.095485,
+      "longitude": -89.502951,
+      "agent": {
+        "name": "Ryan Schmitz",
+        "phone": "6083450150",
+        "email": "rschmitz13@gmail.com"
+      },
+      "office": {
+        "name": "The Hub Realty",
+        "phone": null
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "6316-Johnson-St,-Mcfarland,-WI-53558",
+      "addressLine1": "6316 Johnson St",
+      "city": "Mcfarland",
+      "state": "WI",
+      "zipCode": "53558",
+      "price": 429900,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1800,
+      "propertyType": "Single Family",
+      "yearBuilt": 1983,
+      "listedDate": "2026-12-14T00:00:00.000Z",
+      "daysOnMarket": 4,
+      "latitude": 43.006625,
+      "longitude": -89.290099,
+      "agent": {
+        "name": "Jeff Schraml",
+        "phone": "6088731626",
+        "email": "jschraml@c21affiliated.com"
+      },
+      "office": {
+        "name": "Century 21 Affiliated",
+        "phone": "6088731626"
+      },
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "1460-Steven-St,-Sun-Prairie,-WI-53590",
+      "addressLine1": "1460 Steven St",
+      "city": "Sun Prairie",
+      "state": "WI",
+      "zipCode": "53590",
+      "price": 409900,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1690,
+      "propertyType": "Single Family",
+      "yearBuilt": 1976,
+      "listedDate": "2026-12-16T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.192389,
+      "longitude": -89.238302,
+      "agent": {
+        "name": "Ben Rabata",
+        "phone": "6084454778",
+        "email": "ben.rabata@gmail.com"
+      },
+      "office": {
+        "name": "Berkshire Hathaway HomeService",
+        "phone": null
       },
       "owner": {
         "owner1": null,

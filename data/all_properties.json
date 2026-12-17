@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-16T18:38:34.489440Z",
-  "totalCount": 3329,
+  "lastUpdated": "2026-12-17T14:51:22.831821Z",
+  "totalCount": 3338,
   "properties": [
     {
       "id": "360-W-Washington-Ave,-Unit-901,-Madison,-WI-53703",
@@ -102534,6 +102534,285 @@
         "phone": "6088494663"
       },
       "dateAdded": "2026-12-16T18:38:34.489440Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "7626-Widgeon-Way,-Madison,-WI-53717",
+      "addressLine1": "7626 Widgeon Way",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53717",
+      "price": 439900,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1643,
+      "propertyType": "Condo",
+      "yearBuilt": 1991,
+      "listedDate": "2026-12-15T00:00:00.000Z",
+      "daysOnMarket": 3,
+      "latitude": 43.074425,
+      "longitude": -89.514304,
+      "agent": {
+        "name": "Steve Schwartz",
+        "phone": "6082883311",
+        "email": "sschwartz@restainohomes.com"
+      },
+      "office": {
+        "name": "Restaino & Associates Realtors - Monroe St.",
+        "phone": "6082327777"
+      },
+      "dateAdded": "2026-12-17T14:51:22.831821Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "1121-Ruskin-St,-Madison,-WI-53704",
+      "addressLine1": "1121 Ruskin St",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53704",
+      "price": 825000,
+      "bedrooms": 2,
+      "bathrooms": 4,
+      "squareFootage": null,
+      "propertyType": "Multi-Family",
+      "yearBuilt": 1952,
+      "listedDate": "2026-12-11T00:00:00.000Z",
+      "daysOnMarket": 7,
+      "latitude": 43.112099,
+      "longitude": -89.361099,
+      "agent": {
+        "name": "Ryan Schmitz",
+        "phone": "6083450150",
+        "email": "rschmitz13@gmail.com"
+      },
+      "office": {
+        "name": "The Hub Realty",
+        "phone": null
+      },
+      "dateAdded": "2026-12-17T14:51:22.831821Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "1529-Waverly-Way,-Sun-Prairie,-WI-53590",
+      "addressLine1": "1529 Waverly Way",
+      "city": "Sun Prairie",
+      "state": "WI",
+      "zipCode": "53590",
+      "price": 749900,
+      "bedrooms": 4,
+      "bathrooms": 2.5,
+      "squareFootage": 2755,
+      "propertyType": "Single Family",
+      "yearBuilt": null,
+      "listedDate": "2026-12-12T00:00:00.000Z",
+      "daysOnMarket": 6,
+      "latitude": 43.202616,
+      "longitude": -89.238065,
+      "agent": {
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": null,
+        "phone": null
+      },
+      "dateAdded": "2026-12-17T14:51:22.831821Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "6918-Mill-Bluff-Dr,-Madison,-WI-53718",
+      "addressLine1": "6918 Mill Bluff Dr",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53718",
+      "price": 429900,
+      "bedrooms": 3,
+      "bathrooms": 2.5,
+      "squareFootage": 1683,
+      "propertyType": "Single Family",
+      "yearBuilt": 2001,
+      "listedDate": "2026-12-15T00:00:00.000Z",
+      "daysOnMarket": 3,
+      "latitude": 43.090179,
+      "longitude": -89.259912,
+      "agent": {
+        "name": "Erin Bunbury Novak",
+        "phone": "6084384344",
+        "email": "contactmanage-bunbury@virtualproperties.com;ebunbury@bunburyrealtors.com"
+      },
+      "office": {
+        "name": "BUNBURY & ASSOCIATES REALTORS",
+        "phone": "6084417777"
+      },
+      "dateAdded": "2026-12-17T14:51:22.831821Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "5730-Dogwood-Pl,-Madison,-WI-53705",
+      "addressLine1": "5730 Dogwood Pl",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53705",
+      "price": 420000,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1751,
+      "propertyType": "Single Family",
+      "yearBuilt": 1949,
+      "listedDate": "2026-12-15T00:00:00.000Z",
+      "daysOnMarket": 3,
+      "latitude": 43.072135,
+      "longitude": -89.481657,
+      "agent": {
+        "name": "Stephanie Kohl",
+        "phone": "6083451461",
+        "email": "hello@kohlrealtyteam.com"
+      },
+      "office": {
+        "name": "Real Broker LLC",
+        "phone": "8554500442"
+      },
+      "dateAdded": "2026-12-17T14:51:22.831821Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "713-Bewick-Dr,-Madison,-WI-53714",
+      "addressLine1": "713 Bewick Dr",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53714",
+      "price": 499000,
+      "bedrooms": 3,
+      "bathrooms": 1.5,
+      "squareFootage": 2755,
+      "propertyType": "Single Family",
+      "yearBuilt": 1965,
+      "listedDate": "2026-12-14T00:00:00.000Z",
+      "daysOnMarket": 4,
+      "latitude": 43.107559,
+      "longitude": -89.303203,
+      "agent": {
+        "name": "Jaclyn Smith",
+        "phone": "7047714010",
+        "email": "smithjd@firstweber.com"
+      },
+      "office": {
+        "name": "First Weber Real Estate Services",
+        "phone": "6088367433"
+      },
+      "dateAdded": "2026-12-17T14:51:22.831821Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "7022-Hubbard-Ave,-Middleton,-WI-53562",
+      "addressLine1": "7022 Hubbard Ave",
+      "city": "Middleton",
+      "state": "WI",
+      "zipCode": "53562",
+      "price": 600000,
+      "bedrooms": 6,
+      "bathrooms": 3,
+      "squareFootage": null,
+      "propertyType": "Multi-Family",
+      "yearBuilt": 1910,
+      "listedDate": "2026-12-15T00:00:00.000Z",
+      "daysOnMarket": 3,
+      "latitude": 43.095485,
+      "longitude": -89.502951,
+      "agent": {
+        "name": "Ryan Schmitz",
+        "phone": "6083450150",
+        "email": "rschmitz13@gmail.com"
+      },
+      "office": {
+        "name": "The Hub Realty",
+        "phone": null
+      },
+      "dateAdded": "2026-12-17T14:51:22.831821Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "6316-Johnson-St,-Mcfarland,-WI-53558",
+      "addressLine1": "6316 Johnson St",
+      "city": "Mcfarland",
+      "state": "WI",
+      "zipCode": "53558",
+      "price": 429900,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1800,
+      "propertyType": "Single Family",
+      "yearBuilt": 1983,
+      "listedDate": "2026-12-14T00:00:00.000Z",
+      "daysOnMarket": 4,
+      "latitude": 43.006625,
+      "longitude": -89.290099,
+      "agent": {
+        "name": "Jeff Schraml",
+        "phone": "6088731626",
+        "email": "jschraml@c21affiliated.com"
+      },
+      "office": {
+        "name": "Century 21 Affiliated",
+        "phone": "6088731626"
+      },
+      "dateAdded": "2026-12-17T14:51:22.831821Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "1460-Steven-St,-Sun-Prairie,-WI-53590",
+      "addressLine1": "1460 Steven St",
+      "city": "Sun Prairie",
+      "state": "WI",
+      "zipCode": "53590",
+      "price": 409900,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1690,
+      "propertyType": "Single Family",
+      "yearBuilt": 1976,
+      "listedDate": "2026-12-16T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.192389,
+      "longitude": -89.238302,
+      "agent": {
+        "name": "Ben Rabata",
+        "phone": "6084454778",
+        "email": "ben.rabata@gmail.com"
+      },
+      "office": {
+        "name": "Berkshire Hathaway HomeService",
+        "phone": null
+      },
+      "dateAdded": "2026-12-17T14:51:22.831821Z",
       "owner": {
         "owner1": null,
         "owner2": null
