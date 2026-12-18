@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-16T18:46:42.919944Z",
+  "lastUpdated": "2026-12-18T14:47:42.544320Z",
   "source": "City of Madison Building Inspection",
   "sourceUrl": "https://cityreports.cityofmadison.com/CityReports/ReportViewer/ReportViewer/?ReportPath=/Web%20Access/Building/Permits/Construction%20Summary",
-  "totalCount": 4,
+  "totalCount": 5,
   "proposals": [
     {
       "id": "BLDRPR-2026-27824",
@@ -66,6 +66,22 @@
       "issuanceDate": "12/04/2026",
       "contractor": "TRU HOME INC",
       "contractorAddress": "1807 12TH AVE, MONROE, WI 53566",
+      "category": "Renovation"
+    },
+    {
+      "id": "BLDRPR-2026-27819",
+      "permitNumber": "BLDRPR-2026-27819",
+      "use": "SINGLE FAMILY RESIDENCES",
+      "address": "117 OZARK TRL",
+      "buildingSqft": "0",
+      "estimatedCost": "$15,000",
+      "feesPaid": "$165",
+      "owner": "WAMBACH & SIMON REV TRUST",
+      "ownerAddress": "117 OZARK TRL, MADISON, WI 53705",
+      "description": "KITCHEN REMODEL - REPLACE CABINETRY IN SAME FOOTPRINT, TILE AND DRYWALL REPAIR",
+      "issuanceDate": "12/01/2026",
+      "contractor": "BECKER HOME IMPROVEMENT",
+      "contractorAddress": "208 MARIA LN, COTTAGE GROVE, WI 53527",
       "category": "Renovation"
     }
   ]
