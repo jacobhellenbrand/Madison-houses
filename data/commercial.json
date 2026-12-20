@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-19T13:59:25.264773Z",
+  "lastUpdated": "2026-12-20T14:11:20.105344Z",
   "source": "City of Madison Building Inspection",
   "sourceUrl": "https://cityreports.cityofmadison.com/CityReports/ReportViewer/ReportViewer/?ReportPath=/Web%20Access/Building/Permits/Construction%20Summary",
-  "totalCount": 6,
+  "totalCount": 5,
   "proposals": [
     {
       "id": "BLDRPR-2026-27824",
@@ -83,22 +83,6 @@
       "contractor": "BECKER HOME IMPROVEMENT",
       "contractorAddress": "208 MARIA LN, COTTAGE GROVE, WI 53527",
       "category": "Renovation"
-    },
-    {
-      "id": "BLDRPR-2026-27125",
-      "permitNumber": "BLDRPR-2026-27125",
-      "use": "SINGLE FAMILY RESIDENCES",
-      "address": "1207 JUNIPER AVE",
-      "buildingSqft": "0",
-      "estimatedCost": "$3,120",
-      "feesPaid": "$44",
-      "owner": "MACDOWELL, JACOB",
-      "ownerAddress": "1207 JUNIPER AVE, MADISON, WI 53714",
-      "description": "INSTALL INTERIOR DRAINAGE SYSTEM W/ SUMP PUMP",
-      "issuanceDate": "11/19/2026",
-      "contractor": "BADGER BASEMENT SYSTEMS INC",
-      "contractorAddress": "PO BOX 158, FORT ATKINSON, WI 53538",
-      "category": "Tenant Buildout"
     }
   ]
 }
