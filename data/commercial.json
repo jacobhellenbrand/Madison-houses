@@ -1,9 +1,25 @@
 {
-  "lastUpdated": "2026-12-20T14:11:20.105344Z",
+  "lastUpdated": "2026-12-21T17:46:02.157232Z",
   "source": "City of Madison Building Inspection",
   "sourceUrl": "https://cityreports.cityofmadison.com/CityReports/ReportViewer/ReportViewer/?ReportPath=/Web%20Access/Building/Permits/Construction%20Summary",
-  "totalCount": 5,
+  "totalCount": 6,
   "proposals": [
+    {
+      "id": "BLDRPR-2026-27689",
+      "permitNumber": "BLDRPR-2026-27689",
+      "use": "CONDOMINIUMS",
+      "address": "1834 BREEZY TRL",
+      "buildingSqft": "0",
+      "estimatedCost": "$23,588",
+      "feesPaid": "$264",
+      "owner": "POGGIO REV TR, SUZANNE C",
+      "ownerAddress": "1834 BREEZY TRL, VERONA, WI 53593",
+      "description": "REMODEL BATHROOM. NO WALLS BEING MOVED, REUSING CABINETS AND TOILET.",
+      "issuanceDate": "12/08/2026",
+      "contractor": "DANE BUILDING CONCEPTS LLC",
+      "contractorAddress": "5412 MCKENNA RD, MONONA, WI 53716",
+      "category": "Renovation"
+    },
     {
       "id": "BLDRPR-2026-27824",
       "permitNumber": "BLDRPR-2026-27824",

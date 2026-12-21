@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-20T14:03:21.781572Z",
-  "totalCount": 3344,
+  "lastUpdated": "2026-12-21T17:34:15.774414Z",
+  "totalCount": 3345,
   "properties": [
     {
       "id": "360-W-Washington-Ave,-Unit-901,-Madison,-WI-53703",
@@ -102999,6 +102999,37 @@
         "phone": "6088257552"
       },
       "dateAdded": "2026-12-19T13:50:38.724026Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "323-Yorktown-Rd,-Deforest,-WI-53532",
+      "addressLine1": "323 Yorktown Rd",
+      "city": "Deforest",
+      "state": "WI",
+      "zipCode": "53532",
+      "price": 499900,
+      "bedrooms": 4,
+      "bathrooms": 3,
+      "squareFootage": 2285,
+      "propertyType": "Single Family",
+      "yearBuilt": 2003,
+      "listedDate": "2026-12-20T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.241549,
+      "longitude": -89.33873,
+      "agent": {
+        "name": "Andrea Deel (Lindemann)",
+        "phone": "9209410079",
+        "email": "dre.deel@rogluminous.com"
+      },
+      "office": {
+        "name": "Realty One Group Luminous",
+        "phone": "9209410079"
+      },
+      "dateAdded": "2026-12-21T17:34:15.774414Z",
       "owner": {
         "owner1": null,
         "owner2": null
