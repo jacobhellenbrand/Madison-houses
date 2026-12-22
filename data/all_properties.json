@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-21T17:34:15.774414Z",
-  "totalCount": 3345,
+  "lastUpdated": "2026-12-22T15:32:44.452159Z",
+  "totalCount": 3348,
   "properties": [
     {
       "id": "360-W-Washington-Ave,-Unit-901,-Madison,-WI-53703",
@@ -103030,6 +103030,99 @@
         "phone": "9209410079"
       },
       "dateAdded": "2026-12-21T17:34:15.774414Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "616-W-Jefferson-St,-Stoughton,-WI-53589",
+      "addressLine1": "616 W Jefferson St",
+      "city": "Stoughton",
+      "state": "WI",
+      "zipCode": "53589",
+      "price": 415000,
+      "bedrooms": 3,
+      "bathrooms": 1.5,
+      "squareFootage": 1404,
+      "propertyType": "Single Family",
+      "yearBuilt": 1923,
+      "listedDate": "2026-12-21T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 42.916294,
+      "longitude": -89.227974,
+      "agent": {
+        "name": "Cassey Zickert",
+        "phone": "6082739390",
+        "email": "casseyz@brunerrealtyinc.com"
+      },
+      "office": {
+        "name": "Bruner Realty & Management",
+        "phone": "6082739390"
+      },
+      "dateAdded": "2026-12-22T15:32:44.452159Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "8446-Sheepdog-Way,-Madison,-WI-53719",
+      "addressLine1": "8446 Sheepdog Way",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53719",
+      "price": 414900,
+      "bedrooms": 3,
+      "bathrooms": 2.5,
+      "squareFootage": 1481,
+      "propertyType": "Multi-Family",
+      "yearBuilt": null,
+      "listedDate": "2026-12-22T00:00:00.000Z",
+      "daysOnMarket": 1,
+      "latitude": 43.0397922,
+      "longitude": -89.5304009,
+      "agent": {
+        "name": null,
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": null,
+        "phone": null
+      },
+      "dateAdded": "2026-12-22T15:32:44.452159Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "1509-Kriedeman-Dr,-Unit-71,-Stoughton,-WI-53589",
+      "addressLine1": "1509 Kriedeman Dr",
+      "city": "Stoughton",
+      "state": "WI",
+      "zipCode": "53589",
+      "price": 679900,
+      "bedrooms": 4,
+      "bathrooms": 3,
+      "squareFootage": 2988,
+      "propertyType": "Single Family",
+      "yearBuilt": 2026,
+      "listedDate": "2026-12-21T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 42.93327175,
+      "longitude": -89.23969408,
+      "agent": {
+        "name": "Fauna Justman",
+        "phone": null,
+        "email": null
+      },
+      "office": {
+        "name": "Elevate Estates",
+        "phone": "6084808350"
+      },
+      "dateAdded": "2026-12-22T15:32:44.452159Z",
       "owner": {
         "owner1": null,
         "owner2": null
