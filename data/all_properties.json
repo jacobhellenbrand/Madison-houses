@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-22T15:32:44.452159Z",
-  "totalCount": 3348,
+  "lastUpdated": "2026-12-23T15:29:43.835670Z",
+  "totalCount": 3351,
   "properties": [
     {
       "id": "360-W-Washington-Ave,-Unit-901,-Madison,-WI-53703",
@@ -103123,6 +103123,99 @@
         "phone": "6084808350"
       },
       "dateAdded": "2026-12-22T15:32:44.452159Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "1105-N-Van-Buren-St,-Stoughton,-WI-53589",
+      "addressLine1": "1105 N Van Buren St",
+      "city": "Stoughton",
+      "state": "WI",
+      "zipCode": "53589",
+      "price": 499999,
+      "bedrooms": 4,
+      "bathrooms": 2,
+      "squareFootage": 2100,
+      "propertyType": "Single Family",
+      "yearBuilt": 1969,
+      "listedDate": "2026-12-22T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 42.928384,
+      "longitude": -89.230576,
+      "agent": {
+        "name": "Chris Slinker",
+        "phone": "4147458540",
+        "email": "chrisslinkerre@gmail.com"
+      },
+      "office": {
+        "name": "Berkshire Hathaway HomeServices - Metro Realty",
+        "phone": "2624398897"
+      },
+      "dateAdded": "2026-12-23T15:29:43.835670Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "2618-Park-Pl,-Madison,-WI-53705",
+      "addressLine1": "2618 Park Pl",
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53705",
+      "price": 700000,
+      "bedrooms": 3,
+      "bathrooms": 1.5,
+      "squareFootage": 1296,
+      "propertyType": "Single Family",
+      "yearBuilt": 1930,
+      "listedDate": "2026-12-22T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.068431,
+      "longitude": -89.432272,
+      "agent": {
+        "name": "April Johnson",
+        "phone": "6083587481",
+        "email": "april@rootedrealestatewi.com"
+      },
+      "office": {
+        "name": "Rooted Real Estate",
+        "phone": "6083587481"
+      },
+      "dateAdded": "2026-12-23T15:29:43.835670Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "4082-Whistle-Rock-Cir,-Deforest,-WI-53532",
+      "addressLine1": "4082 Whistle Rock Cir",
+      "city": "Deforest",
+      "state": "WI",
+      "zipCode": "53532",
+      "price": 599900,
+      "bedrooms": 4,
+      "bathrooms": 3,
+      "squareFootage": 2735,
+      "propertyType": "Single Family",
+      "yearBuilt": 2026,
+      "listedDate": "2026-12-22T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.207054,
+      "longitude": -89.310333,
+      "agent": {
+        "name": "Josh Lamp",
+        "phone": "6082392559",
+        "email": "lampj@firstweber.com"
+      },
+      "office": {
+        "name": "Berkshire Hathaway HomeServices TRUE Realty",
+        "phone": "6088196060"
+      },
+      "dateAdded": "2026-12-23T15:29:43.835670Z",
       "owner": {
         "owner1": null,
         "owner2": null
