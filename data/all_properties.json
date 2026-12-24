@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-23T15:29:43.835670Z",
-  "totalCount": 3351,
+  "lastUpdated": "2026-12-24T15:24:47.933080Z",
+  "totalCount": 3354,
   "properties": [
     {
       "id": "360-W-Washington-Ave,-Unit-901,-Madison,-WI-53703",
@@ -103216,6 +103216,99 @@
         "phone": "6088196060"
       },
       "dateAdded": "2026-12-23T15:29:43.835670Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "2601-Gaston-Rd,-Cottage-Grove,-WI-53527",
+      "addressLine1": "2601 Gaston Rd",
+      "city": "Cottage Grove",
+      "state": "WI",
+      "zipCode": "53527",
+      "price": 475000,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1400,
+      "propertyType": "Single Family",
+      "yearBuilt": 1972,
+      "listedDate": "2026-12-23T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.104441,
+      "longitude": -89.206755,
+      "agent": {
+        "name": "Kellie Unke Real Estate",
+        "phone": "6082252930",
+        "email": "kunke@starkhomes.com"
+      },
+      "office": {
+        "name": "STARK COMPANY REALTORS",
+        "phone": "6082569011"
+      },
+      "dateAdded": "2026-12-24T15:24:47.933080Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "6832-Redspire-Ln,-Deforest,-WI-53532",
+      "addressLine1": "6832 Redspire Ln",
+      "city": "Deforest",
+      "state": "WI",
+      "zipCode": "53532",
+      "price": 429900,
+      "bedrooms": 3,
+      "bathrooms": 2.5,
+      "squareFootage": 1776,
+      "propertyType": "Condo",
+      "yearBuilt": 2016,
+      "listedDate": "2026-12-23T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.222679,
+      "longitude": -89.355057,
+      "agent": {
+        "name": "Victor Anderson",
+        "phone": "7158493125",
+        "email": "victor@lokre.com"
+      },
+      "office": {
+        "name": "Lokre Development Co",
+        "phone": "7158493125"
+      },
+      "dateAdded": "2026-12-24T15:24:47.933080Z",
+      "owner": {
+        "owner1": null,
+        "owner2": null
+      }
+    },
+    {
+      "id": "6842-Redspire-Ln,-Deforest,-WI-53532",
+      "addressLine1": "6842 Redspire Ln",
+      "city": "Deforest",
+      "state": "WI",
+      "zipCode": "53532",
+      "price": 409900,
+      "bedrooms": 3,
+      "bathrooms": 2.5,
+      "squareFootage": 1696,
+      "propertyType": "Condo",
+      "yearBuilt": 2016,
+      "listedDate": "2026-12-23T00:00:00.000Z",
+      "daysOnMarket": 2,
+      "latitude": 43.222881,
+      "longitude": -89.354668,
+      "agent": {
+        "name": "Victor Anderson",
+        "phone": "7158493125",
+        "email": "victor@lokre.com"
+      },
+      "office": {
+        "name": "Lokre Development Co",
+        "phone": "7158493125"
+      },
+      "dateAdded": "2026-12-24T15:24:47.933080Z",
       "owner": {
         "owner1": null,
         "owner2": null

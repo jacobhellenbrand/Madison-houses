@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-23T15:38:54.560794Z",
+  "lastUpdated": "2026-12-24T15:35:47.151822Z",
   "source": "City of Madison Building Inspection",
   "sourceUrl": "https://cityreports.cityofmadison.com/CityReports/ReportViewer/ReportViewer/?ReportPath=/Web%20Access/Building/Permits/Construction%20Summary",
-  "totalCount": 9,
+  "totalCount": 8,
   "proposals": [
     {
       "id": "BLDRPR-2026-27689",
@@ -115,22 +115,6 @@
       "contractor": "LARKWOOD BUILDERS  INC",
       "contractorAddress": "455 MULLER RD, COLUMBUS, WI 53925",
       "category": "Renovation"
-    },
-    {
-      "id": "BLDNRC-2026-25140",
-      "permitNumber": "BLDNRC-2026-25140",
-      "use": "SINGLE FAMILY RESIDENCES",
-      "address": "1050 SHERMAN AVE",
-      "buildingSqft": "1,419",
-      "estimatedCost": "$530,000",
-      "feesPaid": "$285",
-      "owner": "BRADBURY, PHILIP J",
-      "ownerAddress": "1050 SHERMAN AVE, 1050 SHERMAN AVE, MADISON, WI 53703",
-      "description": "ADDITION TO SINGLE FAMILY HOME WITH BASEMENT BENEATH, GARAGE ADDITION",
-      "issuanceDate": "11/23/2026",
-      "contractor": "BAUER BUILDERS, INC",
-      "contractorAddress": "712 LOIS DR, SUN PRAIRIE, WI 53510",
-      "category": "Commercial"
     },
     {
       "id": "BLDRPR-2026-27799",
