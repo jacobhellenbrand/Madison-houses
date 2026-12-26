@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-25T15:35:47.792322Z",
+  "lastUpdated": "2026-12-26T14:53:08.155774Z",
   "source": "City of Madison Building Inspection",
   "sourceUrl": "https://cityreports.cityofmadison.com/CityReports/ReportViewer/ReportViewer/?ReportPath=/Web%20Access/Building/Permits/Construction%20Summary",
-  "totalCount": 8,
+  "totalCount": 9,
   "proposals": [
     {
       "id": "BLDRPR-2026-28825",
@@ -69,22 +69,6 @@
       "category": "Commercial"
     },
     {
-      "id": "BLDRPR-2026-27689",
-      "permitNumber": "BLDRPR-2026-27689",
-      "use": "CONDOMINIUMS",
-      "address": "1834 BREEZY TRL",
-      "buildingSqft": "0",
-      "estimatedCost": "$23,588",
-      "feesPaid": "$264",
-      "owner": "POGGIO REV TR, SUZANNE C",
-      "ownerAddress": "1834 BREEZY TRL, VERONA, WI 53593",
-      "description": "REMODEL BATHROOM. NO WALLS BEING MOVED, REUSING CABINETS AND TOILET.",
-      "issuanceDate": "12/08/2026",
-      "contractor": "DANE BUILDING CONCEPTS LLC",
-      "contractorAddress": "5412 MCKENNA RD, MONONA, WI 53716",
-      "category": "Renovation"
-    },
-    {
       "id": "BLDRPR-2026-27824",
       "permitNumber": "BLDRPR-2026-27824",
       "use": "SINGLE FAMILY RESIDENCES",
@@ -130,6 +114,38 @@
       "issuanceDate": "12/04/2026",
       "contractor": "TRU HOME INC",
       "contractorAddress": "1807 12TH AVE, MONROE, WI 53566",
+      "category": "Renovation"
+    },
+    {
+      "id": "BLDRPR-2026-27819",
+      "permitNumber": "BLDRPR-2026-27819",
+      "use": "SINGLE FAMILY RESIDENCES",
+      "address": "117 OZARK TRL",
+      "buildingSqft": "0",
+      "estimatedCost": "$15,000",
+      "feesPaid": "$165",
+      "owner": "WAMBACH & SIMON REV TRUST",
+      "ownerAddress": "117 OZARK TRL, MADISON, WI 53705",
+      "description": "KITCHEN REMODEL - REPLACE CABINETRY IN SAME FOOTPRINT, TILE AND DRYWALL REPAIR",
+      "issuanceDate": "12/01/2026",
+      "contractor": "BECKER HOME IMPROVEMENT",
+      "contractorAddress": "208 MARIA LN, COTTAGE GROVE, WI 53527",
+      "category": "Renovation"
+    },
+    {
+      "id": "BLDRPR-2026-28314",
+      "permitNumber": "BLDRPR-2026-28314",
+      "use": "SINGLE FAMILY RESIDENCES",
+      "address": "1225 VILAS AVE",
+      "buildingSqft": "0",
+      "estimatedCost": "$16,620",
+      "feesPaid": "$187",
+      "owner": "VARGAS-GREENBERG LIV TR",
+      "ownerAddress": "1225 VILAS AVE, MADISON, WI 53715-1549",
+      "description": "REMOVE AND REPLACE 6 DOUBLE HUNG WINDOWS AND 2 PICTURE WINDOWS USING THE EXISTING OPENINGS WITH NO ALTERATIONS TO THE HOME. VINYL REPLACEMENT WINDOWS ARE GOING IN ON THE FRONT, LEFT AND RIGHT SIDES OF THE FIRST FLOOR.",
+      "issuanceDate": "12/11/2026",
+      "contractor": "UWD OF MILWAUKEE",
+      "contractorAddress": "N93W14655 WHITTAKER WAY, MENOMONEE FALLS, WI 53051",
       "category": "Renovation"
     }
   ]
